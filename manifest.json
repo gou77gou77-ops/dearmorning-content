@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "2026-12-06",
  "asset_base_url": "https://gou77gou77-ops.github.io/dearmorning-content",
  "font_base_url": "https://gou77gou77-ops.github.io/dearmorning-content/fonts",
@@ -2002,35 +2002,35 @@
  "phrases": {
   "ko": {
    "file": "phrases/ko.json",
-   "sha256": "a6565eb3b691c3ad0ba5faae1cde207f9ffe83d0c467b76210718c5cd5fbf3c9"
+   "sha256": "025a94493dc73844dd44d19a6768955afcb530a50b932a18c505efe2502725e9"
   },
   "en": {
    "file": "phrases/en.json",
-   "sha256": "ab1e34f346551602d0d4b0afbecf1306d0a4dfa0f358ea234c3194c895cfac48"
+   "sha256": "4adacfef268e541a33dbe6e9f1e4bdec510c5963c12664e1e83ae084c69dd6ba"
   },
   "hi": {
    "file": "phrases/hi.json",
-   "sha256": "5767d548f6f4c106c40acbb03d7d11662ff26388200d8a959201ec15faf2078a"
+   "sha256": "ea13c5e5e688f237c31a43f0cc7bf523c6e2212930bc4b848967ae9936837ed0"
   },
   "pt": {
    "file": "phrases/pt.json",
-   "sha256": "0d024d326ecfcfaca31218f5b22c670ddc7c06b59bc7a82c3d280a0b7c54ccdf"
+   "sha256": "8c0f6a84f087174d66bf9b27e9949a07bf7b94e0a50c50b0e1f6e50bc3c4696c"
   },
   "es": {
    "file": "phrases/es.json",
-   "sha256": "3feff6c64244486d780832b884a6d488c9a859e173426706a4740d9aeb18f0b9"
+   "sha256": "354f2665f65c433fbc33485763a98688391e061fee572342875af2643d185d32"
   },
   "id": {
    "file": "phrases/id.json",
-   "sha256": "3e0bfce33a68ff886e98572bfc9cc330dc874cfe9f58b6d7b0915aff2e0ed6cf"
+   "sha256": "d4032a689c5404e15dad9303472072900257d9aa32868f6d2e300d8f3cc51c97"
   },
   "ja": {
    "file": "phrases/ja.json",
-   "sha256": "717073d521cb907a4fca7f01d88f946a4488030c1528473c0342df2f62040aa6"
+   "sha256": "6e7c40855da245542bdb1ff9d09f9015e0cb8a36c368d6b34d4a8fd4962dec3b"
   },
   "vi": {
    "file": "phrases/vi.json",
-   "sha256": "484985689d03ec5a566fec553da6bf76092efb7ac701f627083664268f73e95b"
+   "sha256": "d9dbacd1265fb565257bf1c98a337bfb6a0213a6ae93d8a46cd43836b5835168"
   }
  },
  "holidays": {
