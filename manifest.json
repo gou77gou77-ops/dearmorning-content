@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "updated": "2026-12-06",
  "asset_base_url": "https://gou77gou77-ops.github.io/dearmorning-content",
  "font_base_url": "https://gou77gou77-ops.github.io/dearmorning-content/fonts",
@@ -2002,7 +2002,7 @@
  "phrases": {
   "ko": {
    "file": "phrases/ko.json",
-   "sha256": "025a94493dc73844dd44d19a6768955afcb530a50b932a18c505efe2502725e9"
+   "sha256": "57af122fb45cfecf9d3e8f533624fe038c7fdd9025514ef8486a9686f22f7755"
   },
   "en": {
    "file": "phrases/en.json",
