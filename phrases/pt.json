@@ -5,32 +5,452 @@
     {
       "id": "pt_morning_001",
       "category": "morning",
-      "text": "Bom dia[, {name}]!\nQue o dia seja leve e cheio de alegria."
+      "text": "Bom dia[, {name}]!\nQue seu dia seja leve\ne cheio de alegria."
     },
     {
       "id": "pt_morning_002",
       "category": "morning",
-      "text": "[{name}, ]bom dia!\nUm cafezinho quente e um sorriso para começar bem."
+      "text": "[{name}, ]acordou bem?\nO cafezinho já está pronto."
     },
     {
       "id": "pt_morning_003",
       "category": "morning",
-      "text": "Bom dia[, {name}]!\nQue hoje não faltem motivos para sorrir."
+      "text": "Bom dia[, {name}].\nQue hoje não falte\nmotivo para sorrir."
     },
     {
       "id": "pt_morning_004",
       "category": "morning",
-      "text": "Bom dia[, {name}]!\nO sol já nasceu, e com ele um dia novinho em folha."
+      "text": "[{name}, ]que a manhã de hoje\ntraga paz ao seu coração."
+    },
+    {
+      "id": "pt_morning_005",
+      "category": "morning",
+      "text": "Passando para desejar\num bom dia[, {name}].\nUm abraço apertado."
+    },
+    {
+      "id": "pt_morning_006",
+      "category": "morning",
+      "text": "Um abraço[, {name}]!\nBom dia e que tudo\ncorra bem hoje."
+    },
+    {
+      "id": "pt_morning_007",
+      "category": "morning",
+      "text": "[{name}, ]o sol já nasceu\ne trouxe um dia novinho."
+    },
+    {
+      "id": "pt_morning_008",
+      "category": "morning",
+      "text": "Que manhã bonita[, {name}]!\nAproveite cada momento."
+    },
+    {
+      "id": "pt_morning_009",
+      "category": "morning",
+      "text": "[{name}, ]bom dia\ncom cheirinho\nde café fresquinho."
+    },
+    {
+      "id": "pt_morning_010",
+      "category": "morning",
+      "text": "Hoje é um novo começo.\nBom dia[, {name}]!"
+    },
+    {
+      "id": "pt_morning_011",
+      "category": "morning",
+      "text": "[{name}, ]que seu dia seja\ntão doce quanto você."
+    },
+    {
+      "id": "pt_morning_012",
+      "category": "morning",
+      "text": "Ouvi os passarinhos\ne lembrei de você.\nBom dia[, {name}]!"
+    },
+    {
+      "id": "pt_morning_013",
+      "category": "morning",
+      "text": "[{name}, ]que hoje seja\num dia de boas notícias."
+    },
+    {
+      "id": "pt_morning_014",
+      "category": "morning",
+      "text": "Bom dia[, {name}].\nTome seu café com calma\ne comece devagar."
+    },
+    {
+      "id": "pt_morning_015",
+      "category": "morning",
+      "text": "Acordei pensando\nem você[, {name}].\nTenha um ótimo dia."
+    },
+    {
+      "id": "pt_morning_016",
+      "category": "morning",
+      "text": "[{name}, ]um novo dia\né sempre um presente."
+    },
+    {
+      "id": "pt_morning_017",
+      "category": "morning",
+      "text": "Bom dia[, {name}]!\nQue a saúde e a paz\nestejam com você hoje."
+    },
+    {
+      "id": "pt_morning_018",
+      "category": "morning",
+      "text": "[{name}, ]comece o dia\ncom um sorriso no rosto."
+    },
+    {
+      "id": "pt_morning_019",
+      "category": "morning",
+      "text": "Mais um dia para agradecer.\nBom dia[, {name}]."
+    },
+    {
+      "id": "pt_morning_020",
+      "category": "morning",
+      "text": "[{name}, ]desejo a você\numa manhã tranquila\ne um dia abençoado."
+    },
+    {
+      "id": "pt_morning_021",
+      "category": "morning",
+      "text": "Bom dia[, {name}]!\nJá tomou seu cafezinho?"
+    },
+    {
+      "id": "pt_morning_022",
+      "category": "morning",
+      "text": "[{name}, ]que o dia de hoje\nseja gentil com você."
+    },
+    {
+      "id": "pt_morning_023",
+      "category": "morning",
+      "text": "O dia amanheceu bonito\nsó para você[, {name}]."
+    },
+    {
+      "id": "pt_morning_024",
+      "category": "morning",
+      "text": "[{name}, ]um beijo carinhoso\ne um ótimo dia para você."
+    },
+    {
+      "id": "pt_morning_025",
+      "category": "morning",
+      "text": "Bom dia[, {name}].\nQue tudo dê certo hoje."
+    },
+    {
+      "id": "pt_morning_026",
+      "category": "morning",
+      "text": "[{name}, ]a manhã chegou\ncheia de luz e esperança."
+    },
+    {
+      "id": "pt_morning_027",
+      "category": "morning",
+      "text": "Hoje eu só quero desejar\num dia lindo[, {name}]."
+    },
+    {
+      "id": "pt_morning_028",
+      "category": "morning",
+      "text": "[{name}, ]que você tenha\nenergia e disposição\npara o dia todo."
+    },
+    {
+      "id": "pt_morning_029",
+      "category": "morning",
+      "text": "Bom dia[, {name}]!\nFique bem, beba água\ne cuide de você."
+    },
+    {
+      "id": "pt_morning_030",
+      "category": "morning",
+      "text": "[{name}, ]que bom acordar\ne poder dizer bom dia."
+    },
+    {
+      "id": "pt_morning_031",
+      "category": "morning",
+      "text": "Um bom dia cheio de carinho\npara você[, {name}]."
+    },
+    {
+      "id": "pt_morning_032",
+      "category": "morning",
+      "text": "[{name}, ]abra a janela,\nrespire fundo\ne sorria para o dia."
+    },
+    {
+      "id": "pt_morning_033",
+      "category": "morning",
+      "text": "Bom dia[, {name}].\nEstou com saudade.\nUm abraço bem forte."
+    },
+    {
+      "id": "pt_morning_034",
+      "category": "morning",
+      "text": "[{name}, ]que hoje\no coração esteja leve\ne a mente tranquila."
+    },
+    {
+      "id": "pt_morning_035",
+      "category": "morning",
+      "text": "Café na mesa,\nsol na janela.\nBom dia[, {name}]!"
+    },
+    {
+      "id": "pt_morning_036",
+      "category": "morning",
+      "text": "[{name}, ]tenha uma manhã\nserena e produtiva."
+    },
+    {
+      "id": "pt_morning_037",
+      "category": "morning",
+      "text": "Bom dia[, {name}].\nQue as coisas boas\nvenham até você hoje."
+    },
+    {
+      "id": "pt_morning_038",
+      "category": "morning",
+      "text": "[{name}, ]lembrei de você\nlogo cedinho.\nBom dia!"
+    },
+    {
+      "id": "pt_morning_039",
+      "category": "morning",
+      "text": "Que o seu dia seja\ndo tamanho dos seus sonhos.\nBom dia[, {name}]."
+    },
+    {
+      "id": "pt_morning_040",
+      "category": "morning",
+      "text": "[{name}, ]um dia de cada vez.\nHoje vai ser bom."
+    },
+    {
+      "id": "pt_morning_041",
+      "category": "morning",
+      "text": "Bom dia[, {name}]!\nQue não falte alegria\nnem paciência hoje."
+    },
+    {
+      "id": "pt_morning_042",
+      "category": "morning",
+      "text": "[{name}, ]que esta manhã\nrenove suas forças."
+    },
+    {
+      "id": "pt_morning_043",
+      "category": "morning",
+      "text": "Tudo bem por aí?\nBom dia[, {name}].\nUm abraço daqui."
+    },
+    {
+      "id": "pt_morning_044",
+      "category": "morning",
+      "text": "[{name}, ]o dia está lindo\ne eu desejo que você\ntambém esteja bem."
+    },
+    {
+      "id": "pt_morning_045",
+      "category": "morning",
+      "text": "Bom dia[, {name}].\nQue a manhã seja calma\ne o dia, feliz."
+    },
+    {
+      "id": "pt_morning_046",
+      "category": "morning",
+      "text": "[{name}, ]acorde devagar,\nagradeça e siga em frente."
+    },
+    {
+      "id": "pt_morning_047",
+      "category": "morning",
+      "text": "Mais um dia juntos,\nmesmo de longe.\nBom dia[, {name}]."
+    },
+    {
+      "id": "pt_morning_048",
+      "category": "morning",
+      "text": "[{name}, ]que hoje você\nencontre motivos\npara sorrir à toa."
+    },
+    {
+      "id": "pt_morning_049",
+      "category": "morning",
+      "text": "Bom dia[, {name}]!\nQue o seu café esteja\nquentinho e gostoso."
+    },
+    {
+      "id": "pt_morning_050",
+      "category": "morning",
+      "text": "[{name}, ]que o dia\ncomece bem\ne termine melhor."
+    },
+    {
+      "id": "pt_morning_051",
+      "category": "morning",
+      "text": "Sol lá fora,\ncarinho aqui dentro.\nBom dia[, {name}]."
+    },
+    {
+      "id": "pt_morning_052",
+      "category": "morning",
+      "text": "[{name}, ]que você tenha\numa manhã de paz\ne um dia de alegrias."
+    },
+    {
+      "id": "pt_morning_053",
+      "category": "morning",
+      "text": "Bom dia[, {name}].\nQue a esperança\nacorde com você hoje."
+    },
+    {
+      "id": "pt_morning_054",
+      "category": "morning",
+      "text": "[{name}, ]um bom dia\ncom todo o meu carinho."
+    },
+    {
+      "id": "pt_morning_055",
+      "category": "morning",
+      "text": "Hoje o dia promete.\nBom dia[, {name}]!"
+    },
+    {
+      "id": "pt_morning_056",
+      "category": "morning",
+      "text": "[{name}, ]que hoje seja\num dia leve e tranquilo."
+    },
+    {
+      "id": "pt_morning_057",
+      "category": "morning",
+      "text": "Bom dia[, {name}].\nNão esqueça de sorrir\ne de tomar seu café."
+    },
+    {
+      "id": "pt_morning_058",
+      "category": "morning",
+      "text": "[{name}, ]você é parte\ndas coisas boas\nda minha manhã."
+    },
+    {
+      "id": "pt_morning_059",
+      "category": "morning",
+      "text": "Bom dia[, {name}]!\nQue o seu dia seja\nbonito do começo ao fim."
+    },
+    {
+      "id": "pt_morning_060",
+      "category": "morning",
+      "text": "[{name}, ]aproveite o dia,\nele é todinho seu."
     },
     {
       "id": "pt_evening_001",
       "category": "evening",
-      "text": "Boa noite[, {name}]!\nQue o descanso seja tranquilo e o sono bem gostoso."
+      "text": "Boa noite[, {name}].\nDurma bem e descanse."
     },
     {
       "id": "pt_evening_002",
       "category": "evening",
-      "text": "Boa noite[, {name}]!\nUm abraço carinhoso e até amanhã."
+      "text": "[{name}, ]o dia acabou.\nAgora é hora de descansar."
+    },
+    {
+      "id": "pt_evening_003",
+      "category": "evening",
+      "text": "Boa noite[, {name}]!\nQue seu sono seja tranquilo\ne seus sonhos, bonitos."
+    },
+    {
+      "id": "pt_evening_004",
+      "category": "evening",
+      "text": "[{name}, ]deixe para amanhã\nas preocupações.\nBoa noite."
+    },
+    {
+      "id": "pt_evening_005",
+      "category": "evening",
+      "text": "Boa tarde[, {name}].\nComo está o seu dia?\nUm abraço."
+    },
+    {
+      "id": "pt_evening_006",
+      "category": "evening",
+      "text": "[{name}, ]que a noite\ntraga paz e descanso."
+    },
+    {
+      "id": "pt_evening_007",
+      "category": "evening",
+      "text": "Boa noite[, {name}].\nUm beijo e até amanhã."
+    },
+    {
+      "id": "pt_evening_008",
+      "category": "evening",
+      "text": "A lua já apareceu.\nBoa noite[, {name}].\nDurma com os anjos."
+    },
+    {
+      "id": "pt_evening_009",
+      "category": "evening",
+      "text": "[{name}, ]descanse bem.\nAmanhã é outro dia."
+    },
+    {
+      "id": "pt_evening_010",
+      "category": "evening",
+      "text": "Boa noite[, {name}].\nQue o seu coração\ndurma em paz."
+    },
+    {
+      "id": "pt_evening_011",
+      "category": "evening",
+      "text": "[{name}, ]você fez\no que pôde hoje.\nAgora, descanse."
+    },
+    {
+      "id": "pt_evening_012",
+      "category": "evening",
+      "text": "Boa tarde[, {name}]!\nQue o resto do dia\nseja leve e gostoso."
+    },
+    {
+      "id": "pt_evening_013",
+      "category": "evening",
+      "text": "[{name}, ]um chá quentinho,\numa cama macia\ne uma boa noite."
+    },
+    {
+      "id": "pt_evening_014",
+      "category": "evening",
+      "text": "Boa noite[, {name}].\nQue amanhã a gente\nacorde com saúde."
+    },
+    {
+      "id": "pt_evening_015",
+      "category": "evening",
+      "text": "As estrelas já brilham.\nBoa noite[, {name}]."
+    },
+    {
+      "id": "pt_evening_016",
+      "category": "evening",
+      "text": "[{name}, ]que a noite\nseja calma\ne o sono, profundo."
+    },
+    {
+      "id": "pt_evening_017",
+      "category": "evening",
+      "text": "Boa noite[, {name}].\nFico feliz em saber\nque você está bem."
+    },
+    {
+      "id": "pt_evening_018",
+      "category": "evening",
+      "text": "[{name}, ]encerre o dia\ncom gratidão no coração."
+    },
+    {
+      "id": "pt_evening_019",
+      "category": "evening",
+      "text": "Boa tarde[, {name}].\nPassando para mandar\num abraço bem carinhoso."
+    },
+    {
+      "id": "pt_evening_020",
+      "category": "evening",
+      "text": "[{name}, ]durma bem\ne acorde com disposição."
+    },
+    {
+      "id": "pt_evening_021",
+      "category": "evening",
+      "text": "Boa noite[, {name}]!\nDesligue a TV, apague a luz\ne descanse."
+    },
+    {
+      "id": "pt_evening_022",
+      "category": "evening",
+      "text": "[{name}, ]que o silêncio\nda noite traga sossego."
+    },
+    {
+      "id": "pt_evening_023",
+      "category": "evening",
+      "text": "Boa noite[, {name}].\nSaudade de vocês.\nLogo a gente se vê."
+    },
+    {
+      "id": "pt_evening_024",
+      "category": "evening",
+      "text": "[{name}, ]o dia foi longo.\nAgora, só descanso."
+    },
+    {
+      "id": "pt_evening_025",
+      "category": "evening",
+      "text": "Boa noite[, {name}].\nQue o sono chegue fácil\ne o descanso seja bom."
+    },
+    {
+      "id": "pt_evening_026",
+      "category": "evening",
+      "text": "[{name}, ]que esta noite\nseja de paz\npara toda a família."
+    },
+    {
+      "id": "pt_evening_027",
+      "category": "evening",
+      "text": "Fim de dia[, {name}].\nHora de colocar os pés\npara cima e descansar."
+    },
+    {
+      "id": "pt_evening_028",
+      "category": "evening",
+      "text": "Boa noite[, {name}].\nQue amanhã seja\nainda melhor que hoje."
+    },
+    {
+      "id": "pt_evening_029",
+      "category": "evening",
+      "text": "[{name}, ]agradeço pelo dia\ne desejo uma boa noite."
+    },
+    {
+      "id": "pt_evening_030",
+      "category": "evening",
+      "text": "Boa tarde[, {name}].\nJá fez uma pausa\npara o cafezinho?"
     },
     {
       "id": "pt_weekday_001",
@@ -38,32 +458,281 @@
       "weekdays": [
         1
       ],
-      "text": "Bom dia[, {name}]!\nSegunda-feira chegou. Que a semana comece com o pé direito."
+      "text": "Boa segunda-feira[, {name}]!\nQue a semana comece bem."
     },
     {
       "id": "pt_weekday_002",
       "category": "weekday",
       "weekdays": [
-        5
+        1
       ],
-      "text": "Sextou[, {name}]!\nQue o fim de semana venha cheio de coisas boas."
+      "text": "[{name}, ]chegou a segunda.\nVamos com calma\ne com fé."
     },
     {
       "id": "pt_weekday_003",
       "category": "weekday",
       "weekdays": [
-        6,
-        7
+        1
       ],
-      "text": "Bom fim de semana[, {name}]!\nQue seja de descanso, família reunida e muita paz."
+      "text": "Bom dia[, {name}].\nQue esta segunda-feira\nseja leve para você."
     },
     {
       "id": "pt_weekday_004",
       "category": "weekday",
       "weekdays": [
+        1
+      ],
+      "text": "[{name}, ]semana nova,\nesperanças novas.\nBoa segunda!"
+    },
+    {
+      "id": "pt_weekday_005",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "Segunda-feira é dia\nde recomeçar.\nBom dia[, {name}]."
+    },
+    {
+      "id": "pt_weekday_006",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "Boa terça-feira[, {name}]!\nQue hoje seja um bom dia."
+    },
+    {
+      "id": "pt_weekday_007",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}, ]a terça-feira\nchegou de mansinho.\nTenha um ótimo dia."
+    },
+    {
+      "id": "pt_weekday_008",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "Bom dia[, {name}].\nTerça-feira é dia\nde seguir em frente."
+    },
+    {
+      "id": "pt_weekday_009",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}, ]que esta terça\ntraga boas notícias."
+    },
+    {
+      "id": "pt_weekday_010",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "Feliz terça-feira[, {name}].\nUm abraço carinhoso."
+    },
+    {
+      "id": "pt_weekday_011",
+      "category": "weekday",
+      "weekdays": [
         3
       ],
-      "text": "Bom dia[, {name}]!\nQuarta-feira, metade da semana já foi. Estamos quase lá!"
+      "text": "Boa quarta-feira[, {name}]!\nA semana já está na metade."
+    },
+    {
+      "id": "pt_weekday_012",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}, ]quarta-feira\né dia de respirar fundo\ne continuar."
+    },
+    {
+      "id": "pt_weekday_013",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "Bom dia[, {name}].\nQue esta quarta-feira\nseja cheia de paz."
+    },
+    {
+      "id": "pt_weekday_014",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}, ]meio da semana,\nmetade do caminho.\nForça e bom dia."
+    },
+    {
+      "id": "pt_weekday_015",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "Quarta-feira chegou.\nBom dia para você[, {name}]."
+    },
+    {
+      "id": "pt_weekday_016",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "Boa quinta-feira[, {name}]!\nO fim de semana está perto."
+    },
+    {
+      "id": "pt_weekday_017",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}, ]que a quinta-feira\nseja produtiva e feliz."
+    },
+    {
+      "id": "pt_weekday_018",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "Bom dia[, {name}].\nQuinta-feira é dia\nde esperança renovada."
+    },
+    {
+      "id": "pt_weekday_019",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}, ]falta pouco\npara o descanso.\nBoa quinta!"
+    },
+    {
+      "id": "pt_weekday_020",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "Quinta-feira bonita\npara você[, {name}].\nUm abraço."
+    },
+    {
+      "id": "pt_weekday_021",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Sextou[, {name}]!\nQue o dia seja ótimo\ne o fim de semana também."
+    },
+    {
+      "id": "pt_weekday_022",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}, ]boa sexta-feira.\nQue a semana termine bem."
+    },
+    {
+      "id": "pt_weekday_023",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Bom dia[, {name}].\nSexta-feira chegou\ncom cheiro de descanso."
+    },
+    {
+      "id": "pt_weekday_024",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}, ]feliz sexta-feira.\nVocê merece um bom\nfim de semana."
+    },
+    {
+      "id": "pt_weekday_025",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Sexta-feira é dia\nde agradecer pela semana.\nBom dia[, {name}]."
+    },
+    {
+      "id": "pt_weekday_026",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "Bom sábado[, {name}]!\nDia de descansar\ne estar com quem a gente ama."
+    },
+    {
+      "id": "pt_weekday_027",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name}, ]sábado é dia\nde café sem pressa."
+    },
+    {
+      "id": "pt_weekday_028",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "Feliz sábado[, {name}].\nAproveite o dia\ndo jeitinho que gostar."
+    },
+    {
+      "id": "pt_weekday_029",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name}, ]que o sábado\nseja leve e alegre."
+    },
+    {
+      "id": "pt_weekday_030",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "Bom domingo[, {name}]!\nDia de família\ne de almoço gostoso."
+    },
+    {
+      "id": "pt_weekday_031",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name}, ]domingo é dia\nde descansar o corpo\ne a alma."
+    },
+    {
+      "id": "pt_weekday_032",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "Feliz domingo[, {name}].\nQue a paz esteja\nna sua casa hoje."
+    },
+    {
+      "id": "pt_weekday_033",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name}, ]que o domingo\nrenove as forças\npara a nova semana."
+    },
+    {
+      "id": "pt_weekday_034",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "Bom fim de semana[, {name}]!\nDescanse e aproveite."
+    },
+    {
+      "id": "pt_weekday_035",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "[{name}, ]chegou\no fim de semana.\nHora de matar a saudade."
     },
     {
       "id": "pt_season_001",
@@ -71,74 +740,1091 @@
       "seasons": [
         "spring"
       ],
-      "text": "Bom dia[, {name}]!\nA primavera chegou com flores e dias mais coloridos."
+      "text": "[{name}, ]a primavera chegou\ncheia de flores e cores."
     },
     {
       "id": "pt_season_002",
       "category": "season",
       "seasons": [
-        "summer"
+        "spring"
       ],
-      "text": "Bom dia[, {name}]!\nCalorão de verão pede água fresquinha e roupa leve."
+      "text": "Bom dia[, {name}]!\nQue a primavera\nfloresça no seu coração."
     },
     {
       "id": "pt_season_003",
       "category": "season",
       "seasons": [
-        "autumn"
+        "spring"
       ],
-      "text": "Bom dia[, {name}]!\nO outono trouxe um ventinho gostoso. Que o dia seja sereno."
+      "text": "[{name}, ]as flores voltaram\ne a alegria também."
     },
     {
       "id": "pt_season_004",
       "category": "season",
       "seasons": [
+        "spring"
+      ],
+      "text": "Feliz primavera[, {name}].\nQue seus dias sejam\nperfumados como flores."
+    },
+    {
+      "id": "pt_season_005",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]que esta primavera\ntraga novos começos."
+    },
+    {
+      "id": "pt_season_006",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "Os jardins estão floridos.\nBom dia[, {name}]."
+    },
+    {
+      "id": "pt_season_007",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]na primavera\ntudo renasce.\nQue você também floresça."
+    },
+    {
+      "id": "pt_season_008",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "Bom dia[, {name}].\nDia de primavera:\nabra a janela e respire."
+    },
+    {
+      "id": "pt_season_009",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]o verão chegou.\nBeba bastante água\ne aproveite o sol."
+    },
+    {
+      "id": "pt_season_010",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Bom dia[, {name}]!\nDias longos de verão\npedem calma e sorvete."
+    },
+    {
+      "id": "pt_season_011",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]que o verão\ntraga dias alegres\ne noites fresquinhas."
+    },
+    {
+      "id": "pt_season_012",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Feliz verão[, {name}].\nMuito sol, muita água\ne muita alegria."
+    },
+    {
+      "id": "pt_season_013",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]no calor do verão,\ncuide-se bem\ne fique na sombra."
+    },
+    {
+      "id": "pt_season_014",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Tarde de verão\npede um suco gelado.\nBoa tarde[, {name}]."
+    },
+    {
+      "id": "pt_season_015",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]que este verão\nseja de bons encontros."
+    },
+    {
+      "id": "pt_season_016",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Bom dia de verão[, {name}].\nQue o seu dia brilhe\ncomo o sol lá fora."
+    },
+    {
+      "id": "pt_season_017",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]o outono chegou\ncom dias mais suaves."
+    },
+    {
+      "id": "pt_season_018",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Bom dia[, {name}].\nAs folhas caem no outono\ne a vida se renova."
+    },
+    {
+      "id": "pt_season_019",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]que o outono\ntraga calma\ne boas lembranças."
+    },
+    {
+      "id": "pt_season_020",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Feliz outono[, {name}].\nTempo bom para um chá\ne uma boa conversa."
+    },
+    {
+      "id": "pt_season_021",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]as tardes de outono\nsão um convite\npara desacelerar."
+    },
+    {
+      "id": "pt_season_022",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Bom dia de outono[, {name}]!\nAproveite o ar fresquinho."
+    },
+    {
+      "id": "pt_season_023",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]no outono\na natureza ensina\na deixar ir o que pesa."
+    },
+    {
+      "id": "pt_season_024",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Outono bonito lá fora.\nUm abraço quentinho\npara você[, {name}]."
+    },
+    {
+      "id": "pt_season_025",
+      "category": "season",
+      "seasons": [
         "winter"
       ],
-      "text": "Bom dia[, {name}]!\nFriozinho de inverno pede agasalho e um café bem quente."
+      "text": "[{name}, ]o inverno chegou.\nNão esqueça o agasalho."
+    },
+    {
+      "id": "pt_season_026",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Bom dia[, {name}]!\nManhã fria de inverno\npede um café bem quente."
+    },
+    {
+      "id": "pt_season_027",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]que o inverno\nseja aconchegante\ne cheio de carinho."
+    },
+    {
+      "id": "pt_season_028",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Feliz inverno[, {name}].\nCobertor, sopa quentinha\ne coração aquecido."
+    },
+    {
+      "id": "pt_season_029",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]no frio do inverno,\ncuide da garganta\ne não saia sem casaco."
+    },
+    {
+      "id": "pt_season_030",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Dia frio de inverno.\nBom dia[, {name}].\nUm chocolate quente cai bem."
+    },
+    {
+      "id": "pt_season_031",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]as noites de inverno\npedem meia, manta\ne um bom chá."
+    },
+    {
+      "id": "pt_season_032",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Bom dia de inverno[, {name}].\nQue o seu dia seja\nquentinho por dentro."
+    },
+    {
+      "id": "pt_season_033",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]dia de calor hoje.\nBeba muita água\ne fique no fresquinho."
+    },
+    {
+      "id": "pt_season_034",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Bom dia[, {name}]!\nA chuva lá fora\nlava a alma e refresca."
+    },
+    {
+      "id": "pt_season_035",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]que a brisa\nda manhã traga\npaz e frescor."
+    },
+    {
+      "id": "pt_season_036",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Dia nublado[, {name}].\nMas o carinho\ncontinua brilhando."
+    },
+    {
+      "id": "pt_season_037",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]o sol está forte.\nUse chapéu e protetor."
+    },
+    {
+      "id": "pt_season_038",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Bom dia[, {name}].\nDia de chuva é bom\npara um café com bolo."
+    },
+    {
+      "id": "pt_season_039",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]que calor, hein?\nUm copo de água fresca\ne um bom dia para você."
+    },
+    {
+      "id": "pt_season_040",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Depois da chuva\nsempre vem o sol.\nBom dia[, {name}]."
     },
     {
       "id": "pt_holiday_001",
       "category": "holiday",
       "holiday": "christmas",
-      "text": "Feliz Natal[, {name}]!\nQue a casa se encha de amor, paz e família reunida."
-    },
-    {
-      "id": "pt_birthday_001",
-      "category": "birthday",
-      "text": "Feliz aniversário[, {name}]!\nMuitos anos de vida, com saúde e alegria."
-    },
-    {
-      "id": "pt_thanks_001",
-      "category": "thanks",
-      "text": "[{name}, ]gratidão por tudo!\nO carinho de sempre faz toda a diferença."
-    },
-    {
-      "id": "pt_cheer_001",
-      "category": "cheer",
-      "text": "Força[, {name}]!\nTudo passa, e dias melhores virão."
-    },
-    {
-      "id": "pt_health_001",
-      "category": "health",
-      "text": "Bom dia[, {name}]!\nLembrete do dia: beber água e fazer uma caminhada curta."
-    },
-    {
-      "id": "pt_blessing_001",
-      "category": "blessing",
-      "text": "[{name}, ]que a paz e a alegria\nacompanhem cada passo de hoje."
+      "text": "Feliz Natal[, {name}]!\nQue a sua casa se encha\nde amor e alegria."
     },
     {
       "id": "pt_holiday_002",
       "category": "holiday",
-      "holiday": "new_year",
-      "text": "Feliz Ano Novo[, {name}]!\nQue este ano traga saúde e alegria."
+      "holiday": "christmas",
+      "text": "[{name}, ]que o Natal\nreúna quem a gente ama\nem volta da mesa."
     },
     {
       "id": "pt_holiday_003",
       "category": "holiday",
+      "holiday": "christmas",
+      "text": "Feliz Natal[, {name}].\nUm abraço apertado\ne muita paz."
+    },
+    {
+      "id": "pt_holiday_004",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]que a magia do Natal\nilumine o seu lar."
+    },
+    {
+      "id": "pt_holiday_005",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Boas festas[, {name}]!\nQue não falte carinho\nnem boa companhia."
+    },
+    {
+      "id": "pt_holiday_006",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]que a ceia de Natal\nseja farta de alegria\ne de abraços."
+    },
+    {
+      "id": "pt_holiday_007",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Feliz Natal[, {name}].\nSaudade de estarmos\ntodos juntos."
+    },
+    {
+      "id": "pt_holiday_008",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]que o espírito\ndo Natal fique\no ano inteiro."
+    },
+    {
+      "id": "pt_holiday_009",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Natal é tempo de\nperdoar e abraçar.\nFeliz Natal[, {name}]."
+    },
+    {
+      "id": "pt_holiday_010",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]que este Natal\ntraga paz e união\npara toda a família."
+    },
+    {
+      "id": "pt_holiday_011",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Feliz Natal[, {name}]!\nQue a luz desta data\naqueça o seu coração."
+    },
+    {
+      "id": "pt_holiday_012",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]a árvore\nestá montada\ne o coração, em festa."
+    },
+    {
+      "id": "pt_holiday_013",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Boas festas[, {name}].\nQue a mesa esteja cheia\ne a casa, também."
+    },
+    {
+      "id": "pt_holiday_014",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]um Natal\ncom saúde, paz\ne muito amor."
+    },
+    {
+      "id": "pt_holiday_015",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Feliz Natal[, {name}].\nMesmo longe, você está\nno meu coração."
+    },
+    {
+      "id": "pt_holiday_016",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]que as luzes\ndo Natal brilhem\nnos seus olhos."
+    },
+    {
+      "id": "pt_holiday_017",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Noite de Natal,\nnoite de família.\nFeliz Natal[, {name}]!"
+    },
+    {
+      "id": "pt_holiday_018",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]desejo um Natal\nsimples, gostoso\ne cheio de carinho."
+    },
+    {
+      "id": "pt_holiday_019",
+      "category": "holiday",
       "holiday": "new_year",
-      "text": "Feliz Ano Novo[, {name}]!\nQue não faltem paz e bons momentos."
+      "text": "Feliz Ano Novo[, {name}]!\nMuita saúde e paz\nno ano que chega."
+    },
+    {
+      "id": "pt_holiday_020",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]que o ano novo\nvenha cheio\nde recomeços bonitos."
+    },
+    {
+      "id": "pt_holiday_021",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Feliz Ano Novo[, {name}].\nQue os sonhos\nvirem realidade."
+    },
+    {
+      "id": "pt_holiday_022",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]um ano novo\né uma página em branco.\nQue seja bem escrita."
+    },
+    {
+      "id": "pt_holiday_023",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Boas entradas[, {name}]!\nQue o ano que vem\nseja generoso com você."
+    },
+    {
+      "id": "pt_holiday_024",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]que no ano novo\nnão falte saúde\nnem motivos para sorrir."
+    },
+    {
+      "id": "pt_holiday_025",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Feliz Ano Novo[, {name}].\nQue bom ter você\npor mais um ano."
+    },
+    {
+      "id": "pt_holiday_026",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]que o ano que chega\ntraga paz para o mundo\ne para a nossa casa."
+    },
+    {
+      "id": "pt_holiday_027",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Ano novo, vida nova.\nFeliz Ano Novo[, {name}]!"
+    },
+    {
+      "id": "pt_holiday_028",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]que você tenha\num ano de muita saúde\ne muita tranquilidade."
+    },
+    {
+      "id": "pt_holiday_029",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Feliz Ano Novo[, {name}].\nQue a família continue\nunida e feliz."
+    },
+    {
+      "id": "pt_holiday_030",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]deixe o que passou\ne abrace o que vem."
+    },
+    {
+      "id": "pt_holiday_031",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Feliz Ano Novo[, {name}]!\nMuito amor, paz\ne boas surpresas."
+    },
+    {
+      "id": "pt_holiday_032",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]que cada dia\ndo ano novo\ntraga uma alegria."
+    },
+    {
+      "id": "pt_holiday_033",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Boas festas[, {name}].\nE um ano novo\ncheio de luz."
+    },
+    {
+      "id": "pt_holiday_034",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]brindo à sua saúde\ne à sua felicidade.\nFeliz Ano Novo."
+    },
+    {
+      "id": "pt_holiday_035",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Feliz Ano Novo[, {name}].\nQue a gente se veja mais\ne se abrace mais."
+    },
+    {
+      "id": "pt_birthday_001",
+      "category": "birthday",
+      "text": "Feliz aniversário[, {name}]!\nMuita saúde e alegria\nneste novo ano de vida."
+    },
+    {
+      "id": "pt_birthday_002",
+      "category": "birthday",
+      "text": "[{name}, ]parabéns!\nQue o seu dia\nseja muito especial."
+    },
+    {
+      "id": "pt_birthday_003",
+      "category": "birthday",
+      "text": "Parabéns[, {name}]!\nQue a vida te dê\ntudo de bom."
+    },
+    {
+      "id": "pt_birthday_004",
+      "category": "birthday",
+      "text": "[{name}, ]hoje o dia é seu.\nAproveite cada minuto."
+    },
+    {
+      "id": "pt_birthday_005",
+      "category": "birthday",
+      "text": "Feliz aniversário[, {name}].\nQue venham muitos\nanos felizes pela frente."
+    },
+    {
+      "id": "pt_birthday_006",
+      "category": "birthday",
+      "text": "Parabéns[, {name}]!\nUm abraço bem apertado,\nmesmo de longe."
+    },
+    {
+      "id": "pt_birthday_007",
+      "category": "birthday",
+      "text": "Hoje é dia de bolo,\nabraço e parabéns.\nFeliz aniversário[, {name}]!"
+    },
+    {
+      "id": "pt_birthday_008",
+      "category": "birthday",
+      "text": "[{name}, ]que o seu novo ano\nseja cheio de saúde\ne de boas surpresas."
+    },
+    {
+      "id": "pt_birthday_009",
+      "category": "birthday",
+      "text": "Parabéns[, {name}].\nVocê deixa a vida\nde todos nós mais bonita."
+    },
+    {
+      "id": "pt_birthday_010",
+      "category": "birthday",
+      "text": "[{name}, ]muitos anos de vida\ne muitas alegrias."
+    },
+    {
+      "id": "pt_birthday_011",
+      "category": "birthday",
+      "text": "Feliz aniversário[, {name}]!\nQue o seu dia seja doce\ncomo um pedaço de bolo."
+    },
+    {
+      "id": "pt_birthday_012",
+      "category": "birthday",
+      "text": "[{name}, ]mais um ano\nde vida, mais um motivo\npara comemorar."
+    },
+    {
+      "id": "pt_birthday_013",
+      "category": "birthday",
+      "text": "Hoje a família toda\ncomemora com você.\nParabéns[, {name}]!"
+    },
+    {
+      "id": "pt_birthday_014",
+      "category": "birthday",
+      "text": "[{name}, ]que a alegria\nde hoje dure\no ano inteiro."
+    },
+    {
+      "id": "pt_birthday_015",
+      "category": "birthday",
+      "text": "Feliz aniversário[, {name}].\nQue bom que você existe."
+    },
+    {
+      "id": "pt_birthday_016",
+      "category": "birthday",
+      "text": "[{name}, ]que todos os seus\ndesejos se realizem."
+    },
+    {
+      "id": "pt_birthday_017",
+      "category": "birthday",
+      "text": "Parabéns[, {name}]!\nAssopre as velinhas\ne faça um pedido."
+    },
+    {
+      "id": "pt_birthday_018",
+      "category": "birthday",
+      "text": "[{name}, ]o tempo passa,\nmas o carinho só cresce.\nFeliz aniversário."
+    },
+    {
+      "id": "pt_birthday_019",
+      "category": "birthday",
+      "text": "Um feliz aniversário\ncom todo o meu amor\npara você[, {name}]."
+    },
+    {
+      "id": "pt_birthday_020",
+      "category": "birthday",
+      "text": "[{name}, ]celebre o seu dia\ncom quem você ama."
+    },
+    {
+      "id": "pt_thanks_001",
+      "category": "thanks",
+      "text": "[{name}, ]agradeço\npor você fazer parte\nda minha vida."
+    },
+    {
+      "id": "pt_thanks_002",
+      "category": "thanks",
+      "text": "Gratidão por ter você\npor perto[, {name}]."
+    },
+    {
+      "id": "pt_thanks_003",
+      "category": "thanks",
+      "text": "[{name}, ]seu carinho\nfaz toda a diferença."
+    },
+    {
+      "id": "pt_thanks_004",
+      "category": "thanks",
+      "text": "Bom dia[, {name}].\nHoje acordei com\no coração cheio de gratidão."
+    },
+    {
+      "id": "pt_thanks_005",
+      "category": "thanks",
+      "text": "[{name}, ]agradeço\ncada gesto de carinho."
+    },
+    {
+      "id": "pt_thanks_006",
+      "category": "thanks",
+      "text": "Que sorte a minha\nter você[, {name}]."
+    },
+    {
+      "id": "pt_thanks_007",
+      "category": "thanks",
+      "text": "[{name}, ]sua ajuda veio\nna hora certa.\nIsso não tem preço."
+    },
+    {
+      "id": "pt_thanks_008",
+      "category": "thanks",
+      "text": "Agradeço todo dia\npela família que tenho.\nBom dia[, {name}]."
+    },
+    {
+      "id": "pt_thanks_009",
+      "category": "thanks",
+      "text": "[{name}, ]um muito obrigado\ndo fundo do coração."
+    },
+    {
+      "id": "pt_thanks_010",
+      "category": "thanks",
+      "text": "Gratidão pelo dia de hoje\ne por você[, {name}]."
+    },
+    {
+      "id": "pt_thanks_011",
+      "category": "thanks",
+      "text": "[{name}, ]agradeço por estar\nsempre presente\nquando eu preciso."
+    },
+    {
+      "id": "pt_thanks_012",
+      "category": "thanks",
+      "text": "[{name}, ]sua amizade\né um presente\nque eu guardo com carinho."
+    },
+    {
+      "id": "pt_thanks_013",
+      "category": "thanks",
+      "text": "Hoje eu só quero agradecer\npor tudo[, {name}]."
+    },
+    {
+      "id": "pt_thanks_014",
+      "category": "thanks",
+      "text": "[{name}, ]agradeço\npelas conversas, risadas\ne pelo cafezinho."
+    },
+    {
+      "id": "pt_thanks_015",
+      "category": "thanks",
+      "text": "Que bom poder contar\ncom você[, {name}].\nGratidão."
+    },
+    {
+      "id": "pt_thanks_016",
+      "category": "thanks",
+      "text": "[{name}, ]sua paciência\ne seu carinho\nme ensinam muito."
+    },
+    {
+      "id": "pt_thanks_017",
+      "category": "thanks",
+      "text": "Agradeço à vida\npor me dar você\nde presente[, {name}]."
+    },
+    {
+      "id": "pt_thanks_018",
+      "category": "thanks",
+      "text": "[{name}, ]agradeço pela visita.\nA casa fica mais alegre\ncom você."
+    },
+    {
+      "id": "pt_thanks_019",
+      "category": "thanks",
+      "text": "Gratidão[, {name}].\nPelas pequenas coisas\nque fazem um grande bem."
+    },
+    {
+      "id": "pt_thanks_020",
+      "category": "thanks",
+      "text": "[{name}, ]você cuidou de mim\nquando precisei.\nNunca vou esquecer."
+    },
+    {
+      "id": "pt_thanks_021",
+      "category": "thanks",
+      "text": "Um coração agradecido\nmanda um abraço\npara você[, {name}]."
+    },
+    {
+      "id": "pt_thanks_022",
+      "category": "thanks",
+      "text": "[{name}, ]agradeço\npela mensagem.\nEla alegrou o meu dia."
+    },
+    {
+      "id": "pt_thanks_023",
+      "category": "thanks",
+      "text": "Família é tudo.\nAgradeço por\nter você[, {name}]."
+    },
+    {
+      "id": "pt_thanks_024",
+      "category": "thanks",
+      "text": "[{name}, ]cada dia ao seu lado\né motivo de gratidão."
+    },
+    {
+      "id": "pt_thanks_025",
+      "category": "thanks",
+      "text": "Agradecer faz bem.\nPor isso, agradeço\na você[, {name}]."
+    },
+    {
+      "id": "pt_cheer_001",
+      "category": "cheer",
+      "text": "[{name}, ]dias difíceis\ntambém passam.\nEstou aqui com você."
+    },
+    {
+      "id": "pt_cheer_002",
+      "category": "cheer",
+      "text": "Calma[, {name}].\nTudo vai se ajeitar,\nno tempo certo."
+    },
+    {
+      "id": "pt_cheer_003",
+      "category": "cheer",
+      "text": "[{name}, ]um passo\nde cada vez.\nVocê consegue."
+    },
+    {
+      "id": "pt_cheer_004",
+      "category": "cheer",
+      "text": "Não desanime[, {name}].\nDepois da tempestade\nvem a calmaria."
+    },
+    {
+      "id": "pt_cheer_005",
+      "category": "cheer",
+      "text": "[{name}, ]você é mais forte\ndo que imagina."
+    },
+    {
+      "id": "pt_cheer_006",
+      "category": "cheer",
+      "text": "Estou torcendo\npor você[, {name}].\nVai dar tudo certo."
+    },
+    {
+      "id": "pt_cheer_007",
+      "category": "cheer",
+      "text": "[{name}, ]respire fundo.\nAmanhã será mais leve."
+    },
+    {
+      "id": "pt_cheer_008",
+      "category": "cheer",
+      "text": "Se precisar de mim,\né só chamar[, {name}]."
+    },
+    {
+      "id": "pt_cheer_009",
+      "category": "cheer",
+      "text": "[{name}, ]nenhuma dor\ndura para sempre.\nCoragem."
+    },
+    {
+      "id": "pt_cheer_010",
+      "category": "cheer",
+      "text": "Ânimo[, {name}]!\nVocê já venceu\ncoisas mais difíceis."
+    },
+    {
+      "id": "pt_cheer_011",
+      "category": "cheer",
+      "text": "[{name}, ]tenha paciência\ncom o seu tempo."
+    },
+    {
+      "id": "pt_cheer_012",
+      "category": "cheer",
+      "text": "Um abraço de força\npara você[, {name}].\nEstamos juntos."
+    },
+    {
+      "id": "pt_cheer_013",
+      "category": "cheer",
+      "text": "[{name}, ]chorar\ntambém faz bem.\nDepois, levante a cabeça."
+    },
+    {
+      "id": "pt_cheer_014",
+      "category": "cheer",
+      "text": "Não está fácil,\neu sei[, {name}].\nMas você não está só."
+    },
+    {
+      "id": "pt_cheer_015",
+      "category": "cheer",
+      "text": "[{name}, ]acredite em você.\nEu acredito."
+    },
+    {
+      "id": "pt_cheer_016",
+      "category": "cheer",
+      "text": "Fé e coragem[, {name}].\nTudo passa."
+    },
+    {
+      "id": "pt_cheer_017",
+      "category": "cheer",
+      "text": "[{name}, ]hoje pode ser difícil,\nmas não vai ser sempre assim."
+    },
+    {
+      "id": "pt_cheer_018",
+      "category": "cheer",
+      "text": "Devagar também se chega.\nSiga em frente[, {name}]."
+    },
+    {
+      "id": "pt_cheer_019",
+      "category": "cheer",
+      "text": "[{name}, ]você não precisa\ndar conta de tudo\nde uma vez só."
+    },
+    {
+      "id": "pt_cheer_020",
+      "category": "cheer",
+      "text": "Força[, {name}].\nA família toda\nestá com você."
+    },
+    {
+      "id": "pt_cheer_021",
+      "category": "cheer",
+      "text": "[{name}, ]tudo tem\no seu tempo.\nO seu também vai chegar."
+    },
+    {
+      "id": "pt_cheer_022",
+      "category": "cheer",
+      "text": "Coragem[, {name}].\nO sol sempre volta\na brilhar."
+    },
+    {
+      "id": "pt_cheer_023",
+      "category": "cheer",
+      "text": "[{name}, ]você é capaz\nde recomeçar\nquantas vezes precisar."
+    },
+    {
+      "id": "pt_cheer_024",
+      "category": "cheer",
+      "text": "Não se cobre tanto[, {name}].\nVocê está indo bem."
+    },
+    {
+      "id": "pt_cheer_025",
+      "category": "cheer",
+      "text": "[{name}, ]um dia ruim\nnão é uma vida ruim."
+    },
+    {
+      "id": "pt_health_001",
+      "category": "health",
+      "text": "Bom dia[, {name}].\nNão esqueça de beber água\nao longo do dia."
+    },
+    {
+      "id": "pt_health_002",
+      "category": "health",
+      "text": "[{name}, ]que tal uma\ncaminhada leve hoje?"
+    },
+    {
+      "id": "pt_health_003",
+      "category": "health",
+      "text": "Saúde em primeiro lugar.\nCuide-se bem[, {name}]."
+    },
+    {
+      "id": "pt_health_004",
+      "category": "health",
+      "text": "[{name}, ]descanse quando\no corpo pedir."
+    },
+    {
+      "id": "pt_health_005",
+      "category": "health",
+      "text": "Durma cedo hoje[, {name}].\nO corpo agradece."
+    },
+    {
+      "id": "pt_health_006",
+      "category": "health",
+      "text": "[{name}, ]está frio lá fora.\nSaia com agasalho."
+    },
+    {
+      "id": "pt_health_007",
+      "category": "health",
+      "text": "[{name}, ]que tal começar\ncom um copo de água\ne um bom alongamento?"
+    },
+    {
+      "id": "pt_health_008",
+      "category": "health",
+      "text": "[{name}, ]capriche na fruta\ne no prato colorido."
+    },
+    {
+      "id": "pt_health_009",
+      "category": "health",
+      "text": "Cuide da sua saúde[, {name}].\nVocê é muito importante\npara nós."
+    },
+    {
+      "id": "pt_health_010",
+      "category": "health",
+      "text": "[{name}, ]faça uma pausa.\nLevante, estique as pernas\ne respire."
+    },
+    {
+      "id": "pt_health_011",
+      "category": "health",
+      "text": "[{name}, ]coma devagar\ne aproveite\ncada refeição."
+    },
+    {
+      "id": "pt_health_012",
+      "category": "health",
+      "text": "Sol da manhã\ne uma voltinha no quarteirão.\nBom dia[, {name}]."
+    },
+    {
+      "id": "pt_health_013",
+      "category": "health",
+      "text": "[{name}, ]não esqueça\ndo chapéu\nse for sair no sol."
+    },
+    {
+      "id": "pt_health_014",
+      "category": "health",
+      "text": "Boa noite[, {name}].\nDesligue o celular\ne durma bem."
+    },
+    {
+      "id": "pt_health_015",
+      "category": "health",
+      "text": "[{name}, ]a consulta\nestá em dia?\nCuidar de si é amor."
+    },
+    {
+      "id": "pt_health_016",
+      "category": "health",
+      "text": "Mexa o corpo[, {name}].\nDançar na cozinha\ntambém vale."
+    },
+    {
+      "id": "pt_health_017",
+      "category": "health",
+      "text": "[{name}, ]beba um chá,\ndescanse os pés\ne se cuide."
+    },
+    {
+      "id": "pt_health_018",
+      "category": "health",
+      "text": "Respire fundo[, {name}].\nTrês vezes, bem devagar."
+    },
+    {
+      "id": "pt_health_019",
+      "category": "health",
+      "text": "[{name}, ]dia quente hoje.\nBeba água\nmesmo sem sede."
+    },
+    {
+      "id": "pt_health_020",
+      "category": "health",
+      "text": "Saúde é o melhor presente.\nCuide bem dela[, {name}]."
+    },
+    {
+      "id": "pt_blessing_001",
+      "category": "blessing",
+      "text": "[{name}, ]que a paz\nesteja sempre com você."
+    },
+    {
+      "id": "pt_blessing_002",
+      "category": "blessing",
+      "text": "Que a vida te sorria\nhoje e sempre[, {name}]."
+    },
+    {
+      "id": "pt_blessing_003",
+      "category": "blessing",
+      "text": "[{name}, ]que não falte\nsaúde, amor\ne pão na sua mesa."
+    },
+    {
+      "id": "pt_blessing_004",
+      "category": "blessing",
+      "text": "[{name}, ]que o seu caminho\nseja iluminado\ne cheio de boas pessoas."
+    },
+    {
+      "id": "pt_blessing_005",
+      "category": "blessing",
+      "text": "Muita luz[, {name}].\nQue tudo de bom\nchegue até você."
+    },
+    {
+      "id": "pt_blessing_006",
+      "category": "blessing",
+      "text": "[{name}, ]que a sua casa\ntenha sempre alegria\ne portas abertas."
+    },
+    {
+      "id": "pt_blessing_007",
+      "category": "blessing",
+      "text": "Que o bem\nsempre encontre\nvocê[, {name}]."
+    },
+    {
+      "id": "pt_blessing_008",
+      "category": "blessing",
+      "text": "[{name}, ]que você tenha\nproteção, saúde\ne muitos dias felizes."
+    },
+    {
+      "id": "pt_blessing_009",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "Deus te abençoe[, {name}].\nQue Ele guarde\nos seus passos hoje."
+    },
+    {
+      "id": "pt_blessing_010",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "[{name}, ]que Deus abençoe\nvocê e toda a família."
+    },
+    {
+      "id": "pt_blessing_011",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "Bom dia[, {name}].\nQue Jesus abençoe\no seu dia e o seu lar."
+    },
+    {
+      "id": "pt_blessing_012",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "[{name}, ]que você tenha\npaz e serenidade\nem cada passo."
+    },
+    {
+      "id": "pt_blessing_013",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "[{name}, ]que todos os seres\nvivam em paz.\nE você também."
+    },
+    {
+      "id": "pt_blessing_014",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "Que a compaixão\nguie o seu dia[, {name}]."
+    },
+    {
+      "id": "pt_blessing_015",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "[{name}, ]que o divino\nilumine o seu caminho."
+    },
+    {
+      "id": "pt_blessing_016",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "Namastê[, {name}].\nQue Deus traga luz\npara a sua família."
+    },
+    {
+      "id": "pt_blessing_017",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "[{name}, ]que a luz divina\ntraga prosperidade\ne harmonia ao seu lar."
+    },
+    {
+      "id": "pt_blessing_018",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "[{name}, ]que Allah\nproteja você e sua família."
+    },
+    {
+      "id": "pt_blessing_019",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "Que a paz de Allah\nesteja com você[, {name}]."
+    },
+    {
+      "id": "pt_blessing_020",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "[{name}, ]que Allah abençoe\no seu dia\ne ilumine o seu coração."
     }
   ]
 }

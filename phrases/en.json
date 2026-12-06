@@ -5,32 +5,452 @@
     {
       "id": "en_morning_001",
       "category": "morning",
-      "text": "Good morning[, {name}]!\nWishing you a day full of smiles."
+      "text": "Good morning[, {name}]!\nWishing you a day\nfull of smiles."
     },
     {
       "id": "en_morning_002",
       "category": "morning",
-      "text": "Rise and shine[, {name}]!\nHope you slept well and woke up rested."
+      "text": "Rise and shine[, {name}].\nHope you slept well\nand woke up rested."
     },
     {
       "id": "en_morning_003",
       "category": "morning",
-      "text": "Good morning[, {name}].\nA fresh new day is here. Enjoy every moment of it."
+      "text": "Morning[, {name}]!\nPour a cup of coffee\nand take it slow today."
     },
     {
       "id": "en_morning_004",
       "category": "morning",
-      "text": "Morning[, {name}]!\nPour a cup of coffee and have a lovely day."
+      "text": "[{name}, ]good morning.\nThinking of you\nas the day begins."
+    },
+    {
+      "id": "en_morning_005",
+      "category": "morning",
+      "text": "Hello[, {name}]!\nA brand new day is here.\nMake it a good one."
+    },
+    {
+      "id": "en_morning_006",
+      "category": "morning",
+      "text": "A new day[, {name}].\nI hope it treats you kindly."
+    },
+    {
+      "id": "en_morning_007",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nMay today bring you\nsomething to smile about."
+    },
+    {
+      "id": "en_morning_008",
+      "category": "morning",
+      "text": "[{name}, ]wishing you\na calm and happy morning."
+    },
+    {
+      "id": "en_morning_009",
+      "category": "morning",
+      "text": "Morning[, {name}].\nThe coffee is hot\nand the day is fresh."
+    },
+    {
+      "id": "en_morning_010",
+      "category": "morning",
+      "text": "Hope you slept well[, {name}].\nHave a gentle start\nto your day."
+    },
+    {
+      "id": "en_morning_011",
+      "category": "morning",
+      "text": "Good morning[, {name}]!\nThe birds are singing.\nIt's going to be a good day."
+    },
+    {
+      "id": "en_morning_012",
+      "category": "morning",
+      "text": "[{name}, ]sending you\na warm morning hello."
+    },
+    {
+      "id": "en_morning_013",
+      "category": "morning",
+      "text": "Rise and shine[, {name}]!\nToday is a fresh page."
+    },
+    {
+      "id": "en_morning_014",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nTake a deep breath\nand enjoy the quiet."
+    },
+    {
+      "id": "en_morning_015",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nNo rush today.\nOne step at a time."
+    },
+    {
+      "id": "en_morning_016",
+      "category": "morning",
+      "text": "[{name}, ]a little morning note\nto say I'm thinking of you."
+    },
+    {
+      "id": "en_morning_017",
+      "category": "morning",
+      "text": "Morning[, {name}]!\nHope your day is as bright\nas this sunshine."
+    },
+    {
+      "id": "en_morning_018",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nHave a lovely day,\nand eat a good breakfast."
+    },
+    {
+      "id": "en_morning_019",
+      "category": "morning",
+      "text": "Bright wishes[, {name}].\nMay your morning\ngo smoothly."
+    },
+    {
+      "id": "en_morning_020",
+      "category": "morning",
+      "text": "Good morning[, {name}]!\nI hope today brings\ngood news your way."
+    },
+    {
+      "id": "en_morning_021",
+      "category": "morning",
+      "text": "[{name}, ]the sun is up.\nTime for a fresh start."
+    },
+    {
+      "id": "en_morning_022",
+      "category": "morning",
+      "text": "Hello[, {name}].\nJust saying good morning\nand sending a hug."
+    },
+    {
+      "id": "en_morning_023",
+      "category": "morning",
+      "text": "Morning[, {name}].\nA slow coffee, a quiet start.\nEnjoy it."
+    },
+    {
+      "id": "en_morning_024",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nMay your day be easy\nand your heart light."
+    },
+    {
+      "id": "en_morning_025",
+      "category": "morning",
+      "text": "Rise and shine[, {name}].\nThe world is waking up,\nand so are you."
+    },
+    {
+      "id": "en_morning_026",
+      "category": "morning",
+      "text": "[{name}, ]good morning!\nHope you have a day\nthat feels just right."
+    },
+    {
+      "id": "en_morning_027",
+      "category": "morning",
+      "text": "Happy morning[, {name}].\nLet's make today count."
+    },
+    {
+      "id": "en_morning_028",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nThe day is young\nand full of promise."
+    },
+    {
+      "id": "en_morning_029",
+      "category": "morning",
+      "text": "Morning[, {name}]!\nFresh air, fresh coffee,\nfresh start."
+    },
+    {
+      "id": "en_morning_030",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nWhatever today brings,\nyou've got this."
+    },
+    {
+      "id": "en_morning_031",
+      "category": "morning",
+      "text": "A morning hello[, {name}].\nI'm thinking of you today."
+    },
+    {
+      "id": "en_morning_032",
+      "category": "morning",
+      "text": "Good morning[, {name}]!\nOpen the curtains\nand let the light in."
+    },
+    {
+      "id": "en_morning_033",
+      "category": "morning",
+      "text": "[{name}, ]hope you\nwoke up smiling.\nHave a beautiful day."
+    },
+    {
+      "id": "en_morning_034",
+      "category": "morning",
+      "text": "Morning[, {name}].\nJust a quick hello\nto start your day."
+    },
+    {
+      "id": "en_morning_035",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nEnjoy the little things today."
+    },
+    {
+      "id": "en_morning_036",
+      "category": "morning",
+      "text": "[{name}, ]a new morning,\na new chance\nto smile."
+    },
+    {
+      "id": "en_morning_037",
+      "category": "morning",
+      "text": "Rise and shine[, {name}]!\nBreakfast first,\nthen a great day."
+    },
+    {
+      "id": "en_morning_038",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nI hope the sun finds you\nwell today."
+    },
+    {
+      "id": "en_morning_039",
+      "category": "morning",
+      "text": "Hello[, {name}]!\nMay your morning be\npeaceful and bright."
+    },
+    {
+      "id": "en_morning_040",
+      "category": "morning",
+      "text": "Morning[, {name}].\nTake your time,\nthe day will wait."
+    },
+    {
+      "id": "en_morning_041",
+      "category": "morning",
+      "text": "Good morning[, {name}]!\nSending sunshine\nyour way today."
+    },
+    {
+      "id": "en_morning_042",
+      "category": "morning",
+      "text": "[{name}, ]wake up gently\nand have a good day."
+    },
+    {
+      "id": "en_morning_043",
+      "category": "morning",
+      "text": "[{name}, ]it's a\nbeautiful morning.\nHope you get to enjoy it."
+    },
+    {
+      "id": "en_morning_044",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nMay you feel loved\nall day long."
+    },
+    {
+      "id": "en_morning_045",
+      "category": "morning",
+      "text": "Good day to you[, {name}]!\nWishing you good health\nand good cheer."
+    },
+    {
+      "id": "en_morning_046",
+      "category": "morning",
+      "text": "Morning[, {name}]!\nA warm cup, a kind word,\nand a good day ahead."
+    },
+    {
+      "id": "en_morning_047",
+      "category": "morning",
+      "text": "[{name}, ]good morning\nfrom me to you.\nHave a happy day."
+    },
+    {
+      "id": "en_morning_048",
+      "category": "morning",
+      "text": "Hi[, {name}].\nHere's to a good morning.\nMay today go your way."
+    },
+    {
+      "id": "en_morning_049",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nListen to the birds\nand smile a little."
+    },
+    {
+      "id": "en_morning_050",
+      "category": "morning",
+      "text": "Hello[, {name}].\nA quiet morning is a gift.\nEnjoy yours."
+    },
+    {
+      "id": "en_morning_051",
+      "category": "morning",
+      "text": "Good morning[, {name}]!\nHope today is full\nof nice surprises."
+    },
+    {
+      "id": "en_morning_052",
+      "category": "morning",
+      "text": "[{name}, ]it's a new day.\nLet's be grateful for it."
+    },
+    {
+      "id": "en_morning_053",
+      "category": "morning",
+      "text": "Morning[, {name}].\nHope you slept soundly\nand feel ready for the day."
+    },
+    {
+      "id": "en_morning_054",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nA little sunshine\nfor your day."
+    },
+    {
+      "id": "en_morning_055",
+      "category": "morning",
+      "text": "Rise and shine[, {name}].\nThe coffee's on.\nLet's have a good one."
+    },
+    {
+      "id": "en_morning_056",
+      "category": "morning",
+      "text": "[{name}, ]good morning.\nI hope your day is filled\nwith kind people."
+    },
+    {
+      "id": "en_morning_057",
+      "category": "morning",
+      "text": "[{name}, ]good morning\nto you and everyone at home.\nHave a great day."
+    },
+    {
+      "id": "en_morning_058",
+      "category": "morning",
+      "text": "Morning[, {name}]!\nThe sky is clear\nand the day is yours."
+    },
+    {
+      "id": "en_morning_059",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nStart slow, smile often,\nand enjoy today."
+    },
+    {
+      "id": "en_morning_060",
+      "category": "morning",
+      "text": "[{name}, ]have a\nlovely morning.\nYou are in my thoughts."
     },
     {
       "id": "en_evening_001",
       "category": "evening",
-      "text": "Good evening[, {name}].\nYou did well today. Time to put your feet up."
+      "text": "Good evening[, {name}].\nYou did well today.\nTime to rest."
     },
     {
       "id": "en_evening_002",
       "category": "evening",
-      "text": "Good night[, {name}].\nSleep tight, and see you in the morning."
+      "text": "Good night[, {name}].\nSleep well\nand sweet dreams."
+    },
+    {
+      "id": "en_evening_003",
+      "category": "evening",
+      "text": "[{name}, ]the day is done.\nPut your feet up and relax."
+    },
+    {
+      "id": "en_evening_004",
+      "category": "evening",
+      "text": "Evening[, {name}].\nHope your day went well.\nRest easy tonight."
+    },
+    {
+      "id": "en_evening_005",
+      "category": "evening",
+      "text": "Sweet dreams[, {name}].\nSee you in the morning."
+    },
+    {
+      "id": "en_evening_006",
+      "category": "evening",
+      "text": "Good evening[, {name}]!\nA warm dinner,\na cozy night."
+    },
+    {
+      "id": "en_evening_007",
+      "category": "evening",
+      "text": "[{name}, ]sleep tight.\nTomorrow is a new day."
+    },
+    {
+      "id": "en_evening_008",
+      "category": "evening",
+      "text": "Good night[, {name}].\nLet today's worries go\nand rest well."
+    },
+    {
+      "id": "en_evening_009",
+      "category": "evening",
+      "text": "Hello[, {name}].\nJust saying good night\nbefore you sleep."
+    },
+    {
+      "id": "en_evening_010",
+      "category": "evening",
+      "text": "[{name}, ]have a\npeaceful evening.\nYou deserve some rest."
+    },
+    {
+      "id": "en_evening_011",
+      "category": "evening",
+      "text": "Good evening[, {name}].\nThe stars are out.\nTime to unwind."
+    },
+    {
+      "id": "en_evening_012",
+      "category": "evening",
+      "text": "[{name}, ]thank you for today.\nGood night and sleep well."
+    },
+    {
+      "id": "en_evening_013",
+      "category": "evening",
+      "text": "Night night[, {name}].\nRest well and wake up happy."
+    },
+    {
+      "id": "en_evening_014",
+      "category": "evening",
+      "text": "Good evening[, {name}].\nHope you had a good day\nand a good dinner."
+    },
+    {
+      "id": "en_evening_015",
+      "category": "evening",
+      "text": "[{name}, ]time to slow down.\nHave a quiet, cozy evening."
+    },
+    {
+      "id": "en_evening_016",
+      "category": "evening",
+      "text": "Good night[, {name}].\nMay you sleep deeply\nand wake up rested."
+    },
+    {
+      "id": "en_evening_017",
+      "category": "evening",
+      "text": "Evening[, {name}].\nA cup of tea\nand a calm night to you."
+    },
+    {
+      "id": "en_evening_018",
+      "category": "evening",
+      "text": "[{name}, ]wishing you\na restful night.\nSleep well."
+    },
+    {
+      "id": "en_evening_019",
+      "category": "evening",
+      "text": "Good night[, {name}].\nThe moon is up\nand all is calm."
+    },
+    {
+      "id": "en_evening_020",
+      "category": "evening",
+      "text": "Good evening[, {name}].\nLeave the dishes for later\nand just relax."
+    },
+    {
+      "id": "en_evening_021",
+      "category": "evening",
+      "text": "[{name}, ]good night.\nI'm thinking of you\nas the day ends."
+    },
+    {
+      "id": "en_evening_022",
+      "category": "evening",
+      "text": "Sleep well[, {name}].\nTomorrow will be\na good day."
+    },
+    {
+      "id": "en_evening_023",
+      "category": "evening",
+      "text": "Good evening[, {name}].\nMay your night be\nquiet and peaceful."
+    },
+    {
+      "id": "en_evening_024",
+      "category": "evening",
+      "text": "Nighty night[, {name}].\nGet some good rest.\nTalk to you tomorrow."
+    },
+    {
+      "id": "en_evening_025",
+      "category": "evening",
+      "text": "[{name}, ]the sun has set.\nTime to rest your eyes."
+    },
+    {
+      "id": "en_evening_026",
+      "category": "evening",
+      "text": "Good night[, {name}].\nSending a warm hug\nbefore bed."
+    },
+    {
+      "id": "en_evening_027",
+      "category": "evening",
+      "text": "Hello[, {name}].\nHope your evening is\nas lovely as you are."
+    },
+    {
+      "id": "en_evening_028",
+      "category": "evening",
+      "text": "Good evening[, {name}].\nCount your blessings\nand sleep tight."
+    },
+    {
+      "id": "en_evening_029",
+      "category": "evening",
+      "text": "[{name}, ]it was a long day.\nRest well tonight."
+    },
+    {
+      "id": "en_evening_030",
+      "category": "evening",
+      "text": "Sweet dreams[, {name}].\nMay you wake up\nfeeling brand new."
     },
     {
       "id": "en_weekday_001",
@@ -38,32 +458,281 @@
       "weekdays": [
         1
       ],
-      "text": "Happy Monday[, {name}]!\nHere's to a good start to the week."
+      "text": "Happy Monday[, {name}]!\nA fresh week begins.\nYou've got this."
     },
     {
       "id": "en_weekday_002",
       "category": "weekday",
       "weekdays": [
-        5
+        1
       ],
-      "text": "Happy Friday[, {name}]!\nThe weekend is almost here."
+      "text": "[{name}, ]it's Monday.\nLet's start the week\nwith a smile."
     },
     {
       "id": "en_weekday_003",
       "category": "weekday",
       "weekdays": [
-        6,
-        7
+        1
       ],
-      "text": "Happy weekend[, {name}]!\nTake it easy and enjoy some time with family."
+      "text": "Good morning[, {name}].\nNew week, new chances.\nHave a good Monday."
     },
     {
       "id": "en_weekday_004",
       "category": "weekday",
       "weekdays": [
+        1
+      ],
+      "text": "Monday again[, {name}].\nTake it easy\nand go one step at a time."
+    },
+    {
+      "id": "en_weekday_005",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "Hello[, {name}]!\nWishing you a smooth Monday\nand a good week ahead."
+    },
+    {
+      "id": "en_weekday_006",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "Happy Tuesday[, {name}]!\nHope your week\nis off to a good start."
+    },
+    {
+      "id": "en_weekday_007",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "Hi[, {name}]!\nHappy Tuesday morning.\nKeep going, you're doing well."
+    },
+    {
+      "id": "en_weekday_008",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "Tuesday hello[, {name}].\nMay today be kind to you."
+    },
+    {
+      "id": "en_weekday_009",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "Good morning[, {name}].\nIt's Tuesday.\nHave a calm, steady day."
+    },
+    {
+      "id": "en_weekday_010",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "Hello[, {name}].\nA little Tuesday sunshine\nto brighten your day."
+    },
+    {
+      "id": "en_weekday_011",
+      "category": "weekday",
+      "weekdays": [
         3
       ],
-      "text": "Happy Wednesday[, {name}]!\nHalfway through the week. Keep going."
+      "text": "Happy Wednesday[, {name}]!\nWe're halfway there."
+    },
+    {
+      "id": "en_weekday_012",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}, ]it's Wednesday.\nThe week is half done.\nKeep it up."
+    },
+    {
+      "id": "en_weekday_013",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "Good morning[, {name}].\nHave a happy Wednesday\nand a restful evening."
+    },
+    {
+      "id": "en_weekday_014",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "Midweek hello[, {name}].\nHope your week is\ngoing smoothly."
+    },
+    {
+      "id": "en_weekday_015",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}, ]hump day is here.\nTake a breather\nand smile."
+    },
+    {
+      "id": "en_weekday_016",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "Happy Thursday[, {name}]!\nThe weekend is\nalmost here."
+    },
+    {
+      "id": "en_weekday_017",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "Hi[, {name}].\nGood Thursday morning.\nJust one more push this week."
+    },
+    {
+      "id": "en_weekday_018",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "Thursday hello[, {name}].\nHope today goes\nnice and easy."
+    },
+    {
+      "id": "en_weekday_019",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "Good morning[, {name}].\nIt's Thursday already.\nWhere did the week go?"
+    },
+    {
+      "id": "en_weekday_020",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "Hello[, {name}].\nHave a cheerful Thursday\nfull of good news."
+    },
+    {
+      "id": "en_weekday_021",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Happy Friday[, {name}]!\nYou made it\nthrough the week."
+    },
+    {
+      "id": "en_weekday_022",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}, ]it's Friday.\nThank you for\nall your hard work."
+    },
+    {
+      "id": "en_weekday_023",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Good morning[, {name}].\nFriday is here.\nThe weekend is close."
+    },
+    {
+      "id": "en_weekday_024",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Friday hello[, {name}].\nFinish the week strong\nand then relax."
+    },
+    {
+      "id": "en_weekday_025",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Hello[, {name}]!\nHave a fun Friday\nand a restful weekend."
+    },
+    {
+      "id": "en_weekday_026",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "Happy Saturday[, {name}]!\nSleep in a little\nand enjoy the day."
+    },
+    {
+      "id": "en_weekday_027",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name}, ]it's Saturday.\nNo rush, no alarm.\nJust rest."
+    },
+    {
+      "id": "en_weekday_028",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "Good morning[, {name}].\nHope your Saturday\nis full of good things."
+    },
+    {
+      "id": "en_weekday_029",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "Saturday hello[, {name}].\nTime for family, fun,\nand a little rest."
+    },
+    {
+      "id": "en_weekday_030",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "Happy Sunday[, {name}]!\nA slow morning\nand a peaceful day."
+    },
+    {
+      "id": "en_weekday_031",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name}, ]it's Sunday.\nRest up and get ready\nfor a good week."
+    },
+    {
+      "id": "en_weekday_032",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "Good morning[, {name}].\nWishing you a calm Sunday\nwith the people you love."
+    },
+    {
+      "id": "en_weekday_033",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "Sunday hello[, {name}].\nA big breakfast\nand an easy day to you."
+    },
+    {
+      "id": "en_weekday_034",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "Happy weekend[, {name}]!\nRest, relax,\nand enjoy yourself."
+    },
+    {
+      "id": "en_weekday_035",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "[{name}, ]it's the weekend.\nTake a break.\nYou've earned it."
     },
     {
       "id": "en_season_001",
@@ -71,74 +740,1091 @@
       "seasons": [
         "spring"
       ],
-      "text": "Good morning[, {name}]!\nThe flowers are blooming. Enjoy the spring air."
+      "text": "Good morning[, {name}].\nSpring is here.\nThe flowers are waking up."
     },
     {
       "id": "en_season_002",
       "category": "season",
       "seasons": [
-        "summer"
+        "spring"
       ],
-      "text": "Good morning[, {name}]!\nStay cool and enjoy the summer sunshine."
+      "text": "[{name}, ]the days\nare getting warmer\nand the trees are green."
     },
     {
       "id": "en_season_003",
       "category": "season",
       "seasons": [
-        "autumn"
+        "spring"
       ],
-      "text": "Good morning[, {name}]!\nEnjoy the crisp fall air and the colorful leaves."
+      "text": "Happy spring[, {name}]!\nMay your days bloom\nlike the flowers."
     },
     {
       "id": "en_season_004",
       "category": "season",
       "seasons": [
+        "spring"
+      ],
+      "text": "Hello[, {name}].\nSmell the spring air\nand enjoy the sunshine."
+    },
+    {
+      "id": "en_season_005",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]spring rain today.\nThe garden will love it.\nStay dry."
+    },
+    {
+      "id": "en_season_006",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "Hello[, {name}].\nSpring birds are back,\nand so is the sun."
+    },
+    {
+      "id": "en_season_007",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "Good morning[, {name}]!\nNew leaves, new blooms,\na fresh new season."
+    },
+    {
+      "id": "en_season_008",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]enjoy\nthe spring days.\nWalk and see the flowers."
+    },
+    {
+      "id": "en_season_009",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Good morning[, {name}].\nSummer is here.\nStay cool and drink water."
+    },
+    {
+      "id": "en_season_010",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Happy summer[, {name}]!\nLong sunny days\nand warm evenings."
+    },
+    {
+      "id": "en_season_011",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]it's a hot one today.\nTake it easy\nand stay in the shade."
+    },
+    {
+      "id": "en_season_012",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Hello[, {name}].\nHope you're enjoying\nthe summer sunshine."
+    },
+    {
+      "id": "en_season_013",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Summer hello[, {name}].\nWishing you a cool breeze\nand a cold drink."
+    },
+    {
+      "id": "en_season_014",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]summer evenings\nare long and lovely.\nEnjoy them."
+    },
+    {
+      "id": "en_season_015",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Good morning[, {name}]!\nIt's going to be warm.\nDress light and stay cool."
+    },
+    {
+      "id": "en_season_016",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]summer is for\nice cream and family time.\nEnjoy it."
+    },
+    {
+      "id": "en_season_017",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Good morning[, {name}].\nFall is here.\nThe leaves are turning."
+    },
+    {
+      "id": "en_season_018",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Happy fall[, {name}]!\nCrisp air, warm sweaters,\nand cozy days."
+    },
+    {
+      "id": "en_season_019",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]it's cooler\nin the mornings now.\nBring a jacket."
+    },
+    {
+      "id": "en_season_020",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Hello[, {name}].\nThe leaves are red and gold.\nWhat a lovely season."
+    },
+    {
+      "id": "en_season_021",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Fall morning hello[, {name}].\nA warm cup of cider\nfor a cool day."
+    },
+    {
+      "id": "en_season_022",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]enjoy the fall colors\nand the fresh, cool air."
+    },
+    {
+      "id": "en_season_023",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Good morning[, {name}]!\nSweater weather is back.\nStay warm and cozy."
+    },
+    {
+      "id": "en_season_024",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]the days\nare shorter now.\nMake the most of the light."
+    },
+    {
+      "id": "en_season_025",
+      "category": "season",
+      "seasons": [
         "winter"
       ],
-      "text": "Good morning[, {name}]!\nIt's cold out there. Bundle up and stay warm."
+      "text": "Good morning[, {name}].\nIt's cold out there.\nBundle up and stay warm."
+    },
+    {
+      "id": "en_season_026",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Happy winter[, {name}]!\nHot cocoa, warm socks,\nand a cozy blanket."
+    },
+    {
+      "id": "en_season_027",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]the snow is falling.\nStay inside and keep warm."
+    },
+    {
+      "id": "en_season_028",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Hello[, {name}].\nA chilly morning\ncalls for warm tea."
+    },
+    {
+      "id": "en_season_029",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Winter hello[, {name}].\nWatch your step on the ice\nand stay safe."
+    },
+    {
+      "id": "en_season_030",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]the nights are long\nand the air is crisp.\nStay cozy."
+    },
+    {
+      "id": "en_season_031",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Good morning[, {name}]!\nWrap up warm today.\nDon't forget your scarf."
+    },
+    {
+      "id": "en_season_032",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]winter days\nare quiet.\nEnjoy the calm and keep warm."
+    },
+    {
+      "id": "en_season_033",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Good morning[, {name}].\nIt's a hot day.\nDrink plenty of water."
+    },
+    {
+      "id": "en_season_034",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]it's raining today.\nTake an umbrella\nand stay dry."
+    },
+    {
+      "id": "en_season_035",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Hello[, {name}]!\nThe sun is shining bright.\nStay cool in the shade."
+    },
+    {
+      "id": "en_season_036",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]a cool breeze\nafter the rain.\nEnjoy the fresh air."
+    },
+    {
+      "id": "en_season_037",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Good morning[, {name}].\nRainy days are for\nhot tea and rest."
+    },
+    {
+      "id": "en_season_038",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]it's sunny.\nWear a hat\nand keep cool."
+    },
+    {
+      "id": "en_season_039",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]it's humid today.\nTake it slow\nand stay comfortable."
+    },
+    {
+      "id": "en_season_040",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Good morning[, {name}]!\nAfter the rain,\neverything looks green."
     },
     {
       "id": "en_holiday_001",
       "category": "holiday",
       "holiday": "christmas",
-      "text": "Merry Christmas[, {name}]!\nWishing you a warm and happy holiday at home."
-    },
-    {
-      "id": "en_birthday_001",
-      "category": "birthday",
-      "text": "Happy birthday[, {name}]!\nWishing you a year full of joy and laughter."
-    },
-    {
-      "id": "en_thanks_001",
-      "category": "thanks",
-      "text": "Thank you[, {name}].\nI'm so grateful to have you in my life."
-    },
-    {
-      "id": "en_cheer_001",
-      "category": "cheer",
-      "text": "Hang in there[, {name}].\nBetter days are coming, and I'm right here with you."
-    },
-    {
-      "id": "en_health_001",
-      "category": "health",
-      "text": "Good morning[, {name}]!\nRemember to drink water and take a short walk today."
-    },
-    {
-      "id": "en_blessing_001",
-      "category": "blessing",
-      "text": "[{name}, ]may your day be filled\nwith peace, love and good things."
+      "text": "Merry Christmas[, {name}]!\nWishing you a warm\nand happy holiday."
     },
     {
       "id": "en_holiday_002",
       "category": "holiday",
-      "holiday": "new_year",
-      "text": "Happy New Year[, {name}]!\nWishing you good health and joy all year."
+      "holiday": "christmas",
+      "text": "[{name}, ]merry Christmas.\nMay your home be full\nof love and laughter."
     },
     {
       "id": "en_holiday_003",
       "category": "holiday",
+      "holiday": "christmas",
+      "text": "Merry Christmas[, {name}].\nSo grateful to have you\nin my life."
+    },
+    {
+      "id": "en_holiday_004",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Happy holidays[, {name}]!\nEnjoy the lights,\nthe food, and the family."
+    },
+    {
+      "id": "en_holiday_005",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]wishing you a cozy\nand joyful Christmas."
+    },
+    {
+      "id": "en_holiday_006",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Merry Christmas[, {name}].\nHope Santa was good to you."
+    },
+    {
+      "id": "en_holiday_007",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Christmas hugs[, {name}]!\nWish I could be there\nto give them in person."
+    },
+    {
+      "id": "en_holiday_008",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Merry Christmas[, {name}].\nPeace, joy, and warm cookies\nto you."
+    },
+    {
+      "id": "en_holiday_009",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]the tree is lit\nand my heart is full.\nMerry Christmas."
+    },
+    {
+      "id": "en_holiday_010",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Season's greetings[, {name}].\nWishing you warmth\nand good cheer."
+    },
+    {
+      "id": "en_holiday_011",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Merry Christmas[, {name}]!\nThe best gift of all\nis each other."
+    },
+    {
+      "id": "en_holiday_012",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]Christmas is here.\nEnjoy every moment\nwith the ones you love."
+    },
+    {
+      "id": "en_holiday_013",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Sleep well[, {name}].\nIt's Christmas Eve.\nTomorrow is a happy day."
+    },
+    {
+      "id": "en_holiday_014",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Warm wishes[, {name}].\nMay your Christmas be\nmerry and bright."
+    },
+    {
+      "id": "en_holiday_015",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Merry Christmas[, {name}].\nThank you for making\nevery year special."
+    },
+    {
+      "id": "en_holiday_016",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]sending love\nand Christmas cheer\nyour way."
+    },
+    {
+      "id": "en_holiday_017",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Hello[, {name}]!\nIt's Christmas morning.\nEnjoy every good thing."
+    },
+    {
+      "id": "en_holiday_018",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Merry Christmas[, {name}].\nHot cocoa, carols,\nand happy hearts."
+    },
+    {
+      "id": "en_holiday_019",
+      "category": "holiday",
       "holiday": "new_year",
-      "text": "Happy New Year[, {name}]!\nMay this year bring you peace and many smiles."
+      "text": "Happy New Year[, {name}]!\nWishing you health\nand happiness."
+    },
+    {
+      "id": "en_holiday_020",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]happy New Year.\nMay this year be\nyour best one yet."
+    },
+    {
+      "id": "en_holiday_021",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Happy New Year[, {name}].\nNew year, new hopes,\nsame love."
+    },
+    {
+      "id": "en_holiday_022",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Cheers[, {name}]!\nHere's to the New Year.\nMay it bring you joy."
+    },
+    {
+      "id": "en_holiday_023",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]here's to a year\nfull of good health\nand good days."
+    },
+    {
+      "id": "en_holiday_024",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Happy New Year[, {name}].\nThank you for being there\nall last year."
+    },
+    {
+      "id": "en_holiday_025",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Best wishes[, {name}].\nHealth, peace, and laughs\nin the New Year."
+    },
+    {
+      "id": "en_holiday_026",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Happy New Year[, {name}]!\nLet's make lots of\nhappy memories this year."
+    },
+    {
+      "id": "en_holiday_027",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]a fresh year begins.\nMay it be gentle\nand kind to you."
+    },
+    {
+      "id": "en_holiday_028",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Happy New Year[, {name}].\nMay all your wishes\ncome true this year."
+    },
+    {
+      "id": "en_holiday_029",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]out with the old,\nin with the new.\nHappy New Year!"
+    },
+    {
+      "id": "en_holiday_030",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Happy New Year[, {name}].\nStay healthy, stay happy,\nand stay close."
+    },
+    {
+      "id": "en_holiday_031",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Hello[, {name}].\nHappy New Year's Day.\nMay good surprises find you."
+    },
+    {
+      "id": "en_holiday_032",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]thank you for\nanother year together.\nHappy New Year."
+    },
+    {
+      "id": "en_holiday_033",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Happy New Year[, {name}]!\nMay your home be filled\nwith warmth all year."
+    },
+    {
+      "id": "en_holiday_034",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]may the new year\nbring you good health\nand peace of mind."
+    },
+    {
+      "id": "en_holiday_035",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Hi[, {name}].\nHappy New Year's Eve.\nSee you next year!"
+    },
+    {
+      "id": "en_birthday_001",
+      "category": "birthday",
+      "text": "Happy birthday[, {name}]!\nWishing you a day\nas special as you."
+    },
+    {
+      "id": "en_birthday_002",
+      "category": "birthday",
+      "text": "[{name}, ]happy birthday.\nMay this year bring you\nhealth and joy."
+    },
+    {
+      "id": "en_birthday_003",
+      "category": "birthday",
+      "text": "Happy birthday[, {name}].\nThank you for being you."
+    },
+    {
+      "id": "en_birthday_004",
+      "category": "birthday",
+      "text": "Hi[, {name}].\nMany happy returns.\nEnjoy your special day."
+    },
+    {
+      "id": "en_birthday_005",
+      "category": "birthday",
+      "text": "[{name}, ]it's your day!\nCake, smiles,\nand lots of love."
+    },
+    {
+      "id": "en_birthday_006",
+      "category": "birthday",
+      "text": "Happy birthday[, {name}]!\nAnother year wiser\nand more loved than ever."
+    },
+    {
+      "id": "en_birthday_007",
+      "category": "birthday",
+      "text": "Birthday hugs[, {name}].\nHave a slice of cake for me."
+    },
+    {
+      "id": "en_birthday_008",
+      "category": "birthday",
+      "text": "Happy birthday[, {name}].\nMake a wish\nand blow out the candles."
+    },
+    {
+      "id": "en_birthday_009",
+      "category": "birthday",
+      "text": "[{name}, ]wishing you\nthe happiest birthday\nand a wonderful year."
+    },
+    {
+      "id": "en_birthday_010",
+      "category": "birthday",
+      "text": "Happy birthday[, {name}]!\nYou make our family\nso much brighter."
+    },
+    {
+      "id": "en_birthday_011",
+      "category": "birthday",
+      "text": "[{name}, ]today\nwe celebrate you.\nHappy birthday!"
+    },
+    {
+      "id": "en_birthday_012",
+      "category": "birthday",
+      "text": "[{name}, ]happy birthday.\nHere's to many more\nhealthy, happy years."
+    },
+    {
+      "id": "en_birthday_013",
+      "category": "birthday",
+      "text": "Happy birthday[, {name}].\nI'm so lucky\nto have you."
+    },
+    {
+      "id": "en_birthday_014",
+      "category": "birthday",
+      "text": "Birthday wishes[, {name}]!\nLots of laughter\nand good food today."
+    },
+    {
+      "id": "en_birthday_015",
+      "category": "birthday",
+      "text": "[{name}, ]another trip\naround the sun.\nHappy birthday!"
+    },
+    {
+      "id": "en_birthday_016",
+      "category": "birthday",
+      "text": "Happy birthday[, {name}].\nMay your day be full\nof love and surprises."
+    },
+    {
+      "id": "en_birthday_017",
+      "category": "birthday",
+      "text": "Cheers to you[, {name}].\nHappy birthday.\nEnjoy every minute."
+    },
+    {
+      "id": "en_birthday_018",
+      "category": "birthday",
+      "text": "[{name}, ]today\nis all about you.\nHappy birthday."
+    },
+    {
+      "id": "en_birthday_019",
+      "category": "birthday",
+      "text": "Happy birthday[, {name}]!\nThank you for all the love\nyou give us."
+    },
+    {
+      "id": "en_birthday_020",
+      "category": "birthday",
+      "text": "Happy birthday[, {name}].\nStay young at heart\nand keep smiling."
+    },
+    {
+      "id": "en_thanks_001",
+      "category": "thanks",
+      "text": "Thank you[, {name}].\nYou always know\nhow to make me smile."
+    },
+    {
+      "id": "en_thanks_002",
+      "category": "thanks",
+      "text": "[{name}, ]thank you so much.\nYour kindness means a lot."
+    },
+    {
+      "id": "en_thanks_003",
+      "category": "thanks",
+      "text": "Thanks a lot[, {name}]!\nI really appreciate it."
+    },
+    {
+      "id": "en_thanks_004",
+      "category": "thanks",
+      "text": "[{name}, ]thank you for\nalways being there."
+    },
+    {
+      "id": "en_thanks_005",
+      "category": "thanks",
+      "text": "Thank you[, {name}].\nI'm grateful for you\nevery single day."
+    },
+    {
+      "id": "en_thanks_006",
+      "category": "thanks",
+      "text": "Just a quick thanks[, {name}].\nYou really are the best."
+    },
+    {
+      "id": "en_thanks_007",
+      "category": "thanks",
+      "text": "[{name}, ]thank you\nfor your warm heart."
+    },
+    {
+      "id": "en_thanks_008",
+      "category": "thanks",
+      "text": "Thank you[, {name}].\nYour help made\nall the difference."
+    },
+    {
+      "id": "en_thanks_009",
+      "category": "thanks",
+      "text": "So thankful for you[, {name}].\nHave a lovely day."
+    },
+    {
+      "id": "en_thanks_010",
+      "category": "thanks",
+      "text": "[{name}, ]thanks for the call.\nIt was so good\nto hear your voice."
+    },
+    {
+      "id": "en_thanks_011",
+      "category": "thanks",
+      "text": "Thank you[, {name}]!\nDinner was delicious.\nYou spoil me."
+    },
+    {
+      "id": "en_thanks_012",
+      "category": "thanks",
+      "text": "[{name}, ]thank you for\nyour patience and love."
+    },
+    {
+      "id": "en_thanks_013",
+      "category": "thanks",
+      "text": "[{name}, ]thank you\nfor everything.\nI mean it."
+    },
+    {
+      "id": "en_thanks_014",
+      "category": "thanks",
+      "text": "[{name}, ]thank you\nfor the lovely gift.\nIt made my day."
+    },
+    {
+      "id": "en_thanks_015",
+      "category": "thanks",
+      "text": "Thanks[, {name}].\nYou are always\nso thoughtful."
+    },
+    {
+      "id": "en_thanks_016",
+      "category": "thanks",
+      "text": "Thank you[, {name}].\nYour words today\nwarmed my heart."
+    },
+    {
+      "id": "en_thanks_017",
+      "category": "thanks",
+      "text": "[{name}, ]I'm grateful\nfor every moment\nwe spend together."
+    },
+    {
+      "id": "en_thanks_018",
+      "category": "thanks",
+      "text": "Thank you[, {name}].\nYou make life\na little easier."
+    },
+    {
+      "id": "en_thanks_019",
+      "category": "thanks",
+      "text": "Grateful today[, {name}].\nThank you for all you do."
+    },
+    {
+      "id": "en_thanks_020",
+      "category": "thanks",
+      "text": "[{name}, ]thank you\nfor taking care of us."
+    },
+    {
+      "id": "en_thanks_021",
+      "category": "thanks",
+      "text": "Thank you[, {name}]!\nWhat a nice visit.\nLet's do it again soon."
+    },
+    {
+      "id": "en_thanks_022",
+      "category": "thanks",
+      "text": "Thanks so much[, {name}].\nYou're a blessing to us all."
+    },
+    {
+      "id": "en_thanks_023",
+      "category": "thanks",
+      "text": "[{name}, ]thank you\nfor listening.\nIt helped more than you know."
+    },
+    {
+      "id": "en_thanks_024",
+      "category": "thanks",
+      "text": "Thank you[, {name}].\nA kind heart like yours\nis rare."
+    },
+    {
+      "id": "en_thanks_025",
+      "category": "thanks",
+      "text": "Many thanks[, {name}].\nYou always show up\nwhen it matters."
+    },
+    {
+      "id": "en_cheer_001",
+      "category": "cheer",
+      "text": "Hang in there[, {name}].\nBetter days are coming."
+    },
+    {
+      "id": "en_cheer_002",
+      "category": "cheer",
+      "text": "[{name}, ]you're stronger\nthan you think."
+    },
+    {
+      "id": "en_cheer_003",
+      "category": "cheer",
+      "text": "You can do this[, {name}].\nI believe in you."
+    },
+    {
+      "id": "en_cheer_004",
+      "category": "cheer",
+      "text": "[{name}, ]one day at a time.\nYou're doing just fine."
+    },
+    {
+      "id": "en_cheer_005",
+      "category": "cheer",
+      "text": "Don't give up[, {name}].\nThis too shall pass."
+    },
+    {
+      "id": "en_cheer_006",
+      "category": "cheer",
+      "text": "[{name}, ]I'm cheering for you\nall the way."
+    },
+    {
+      "id": "en_cheer_007",
+      "category": "cheer",
+      "text": "Keep going[, {name}].\nEvery small step counts."
+    },
+    {
+      "id": "en_cheer_008",
+      "category": "cheer",
+      "text": "[{name}, ]tough days\ndon't last.\nYou've got this."
+    },
+    {
+      "id": "en_cheer_009",
+      "category": "cheer",
+      "text": "Thinking of you[, {name}].\nYou're not alone in this."
+    },
+    {
+      "id": "en_cheer_010",
+      "category": "cheer",
+      "text": "[{name}, ]take a deep breath.\nIt will be okay."
+    },
+    {
+      "id": "en_cheer_011",
+      "category": "cheer",
+      "text": "Chin up[, {name}]!\nThe sun will shine again."
+    },
+    {
+      "id": "en_cheer_012",
+      "category": "cheer",
+      "text": "[{name}, ]be proud\nof yourself.\nYou've come so far."
+    },
+    {
+      "id": "en_cheer_013",
+      "category": "cheer",
+      "text": "I'm here for you[, {name}].\nCall me anytime."
+    },
+    {
+      "id": "en_cheer_014",
+      "category": "cheer",
+      "text": "[{name}, ]rest if you need to,\nbut don't quit."
+    },
+    {
+      "id": "en_cheer_015",
+      "category": "cheer",
+      "text": "You're doing great[, {name}].\nKeep it up."
+    },
+    {
+      "id": "en_cheer_016",
+      "category": "cheer",
+      "text": "[{name}, ]after the rain\ncomes the sunshine."
+    },
+    {
+      "id": "en_cheer_017",
+      "category": "cheer",
+      "text": "Sending strength[, {name}].\nYou can handle this."
+    },
+    {
+      "id": "en_cheer_018",
+      "category": "cheer",
+      "text": "[{name}, ]it's okay\nto have a hard day.\nTomorrow is new."
+    },
+    {
+      "id": "en_cheer_019",
+      "category": "cheer",
+      "text": "Good luck today[, {name}]!\nYou're ready for this."
+    },
+    {
+      "id": "en_cheer_020",
+      "category": "cheer",
+      "text": "[{name}, ]don't worry\ntoo much.\nThings will work out."
+    },
+    {
+      "id": "en_cheer_021",
+      "category": "cheer",
+      "text": "Stay strong[, {name}].\nWe're all behind you."
+    },
+    {
+      "id": "en_cheer_022",
+      "category": "cheer",
+      "text": "[{name}, ]you've handled\nhard things before.\nYou'll handle this too."
+    },
+    {
+      "id": "en_cheer_023",
+      "category": "cheer",
+      "text": "[{name}, ]be gentle\nwith yourself.\nYou're doing your best."
+    },
+    {
+      "id": "en_cheer_024",
+      "category": "cheer",
+      "text": "[{name}, ]keep your head up.\nGood things are on the way."
+    },
+    {
+      "id": "en_cheer_025",
+      "category": "cheer",
+      "text": "Believe in yourself[, {name}].\nWe all believe in you."
+    },
+    {
+      "id": "en_health_001",
+      "category": "health",
+      "text": "Good morning[, {name}].\nRemember to drink\nplenty of water today."
+    },
+    {
+      "id": "en_health_002",
+      "category": "health",
+      "text": "[{name}, ]take a short walk\nand get some fresh air."
+    },
+    {
+      "id": "en_health_003",
+      "category": "health",
+      "text": "Take care[, {name}].\nYour health comes first."
+    },
+    {
+      "id": "en_health_004",
+      "category": "health",
+      "text": "[{name}, ]don't skip meals.\nEat well and stay strong."
+    },
+    {
+      "id": "en_health_005",
+      "category": "health",
+      "text": "Get some rest[, {name}].\nYou deserve a good sleep."
+    },
+    {
+      "id": "en_health_006",
+      "category": "health",
+      "text": "[{name}, ]it's chilly out.\nWear something warm."
+    },
+    {
+      "id": "en_health_007",
+      "category": "health",
+      "text": "Stay healthy[, {name}].\nA morning stretch\ngoes a long way."
+    },
+    {
+      "id": "en_health_008",
+      "category": "health",
+      "text": "[{name}, ]go to bed\nearly tonight.\nYour body will thank you."
+    },
+    {
+      "id": "en_health_009",
+      "category": "health",
+      "text": "Easy does it[, {name}].\nDon't overdo it today."
+    },
+    {
+      "id": "en_health_010",
+      "category": "health",
+      "text": "[{name}, ]a glass of water,\na bit of sunshine,\nand a smile."
+    },
+    {
+      "id": "en_health_011",
+      "category": "health",
+      "text": "Stay well[, {name}].\nTake your time\nand listen to your body."
+    },
+    {
+      "id": "en_health_012",
+      "category": "health",
+      "text": "[{name}, ]take breaks today.\nRest your eyes and stretch."
+    },
+    {
+      "id": "en_health_013",
+      "category": "health",
+      "text": "Feel better soon[, {name}].\nRest up and stay warm."
+    },
+    {
+      "id": "en_health_014",
+      "category": "health",
+      "text": "[{name}, ]a little walk\nafter dinner\nfeels so good."
+    },
+    {
+      "id": "en_health_015",
+      "category": "health",
+      "text": "Keep warm[, {name}].\nA hat and a scarf\nmake a big difference."
+    },
+    {
+      "id": "en_health_016",
+      "category": "health",
+      "text": "[{name}, ]eat some fruit\nand vegetables today.\nStay healthy."
+    },
+    {
+      "id": "en_health_017",
+      "category": "health",
+      "text": "Be well[, {name}].\nWishing you good health.\nTake it easy today."
+    },
+    {
+      "id": "en_health_018",
+      "category": "health",
+      "text": "[{name}, ]sleep well tonight\nand wake up refreshed."
+    },
+    {
+      "id": "en_health_019",
+      "category": "health",
+      "text": "Mind your steps[, {name}].\nGo slow and stay safe."
+    },
+    {
+      "id": "en_health_020",
+      "category": "health",
+      "text": "[{name}, ]sit in the sun a bit\nand enjoy a cup of tea."
+    },
+    {
+      "id": "en_blessing_001",
+      "category": "blessing",
+      "text": "[{name}, ]may good things\ncome your way today."
+    },
+    {
+      "id": "en_blessing_002",
+      "category": "blessing",
+      "text": "Wishing you peace[, {name}].\nMay your heart be light."
+    },
+    {
+      "id": "en_blessing_003",
+      "category": "blessing",
+      "text": "[{name}, ]may happiness\nfollow you\nwherever you go."
+    },
+    {
+      "id": "en_blessing_004",
+      "category": "blessing",
+      "text": "[{name}, ]may luck\nbe with you today.\nHave a good day."
+    },
+    {
+      "id": "en_blessing_005",
+      "category": "blessing",
+      "text": "[{name}, ]wishing you health,\nlove, and peace\nall your days."
+    },
+    {
+      "id": "en_blessing_006",
+      "category": "blessing",
+      "text": "[{name}, ]may every day\nbring you something good."
+    },
+    {
+      "id": "en_blessing_007",
+      "category": "blessing",
+      "text": "Good wishes[, {name}].\nMay your days be\nfull of light."
+    },
+    {
+      "id": "en_blessing_008",
+      "category": "blessing",
+      "text": "[{name}, ]may you\nalways have\nreasons to smile."
+    },
+    {
+      "id": "en_blessing_009",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "God bless you[, {name}].\nHave a blessed day."
+    },
+    {
+      "id": "en_blessing_010",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "[{name}, ]may God\nwatch over you\nand keep you safe today."
+    },
+    {
+      "id": "en_blessing_011",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "Good morning[, {name}].\nMay the Lord fill your day\nwith peace and joy."
+    },
+    {
+      "id": "en_blessing_012",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "[{name}, ]may you be\npeaceful and free\nfrom worry."
+    },
+    {
+      "id": "en_blessing_013",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "May you be happy[, {name}].\nMay you be well\nand at ease."
+    },
+    {
+      "id": "en_blessing_014",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "[{name}, ]may your mind\nbe calm and your heart\nat peace."
+    },
+    {
+      "id": "en_blessing_015",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "[{name}, ]may God bless you\nwith health and happiness."
+    },
+    {
+      "id": "en_blessing_016",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "[{name}, ]may the divine\nbless you with peace\nand good fortune."
+    },
+    {
+      "id": "en_blessing_017",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "[{name}, ]may Lord Ganesha\nbless your day\nwith success and joy."
+    },
+    {
+      "id": "en_blessing_018",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "[{name}, ]may Allah bless you\nand your family."
+    },
+    {
+      "id": "en_blessing_019",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "Assalamu alaikum[, {name}].\nMay Allah grant you\npeace and good health."
+    },
+    {
+      "id": "en_blessing_020",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "[{name}, ]may Allah keep you\nsafe and happy\nalways."
     }
   ]
 }
