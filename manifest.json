@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2026-12-06",
  "asset_base_url": "https://gou77gou77-ops.github.io/dearmorning-content",
  "font_base_url": "https://gou77gou77-ops.github.io/dearmorning-content/fonts",
@@ -2006,7 +2006,7 @@
   },
   "en": {
    "file": "phrases/en.json",
-   "sha256": "9affed08cacc326d7785ddc5d74e1e6a45344e10795f42ecb7aa22ce05682f80"
+   "sha256": "ab1e34f346551602d0d4b0afbecf1306d0a4dfa0f358ea234c3194c895cfac48"
   },
   "hi": {
    "file": "phrases/hi.json",
@@ -2014,11 +2014,11 @@
   },
   "pt": {
    "file": "phrases/pt.json",
-   "sha256": "3b8160c9f8ef4496491f05821aea23632c3fc1e4b1b333c82dfedb98c10304ff"
+   "sha256": "0d024d326ecfcfaca31218f5b22c670ddc7c06b59bc7a82c3d280a0b7c54ccdf"
   },
   "es": {
    "file": "phrases/es.json",
-   "sha256": "025a6733a98769d846b7409c128e3a62231a91d9f89385b503bbe5475eab5def"
+   "sha256": "3feff6c64244486d780832b884a6d488c9a859e173426706a4740d9aeb18f0b9"
   },
   "id": {
    "file": "phrases/id.json",
