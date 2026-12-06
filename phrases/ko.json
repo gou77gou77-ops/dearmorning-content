@@ -1838,6 +1838,41 @@
       "category": "holiday",
       "holiday": "christmas",
       "text": "[{name}, ]메리 크리스마스!\n올 한 해도 정말 고마웠어요."
+    },
+    {
+      "id": "ko_holiday_036",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}, ]올 한 해\n수고 많으셨어요.\n남은 하루 잘 마무리하세요."
+    },
+    {
+      "id": "ko_holiday_037",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}, ]올해 마지막 날이에요.\n한 해 동안 정말 고마웠어요."
+    },
+    {
+      "id": "ko_holiday_038",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}, ]한 해 마무리 잘하세요.\n새해에도 늘 건강하세요."
+    },
+    {
+      "id": "ko_holiday_039",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}, ]올 한 해도\n곁에 있어 줘서 든든했어요.\n좋은 새해 맞이하세요."
+    },
+    {
+      "id": "ko_holiday_040",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}, ]남은 하루 따뜻하게 보내고\n내년에도 웃으며 만나요."
     }
   ]
 }
