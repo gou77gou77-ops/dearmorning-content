@@ -1,0 +1,2050 @@
+{
+ "version": 1,
+ "updated": "2026-12-06",
+ "asset_base_url": "https://gou77gou77-ops.github.io/dearmorning-content",
+ "font_base_url": "https://gou77gou77-ops.github.io/dearmorning-content/fonts",
+ "backgrounds": [
+  {
+   "file": "birthday_balloons_002.webp",
+   "category": "birthday",
+   "subject": "balloons",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "birthday_bouquet_005.webp",
+   "category": "birthday",
+   "subject": "bouquet",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "birthday_cake_001.webp",
+   "category": "birthday",
+   "subject": "cake",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "birthday_cakeslice_010.webp",
+   "category": "birthday",
+   "subject": "cakeslice",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "birthday_confetti_008.webp",
+   "category": "birthday",
+   "subject": "confetti",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "birthday_cupcakes_004.webp",
+   "category": "birthday",
+   "subject": "cupcakes",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "birthday_garland_006.webp",
+   "category": "birthday",
+   "subject": "garland",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "birthday_gifts_003.webp",
+   "category": "birthday",
+   "subject": "gifts",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "birthday_macarons_007.webp",
+   "category": "birthday",
+   "subject": "macarons",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "birthday_seaweedsoup_009.webp",
+   "category": "birthday",
+   "subject": "seaweedsoup",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_candle_008.webp",
+   "category": "blessing",
+   "subject": "candle",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "none"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_chapel_013.webp",
+   "category": "blessing",
+   "subject": "chapel",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christian"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_clover_003.webp",
+   "category": "blessing",
+   "subject": "clover",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "none"
+   ],
+   "text_position": "bottom",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_crescentlantern_021.webp",
+   "category": "blessing",
+   "subject": "crescentlantern",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "islam"
+   ],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_dates_024.webp",
+   "category": "blessing",
+   "subject": "dates",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "islam"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_diya_016.webp",
+   "category": "blessing",
+   "subject": "diya",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "hindu"
+   ],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_doveolive_014.webp",
+   "category": "blessing",
+   "subject": "doveolive",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christian"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_doves_010.webp",
+   "category": "blessing",
+   "subject": "doves",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "none"
+   ],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_geometric_022.webp",
+   "category": "blessing",
+   "subject": "geometric",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "islam"
+   ],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_lilycross_012.webp",
+   "category": "blessing",
+   "subject": "lilycross",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christian"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_lotuslantern_026.webp",
+   "category": "blessing",
+   "subject": "lotuslantern",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "buddhist"
+   ],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_lotuspond_017.webp",
+   "category": "blessing",
+   "subject": "lotuspond",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "hindu"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_lotuswater_027.webp",
+   "category": "blessing",
+   "subject": "lotuswater",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "buddhist"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_meadow_001.webp",
+   "category": "blessing",
+   "subject": "meadow",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "none"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_mosquedawn_023.webp",
+   "category": "blessing",
+   "subject": "mosquedawn",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "islam"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_mountainsunrise_005.webp",
+   "category": "blessing",
+   "subject": "mountainsunrise",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "none"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_oasis_025.webp",
+   "category": "blessing",
+   "subject": "oasis",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "islam"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_openchurchdoor_015.webp",
+   "category": "blessing",
+   "subject": "openchurchdoor",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christian"
+   ],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_pagoda_028.webp",
+   "category": "blessing",
+   "subject": "pagoda",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "buddhist"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_rainbowfield_004.webp",
+   "category": "blessing",
+   "subject": "rainbowfield",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "none"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_rangoli_018.webp",
+   "category": "blessing",
+   "subject": "rangoli",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "hindu"
+   ],
+   "text_position": "bottom",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_stainedglass_011.webp",
+   "category": "blessing",
+   "subject": "stainedglass",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christian"
+   ],
+   "text_position": "bottom",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_stonelantern_030.webp",
+   "category": "blessing",
+   "subject": "stonelantern",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "buddhist"
+   ],
+   "text_position": "bottom",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_stream_009.webp",
+   "category": "blessing",
+   "subject": "stream",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "none"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_sunrays_002.webp",
+   "category": "blessing",
+   "subject": "sunrays",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "none"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_templebells_019.webp",
+   "category": "blessing",
+   "subject": "templebells",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "hindu"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_templeeaves_029.webp",
+   "category": "blessing",
+   "subject": "templeeaves",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "buddhist"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_treeoflight_007.webp",
+   "category": "blessing",
+   "subject": "treeoflight",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "none"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_tulsi_020.webp",
+   "category": "blessing",
+   "subject": "tulsi",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "hindu"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "blessing_whitefeather_006.webp",
+   "category": "blessing",
+   "subject": "whitefeather",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "none"
+   ],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "cheer_balloons_004.webp",
+   "category": "cheer",
+   "subject": "balloons",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "cheer_dandelion_007.webp",
+   "category": "cheer",
+   "subject": "dandelion",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "cheer_forestlight_008.webp",
+   "category": "cheer",
+   "subject": "forestlight",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "cheer_kite_010.webp",
+   "category": "cheer",
+   "subject": "kite",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "cheer_peak_002.webp",
+   "category": "cheer",
+   "subject": "peak",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "cheer_rainbow_005.webp",
+   "category": "cheer",
+   "subject": "rainbow",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "cheer_road_006.webp",
+   "category": "cheer",
+   "subject": "road",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "cheer_sailing_009.webp",
+   "category": "cheer",
+   "subject": "sailing",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "cheer_sprout_003.webp",
+   "category": "cheer",
+   "subject": "sprout",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "cheer_sunflower_001.webp",
+   "category": "cheer",
+   "subject": "sunflower",
+   "seasons": [
+    "summer"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "evening_crescent_010.webp",
+   "category": "evening",
+   "subject": "crescent",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "night"
+   ],
+   "text_position": "bottom",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "evening_fullmoon_008.webp",
+   "category": "evening",
+   "subject": "fullmoon",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "night"
+   ],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "evening_garden_007.webp",
+   "category": "evening",
+   "subject": "garden",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "evening_lake_001.webp",
+   "category": "evening",
+   "subject": "lake",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "evening_lamp_004.webp",
+   "category": "evening",
+   "subject": "lamp",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "evening_lighthouse_006.webp",
+   "category": "evening",
+   "subject": "lighthouse",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "evening_pinkhills_005.webp",
+   "category": "evening",
+   "subject": "pinkhills",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "evening_sailboat_002.webp",
+   "category": "evening",
+   "subject": "sailboat",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "evening_starcabin_009.webp",
+   "category": "evening",
+   "subject": "starcabin",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "night"
+   ],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "evening_wheat_003.webp",
+   "category": "evening",
+   "subject": "wheat",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "health_bamboo_009.webp",
+   "category": "health",
+   "subject": "bamboo",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "health_boardwalk_010.webp",
+   "category": "health",
+   "subject": "boardwalk",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "health_fruit_001.webp",
+   "category": "health",
+   "subject": "fruit",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "health_gingertea_008.webp",
+   "category": "health",
+   "subject": "gingertea",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "health_greentea_002.webp",
+   "category": "health",
+   "subject": "greentea",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "health_oatmeal_007.webp",
+   "category": "health",
+   "subject": "oatmeal",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "health_parkpath_004.webp",
+   "category": "health",
+   "subject": "parkpath",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "health_shoes_005.webp",
+   "category": "health",
+   "subject": "shoes",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "health_vegetables_003.webp",
+   "category": "health",
+   "subject": "vegetables",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "health_water_006.webp",
+   "category": "health",
+   "subject": "water",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "holiday_balloons_030.webp",
+   "category": "holiday",
+   "subject": "balloons",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_banhchung_007.webp",
+   "category": "holiday",
+   "subject": "banhchung",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "lunar_new_year"
+   ],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "holiday_bokjumeoni_002.webp",
+   "category": "holiday",
+   "subject": "bokjumeoni",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "seollal"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "holiday_candles_014.webp",
+   "category": "holiday",
+   "subject": "candles",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christmas"
+   ],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_champagne_023.webp",
+   "category": "holiday",
+   "subject": "champagne",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_christmastree_011.webp",
+   "category": "holiday",
+   "subject": "christmastree",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christmas"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_clock_028.webp",
+   "category": "holiday",
+   "subject": "clock",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year"
+   ],
+   "text_position": "bottom",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_cocoa_017.webp",
+   "category": "holiday",
+   "subject": "cocoa",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christmas"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_crescentmosque_009.webp",
+   "category": "holiday",
+   "subject": "crescentmosque",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "eid_al_fitr"
+   ],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "holiday_fireplace_020.webp",
+   "category": "holiday",
+   "subject": "fireplace",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christmas"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_fireworks_022.webp",
+   "category": "holiday",
+   "subject": "fireworks",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year"
+   ],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_giftboxes_013.webp",
+   "category": "holiday",
+   "subject": "giftboxes",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christmas"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_goldconfetti_025.webp",
+   "category": "holiday",
+   "subject": "goldconfetti",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_hatsuhinode_033.webp",
+   "category": "holiday",
+   "subject": "hatsuhinode",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year",
+    "only:ja"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_hoadao_006.webp",
+   "category": "holiday",
+   "subject": "hoadao",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "lunar_new_year"
+   ],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "holiday_hoamai_005.webp",
+   "category": "holiday",
+   "subject": "hoamai",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "lunar_new_year"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "holiday_kadomatsu_031.webp",
+   "category": "holiday",
+   "subject": "kadomatsu",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year",
+    "only:ja"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_kagamimochi_032.webp",
+   "category": "holiday",
+   "subject": "kagamimochi",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year",
+    "only:ja"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_ketupat_008.webp",
+   "category": "holiday",
+   "subject": "ketupat",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "eid_al_fitr"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "holiday_lanterns_026.webp",
+   "category": "holiday",
+   "subject": "lanterns",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year"
+   ],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_lebarantable_010.webp",
+   "category": "holiday",
+   "subject": "lebarantable",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "eid_al_fitr"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "holiday_mountainsun_024.webp",
+   "category": "holiday",
+   "subject": "mountainsun",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_ornaments_018.webp",
+   "category": "holiday",
+   "subject": "ornaments",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christmas"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_persimmon_001.webp",
+   "category": "holiday",
+   "subject": "persimmon",
+   "seasons": [
+    "autumn"
+   ],
+   "tags": [
+    "chuseok"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "holiday_plumsnow_004.webp",
+   "category": "holiday",
+   "subject": "plumsnow",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "seollal"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "holiday_snowcabin_012.webp",
+   "category": "holiday",
+   "subject": "snowcabin",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christmas"
+   ],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_snowman_019.webp",
+   "category": "holiday",
+   "subject": "snowman",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christmas"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_snowsunrise_027.webp",
+   "category": "holiday",
+   "subject": "snowsunrise",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_snowvillage_015.webp",
+   "category": "holiday",
+   "subject": "snowvillage",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christmas"
+   ],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_sparklers_029.webp",
+   "category": "holiday",
+   "subject": "sparklers",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year"
+   ],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_sunrise_021.webp",
+   "category": "holiday",
+   "subject": "sunrise",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "new_year"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "holiday_tteokguk_003.webp",
+   "category": "holiday",
+   "subject": "tteokguk",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "seollal"
+   ],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "holiday_wreath_016.webp",
+   "category": "holiday",
+   "subject": "wreath",
+   "seasons": [
+    "all"
+   ],
+   "tags": [
+    "christmas"
+   ],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": false
+  },
+  {
+   "file": "morning_birds_006.webp",
+   "category": "morning",
+   "subject": "birds",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "morning_hydrangea_009.webp",
+   "category": "morning",
+   "subject": "hydrangea",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "morning_lavender_007.webp",
+   "category": "morning",
+   "subject": "lavender",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "morning_mistlake_008.webp",
+   "category": "morning",
+   "subject": "mistlake",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "morning_morningglory_003.webp",
+   "category": "morning",
+   "subject": "morningglory",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "morning_rose_001.webp",
+   "category": "morning",
+   "subject": "rose",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "morning_sunrisesea_002.webp",
+   "category": "morning",
+   "subject": "sunrisesea",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "morning_teapot_005.webp",
+   "category": "morning",
+   "subject": "teapot",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "morning_terraces_004.webp",
+   "category": "morning",
+   "subject": "terraces",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "morning_window_010.webp",
+   "category": "morning",
+   "subject": "window",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "season_azalea_002.webp",
+   "category": "season",
+   "subject": "azalea",
+   "seasons": [
+    "spring"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "season_beach_003.webp",
+   "category": "season",
+   "subject": "beach",
+   "seasons": [
+    "summer"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "season_camellia_008.webp",
+   "category": "season",
+   "subject": "camellia",
+   "seasons": [
+    "winter"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "season_cherryblossom_001.webp",
+   "category": "season",
+   "subject": "cherryblossom",
+   "seasons": [
+    "spring"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "season_cosmos_006.webp",
+   "category": "season",
+   "subject": "cosmos",
+   "seasons": [
+    "autumn"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "season_maple_005.webp",
+   "category": "season",
+   "subject": "maple",
+   "seasons": [
+    "autumn"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "season_palmbeach_010.webp",
+   "category": "season",
+   "subject": "palmbeach",
+   "seasons": [
+    "tropical"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "season_rainhydrangea_004.webp",
+   "category": "season",
+   "subject": "rainhydrangea",
+   "seasons": [
+    "summer"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "season_rainleaves_009.webp",
+   "category": "season",
+   "subject": "rainleaves",
+   "seasons": [
+    "tropical"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "season_snowvillage_007.webp",
+   "category": "season",
+   "subject": "snowvillage",
+   "seasons": [
+    "winter"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "thanks_carnations_002.webp",
+   "category": "thanks",
+   "subject": "carnations",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "thanks_envelope_010.webp",
+   "category": "thanks",
+   "subject": "envelope",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "thanks_fruits_004.webp",
+   "category": "thanks",
+   "subject": "fruits",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "thanks_harvest_008.webp",
+   "category": "thanks",
+   "subject": "harvest",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#FFFFFF",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "thanks_lilies_009.webp",
+   "category": "thanks",
+   "subject": "lilies",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "thanks_peony_007.webp",
+   "category": "thanks",
+   "subject": "peony",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "thanks_roses_005.webp",
+   "category": "thanks",
+   "subject": "roses",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "thanks_teacup_003.webp",
+   "category": "thanks",
+   "subject": "teacup",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "thanks_tulips_001.webp",
+   "category": "thanks",
+   "subject": "tulips",
+   "seasons": [
+    "spring"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "thanks_wildflowers_006.webp",
+   "category": "thanks",
+   "subject": "wildflowers",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "weekday_bicycle_003.webp",
+   "category": "weekday",
+   "subject": "bicycle",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "weekday_bread_007.webp",
+   "category": "weekday",
+   "subject": "bread",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "weekday_breakfast_002.webp",
+   "category": "weekday",
+   "subject": "breakfast",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "weekday_coffee_001.webp",
+   "category": "weekday",
+   "subject": "coffee",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "weekday_cups_010.webp",
+   "category": "weekday",
+   "subject": "cups",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "weekday_fruitbasket_008.webp",
+   "category": "weekday",
+   "subject": "fruitbasket",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "bottom",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "weekday_gardenpath_005.webp",
+   "category": "weekday",
+   "subject": "gardenpath",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "weekday_picnic_006.webp",
+   "category": "weekday",
+   "subject": "picnic",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "weekday_wateringcan_009.webp",
+   "category": "weekday",
+   "subject": "wateringcan",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  },
+  {
+   "file": "weekday_windowsill_004.webp",
+   "category": "weekday",
+   "subject": "windowsill",
+   "seasons": [
+    "all"
+   ],
+   "tags": [],
+   "text_position": "top",
+   "text_color": "#1F2937",
+   "added": "2026-12-06",
+   "bundled": true
+  }
+ ],
+ "phrases": {
+  "ko": {
+   "file": "phrases/ko.json",
+   "sha256": "a6565eb3b691c3ad0ba5faae1cde207f9ffe83d0c467b76210718c5cd5fbf3c9"
+  },
+  "en": {
+   "file": "phrases/en.json",
+   "sha256": "9affed08cacc326d7785ddc5d74e1e6a45344e10795f42ecb7aa22ce05682f80"
+  },
+  "hi": {
+   "file": "phrases/hi.json",
+   "sha256": "5767d548f6f4c106c40acbb03d7d11662ff26388200d8a959201ec15faf2078a"
+  },
+  "pt": {
+   "file": "phrases/pt.json",
+   "sha256": "3b8160c9f8ef4496491f05821aea23632c3fc1e4b1b333c82dfedb98c10304ff"
+  },
+  "es": {
+   "file": "phrases/es.json",
+   "sha256": "025a6733a98769d846b7409c128e3a62231a91d9f89385b503bbe5475eab5def"
+  },
+  "id": {
+   "file": "phrases/id.json",
+   "sha256": "3e0bfce33a68ff886e98572bfc9cc330dc874cfe9f58b6d7b0915aff2e0ed6cf"
+  },
+  "ja": {
+   "file": "phrases/ja.json",
+   "sha256": "717073d521cb907a4fca7f01d88f946a4488030c1528473c0342df2f62040aa6"
+  },
+  "vi": {
+   "file": "phrases/vi.json",
+   "sha256": "484985689d03ec5a566fec553da6bf76092efb7ac701f627083664268f73e95b"
+  }
+ },
+ "holidays": {
+  "2026": {
+   "file": "holidays/2026.json",
+   "sha256": "3558dc8881e09475bf64ffd06d08b5c805d5750e0246f4bb8ef32b976869e651"
+  },
+  "2027": {
+   "file": "holidays/2027.json",
+   "sha256": "4e83851237e6000a43458b0bab8d3b64c08621cdf19478595e11b2c2baa87670"
+  },
+  "2028": {
+   "file": "holidays/2028.json",
+   "sha256": "f988fc51e62221995a6ded33c4a4a24c82aa7b20c598d44bde1cc30216224c39"
+  }
+ }
+}
