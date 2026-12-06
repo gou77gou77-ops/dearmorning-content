@@ -1,0 +1,150 @@
+{
+  "language": "ja",
+  "name_hint": "例: お母さん、田中さん",
+  "phrases": [
+    {
+      "id": "ja_morning_001",
+      "category": "morning",
+      "text": "[{name}、]おはようございます。\n今日も笑顔の一日になりますように。"
+    },
+    {
+      "id": "ja_morning_002",
+      "category": "morning",
+      "text": "[{name}、]おはようございます。\nよく眠れましたか。"
+    },
+    {
+      "id": "ja_morning_003",
+      "category": "morning",
+      "text": "[{name}、]おはようございます。\n朝の光が気持ちいいですね。"
+    },
+    {
+      "id": "ja_morning_004",
+      "category": "morning",
+      "text": "[{name}、]おはようございます。\n今日もゆったりいきましょう。"
+    },
+    {
+      "id": "ja_evening_001",
+      "category": "evening",
+      "text": "[{name}、]今日もお疲れさまでした。\nゆっくり休んでくださいね。"
+    },
+    {
+      "id": "ja_evening_002",
+      "category": "evening",
+      "text": "[{name}、]おやすみなさい。\nまた明日お話ししましょう。"
+    },
+    {
+      "id": "ja_weekday_001",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "[{name}、]おはようございます。\n新しい一週間、無理せずいきましょう。"
+    },
+    {
+      "id": "ja_weekday_002",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}、]金曜日ですね。\n一週間お疲れさまでした。"
+    },
+    {
+      "id": "ja_weekday_003",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "[{name}、]楽しい週末を。\nのんびり過ごしてくださいね。"
+    },
+    {
+      "id": "ja_weekday_004",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}、]水曜日ですね。\n週の半分まで来ました。あと少しです。"
+    },
+    {
+      "id": "ja_season_001",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}、]桜の季節になりましたね。\n穏やかな春の一日を。"
+    },
+    {
+      "id": "ja_season_002",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}、]暑い日が続きますね。\n涼しくしてお過ごしください。"
+    },
+    {
+      "id": "ja_season_003",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}、]秋晴れの気持ちいい朝です。\n実りの秋を楽しみましょう。"
+    },
+    {
+      "id": "ja_season_004",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}、]寒い朝ですね。\n暖かくしてお過ごしください。"
+    },
+    {
+      "id": "ja_holiday_001",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}、]あけましておめでとうございます。\n今年もよろしくお願いします。"
+    },
+    {
+      "id": "ja_birthday_001",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日おめでとうございます。\n素敵な一年になりますように。"
+    },
+    {
+      "id": "ja_thanks_001",
+      "category": "thanks",
+      "text": "[{name}、]いつもありがとうございます。\n本当に感謝しています。"
+    },
+    {
+      "id": "ja_cheer_001",
+      "category": "cheer",
+      "text": "[{name}、]無理しないでくださいね。\nいつも応援しています。"
+    },
+    {
+      "id": "ja_health_001",
+      "category": "health",
+      "text": "[{name}、]お水をこまめに飲んで\n少し散歩してみませんか。"
+    },
+    {
+      "id": "ja_blessing_001",
+      "category": "blessing",
+      "text": "[{name}、]今日一日が\nおだやかで良い日になりますように。"
+    },
+    {
+      "id": "ja_holiday_002",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}、]新年おめでとうございます。\n健康で笑顔あふれる一年になりますように。"
+    },
+    {
+      "id": "ja_holiday_003",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}、]メリークリスマス！\n温かく楽しいひとときを。"
+    },
+    {
+      "id": "ja_holiday_004",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}、]素敵なクリスマスを。\n大切な人と笑顔あふれる一日に。"
+    }
+  ]
+}

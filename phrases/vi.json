@@ -1,0 +1,156 @@
+{
+  "language": "vi",
+  "name_hint": "Ví dụ: Mẹ, Chị Lan",
+  "phrases": [
+    {
+      "id": "vi_morning_001",
+      "category": "morning",
+      "text": "[{name} ơi, ]chào buổi sáng!\nChúc một ngày mới thật nhiều niềm vui."
+    },
+    {
+      "id": "vi_morning_002",
+      "category": "morning",
+      "text": "[{name} ơi, ]đêm qua ngủ có ngon không?\nChúc ngày mới bình yên."
+    },
+    {
+      "id": "vi_morning_003",
+      "category": "morning",
+      "text": "[{name} ơi, ]chào ngày mới!\nMột tách cà phê, một nụ cười, ngày sẽ thật đẹp."
+    },
+    {
+      "id": "vi_morning_004",
+      "category": "morning",
+      "text": "[{name} ơi, ]nắng sớm đẹp quá!\nChúc một ngày nhẹ nhàng và vui vẻ."
+    },
+    {
+      "id": "vi_evening_001",
+      "category": "evening",
+      "text": "[{name} ơi, ]một ngày vất vả rồi.\nTối nay nghỉ ngơi thật thoải mái nhé."
+    },
+    {
+      "id": "vi_evening_002",
+      "category": "evening",
+      "text": "[{name} ơi, ]chúc ngủ ngon!\nHẹn gặp lại vào sáng mai nhé."
+    },
+    {
+      "id": "vi_weekday_001",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "[{name} ơi, ]thứ Hai vui vẻ!\nChúc tuần mới thật suôn sẻ."
+    },
+    {
+      "id": "vi_weekday_002",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name} ơi, ]thứ Sáu rồi!\nCuối tuần sắp đến, cố lên một chút nữa nhé."
+    },
+    {
+      "id": "vi_weekday_003",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "[{name} ơi, ]cuối tuần vui vẻ!\nNghỉ ngơi và quây quần bên gia đình nhé."
+    },
+    {
+      "id": "vi_weekday_004",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name} ơi, ]thứ Tư rồi!\nĐã qua nửa tuần, cùng cố gắng nhé."
+    },
+    {
+      "id": "vi_season_001",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name} ơi, ]xuân về rồi!\nChúc một ngày ấm áp như nắng xuân."
+    },
+    {
+      "id": "vi_season_002",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name} ơi, ]trời hè nóng lắm!\nNhớ uống đủ nước và giữ mát nhé."
+    },
+    {
+      "id": "vi_season_003",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name} ơi, ]trời vào thu mát rồi!\nChúc một ngày thật dễ chịu."
+    },
+    {
+      "id": "vi_season_004",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name} ơi, ]trời trở lạnh rồi!\nNhớ mặc ấm khi ra ngoài nhé."
+    },
+    {
+      "id": "vi_holiday_001",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "text": "[{name} ơi, ]chúc mừng năm mới!\nAn khang thịnh vượng, vạn sự như ý."
+    },
+    {
+      "id": "vi_birthday_001",
+      "category": "birthday",
+      "text": "[{name} ơi, ]chúc mừng sinh nhật!\nChúc thật nhiều niềm vui và hạnh phúc."
+    },
+    {
+      "id": "vi_thanks_001",
+      "category": "thanks",
+      "text": "[{name} ơi, ]cảm ơn thật nhiều!\nCó nhau thật là quý."
+    },
+    {
+      "id": "vi_cheer_001",
+      "category": "cheer",
+      "text": "[{name} ơi, ]đừng buồn nhé!\nRồi sẽ ổn cả thôi, cố lên nhé."
+    },
+    {
+      "id": "vi_health_001",
+      "category": "health",
+      "text": "[{name} ơi, ]nhớ uống nước thường xuyên\nvà đi bộ một chút cho thư thả nhé."
+    },
+    {
+      "id": "vi_blessing_001",
+      "category": "blessing",
+      "text": "[{name} ơi, ]chúc một ngày\nbình an, vui vẻ và thật nhiều may mắn."
+    },
+    {
+      "id": "vi_holiday_002",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name} ơi, ]chúc mừng năm mới!\nChúc một năm thật nhiều sức khỏe và niềm vui."
+    },
+    {
+      "id": "vi_holiday_003",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name} ơi, ]năm mới đến rồi!\nMong năm nay mọi điều đều suôn sẻ."
+    },
+    {
+      "id": "vi_holiday_004",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name} ơi, ]chúc mừng Giáng sinh!\nMong mùa lễ thật ấm áp."
+    },
+    {
+      "id": "vi_holiday_005",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name} ơi, ]Giáng sinh an lành!\nChúc cả nhà vui vẻ, hạnh phúc."
+    }
+  ]
+}

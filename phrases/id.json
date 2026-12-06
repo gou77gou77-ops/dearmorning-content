@@ -1,0 +1,156 @@
+{
+  "language": "id",
+  "name_hint": "Contoh: Ibu, Pak Budi",
+  "phrases": [
+    {
+      "id": "id_morning_001",
+      "category": "morning",
+      "text": "Selamat pagi[, {name}]!\nSemoga hari ini penuh senyum dan kebahagiaan."
+    },
+    {
+      "id": "id_morning_002",
+      "category": "morning",
+      "text": "Pagi[, {name}]!\nSudah sarapan? Jangan lupa ngopi dan tetap semangat."
+    },
+    {
+      "id": "id_morning_003",
+      "category": "morning",
+      "text": "Selamat pagi[, {name}].\nHari baru, semangat baru. Semoga semua urusan lancar."
+    },
+    {
+      "id": "id_morning_004",
+      "category": "morning",
+      "text": "Selamat pagi[, {name}]!\nMatahari sudah bersinar, mari sambut hari dengan senyuman."
+    },
+    {
+      "id": "id_evening_001",
+      "category": "evening",
+      "text": "Selamat malam[, {name}].\nTerima kasih untuk hari ini, selamat beristirahat."
+    },
+    {
+      "id": "id_evening_002",
+      "category": "evening",
+      "text": "Selamat malam[, {name}]!\nTidur yang nyenyak dan mimpi indah, ya."
+    },
+    {
+      "id": "id_weekday_001",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "Selamat hari Senin[, {name}]!\nAyo mulai minggu ini dengan semangat."
+    },
+    {
+      "id": "id_weekday_002",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Selamat hari Jumat[, {name}]!\nSebentar lagi akhir pekan, tetap semangat."
+    },
+    {
+      "id": "id_weekday_003",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "Selamat berakhir pekan[, {name}]!\nSaatnya santai dan berkumpul bersama keluarga."
+    },
+    {
+      "id": "id_weekday_004",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "Selamat hari Rabu[, {name}]!\nSudah setengah minggu, sedikit lagi ya."
+    },
+    {
+      "id": "id_season_001",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Selamat pagi[, {name}]!\nHari ini hujan, jangan lupa bawa payung dan hati-hati di jalan."
+    },
+    {
+      "id": "id_season_002",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Selamat pagi[, {name}]!\nCuaca cerah, semoga hati juga secerah langit pagi ini."
+    },
+    {
+      "id": "id_season_003",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Selamat pagi[, {name}]!\nUdara pagi ini sejuk, enak untuk jalan santai."
+    },
+    {
+      "id": "id_season_004",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Selamat pagi[, {name}]!\nCuaca panas sekali, banyak minum air dan pakai topi kalau keluar."
+    },
+    {
+      "id": "id_holiday_001",
+      "category": "holiday",
+      "holiday": "eid_al_fitr",
+      "text": "Selamat Hari Raya Idulfitri[, {name}].\nMohon maaf lahir dan batin."
+    },
+    {
+      "id": "id_birthday_001",
+      "category": "birthday",
+      "text": "Selamat ulang tahun[, {name}]!\nSemoga panjang umur dan bahagia selalu."
+    },
+    {
+      "id": "id_thanks_001",
+      "category": "thanks",
+      "text": "Terima kasih[, {name}].\nKebaikan yang diberikan selalu menghangatkan hati."
+    },
+    {
+      "id": "id_cheer_001",
+      "category": "cheer",
+      "text": "Tetap semangat[, {name}]!\nSemua akan baik-baik saja, selalu ada yang mendukung."
+    },
+    {
+      "id": "id_health_001",
+      "category": "health",
+      "text": "Selamat pagi[, {name}]!\nJangan lupa minum air putih dan jalan kaki sebentar, ya."
+    },
+    {
+      "id": "id_blessing_001",
+      "category": "blessing",
+      "text": "[{name}, ]semoga hari ini\npenuh kedamaian, kebahagiaan, dan hal-hal baik."
+    },
+    {
+      "id": "id_holiday_002",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Selamat Tahun Baru[, {name}]!\nSemoga tahun ini penuh kesehatan dan kebahagiaan."
+    },
+    {
+      "id": "id_holiday_003",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Selamat Tahun Baru[, {name}]!\nSemoga semua harapan baik tercapai."
+    },
+    {
+      "id": "id_holiday_004",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Selamat Natal[, {name}]!\nSemoga damai dan sukacita\nmenyertai hari ini."
+    },
+    {
+      "id": "id_holiday_005",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Selamat Hari Natal[, {name}]!\nSemoga hangat dan bahagia\nbersama keluarga."
+    }
+  ]
+}

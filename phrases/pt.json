@@ -1,0 +1,144 @@
+{
+  "language": "pt",
+  "name_hint": "Ex.: Mãe, Tia Maria",
+  "phrases": [
+    {
+      "id": "pt_morning_001",
+      "category": "morning",
+      "text": "Bom dia[, {name}]!\nQue o dia seja leve e cheio de alegria."
+    },
+    {
+      "id": "pt_morning_002",
+      "category": "morning",
+      "text": "[{name}, ]bom dia!\nUm cafezinho quente e um sorriso para começar bem."
+    },
+    {
+      "id": "pt_morning_003",
+      "category": "morning",
+      "text": "Bom dia[, {name}]!\nQue hoje não faltem motivos para sorrir."
+    },
+    {
+      "id": "pt_morning_004",
+      "category": "morning",
+      "text": "Bom dia[, {name}]!\nO sol já nasceu, e com ele um dia novinho em folha."
+    },
+    {
+      "id": "pt_evening_001",
+      "category": "evening",
+      "text": "Boa noite[, {name}]!\nQue o descanso seja tranquilo e o sono bem gostoso."
+    },
+    {
+      "id": "pt_evening_002",
+      "category": "evening",
+      "text": "Boa noite[, {name}]!\nUm abraço carinhoso e até amanhã."
+    },
+    {
+      "id": "pt_weekday_001",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "Bom dia[, {name}]!\nSegunda-feira chegou. Que a semana comece com o pé direito."
+    },
+    {
+      "id": "pt_weekday_002",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Sextou[, {name}]!\nQue o fim de semana venha cheio de coisas boas."
+    },
+    {
+      "id": "pt_weekday_003",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "Bom fim de semana[, {name}]!\nQue seja de descanso, família reunida e muita paz."
+    },
+    {
+      "id": "pt_weekday_004",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "Bom dia[, {name}]!\nQuarta-feira, metade da semana já foi. Estamos quase lá!"
+    },
+    {
+      "id": "pt_season_001",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "Bom dia[, {name}]!\nA primavera chegou com flores e dias mais coloridos."
+    },
+    {
+      "id": "pt_season_002",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Bom dia[, {name}]!\nCalorão de verão pede água fresquinha e roupa leve."
+    },
+    {
+      "id": "pt_season_003",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Bom dia[, {name}]!\nO outono trouxe um ventinho gostoso. Que o dia seja sereno."
+    },
+    {
+      "id": "pt_season_004",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Bom dia[, {name}]!\nFriozinho de inverno pede agasalho e um café bem quente."
+    },
+    {
+      "id": "pt_holiday_001",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Feliz Natal[, {name}]!\nQue a casa se encha de amor, paz e família reunida."
+    },
+    {
+      "id": "pt_birthday_001",
+      "category": "birthday",
+      "text": "Feliz aniversário[, {name}]!\nMuitos anos de vida, com saúde e alegria."
+    },
+    {
+      "id": "pt_thanks_001",
+      "category": "thanks",
+      "text": "[{name}, ]gratidão por tudo!\nO carinho de sempre faz toda a diferença."
+    },
+    {
+      "id": "pt_cheer_001",
+      "category": "cheer",
+      "text": "Força[, {name}]!\nTudo passa, e dias melhores virão."
+    },
+    {
+      "id": "pt_health_001",
+      "category": "health",
+      "text": "Bom dia[, {name}]!\nLembrete do dia: beber água e fazer uma caminhada curta."
+    },
+    {
+      "id": "pt_blessing_001",
+      "category": "blessing",
+      "text": "[{name}, ]que a paz e a alegria\nacompanhem cada passo de hoje."
+    },
+    {
+      "id": "pt_holiday_002",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Feliz Ano Novo[, {name}]!\nQue este ano traga saúde e alegria."
+    },
+    {
+      "id": "pt_holiday_003",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Feliz Ano Novo[, {name}]!\nQue não faltem paz e bons momentos."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "year": 2026,
+  "holidays": [
+    {
+      "key": "chuseok",
+      "date": "2026-09-25",
+      "languages": [
+        "ko"
+      ],
+      "days_before": 3,
+      "days_after": 1,
+      "note": "lunar 8/15"
+    },
+    {
+      "key": "seollal",
+      "date": "2026-02-17",
+      "languages": [
+        "ko"
+      ],
+      "days_before": 3,
+      "days_after": 1,
+      "note": "lunar 1/1"
+    },
+    {
+      "key": "christmas",
+      "date": "2026-12-25",
+      "languages": [
+        "en",
+        "pt",
+        "es",
+        "ko",
+        "ja",
+        "vi",
+        "id",
+        "hi"
+      ],
+      "days_before": 3,
+      "days_after": 0,
+      "religion_for": {
+        "id": "christian",
+        "hi": "christian"
+      }
+    },
+    {
+      "key": "diwali",
+      "date": "2026-11-08",
+      "languages": [
+        "hi"
+      ],
+      "days_before": 2,
+      "days_after": 1,
+      "note": "Lakshmi Puja day"
+    },
+    {
+      "key": "eid_al_fitr",
+      "date": "2026-03-20",
+      "languages": [
+        "id"
+      ],
+      "days_before": 2,
+      "days_after": 2,
+      "note": "1 Syawal, government decision; check each year"
+    },
+    {
+      "key": "lunar_new_year",
+      "date": "2026-02-17",
+      "languages": [
+        "vi"
+      ],
+      "days_before": 3,
+      "days_after": 2,
+      "note": "Tet, lunar 1/1 (UTC+7)"
+    },
+    {
+      "key": "new_year",
+      "date": "2026-01-01",
+      "languages": [
+        "ko",
+        "en",
+        "hi",
+        "pt",
+        "es",
+        "id",
+        "ja",
+        "vi"
+      ],
+      "days_before": 1,
+      "days_after": 2,
+      "note": "New Year's Day, every language (ja: Japanese-style pictures tagged only:ja mixed in)"
+    }
+  ]
+}

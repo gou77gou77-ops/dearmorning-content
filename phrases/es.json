@@ -1,0 +1,144 @@
+{
+  "language": "es",
+  "name_hint": "Ej.: Mamá, Tía Carmen",
+  "phrases": [
+    {
+      "id": "es_morning_001",
+      "category": "morning",
+      "text": "¡Buenos días[, {name}]!\nQue hoy sea un día lindo y lleno de sonrisas."
+    },
+    {
+      "id": "es_morning_002",
+      "category": "morning",
+      "text": "¡Buenos días[, {name}]!\nUn cafecito y una sonrisa para empezar bien el día."
+    },
+    {
+      "id": "es_morning_003",
+      "category": "morning",
+      "text": "¡Buen día[, {name}]!\nAmaneció un nuevo día lleno de cosas bonitas."
+    },
+    {
+      "id": "es_morning_004",
+      "category": "morning",
+      "text": "¡Buenos días[, {name}]!\nQue la alegría acompañe cada momento de hoy."
+    },
+    {
+      "id": "es_evening_001",
+      "category": "evening",
+      "text": "¡Buenas noches[, {name}]!\nQue el descanso sea tranquilo y los sueños bonitos."
+    },
+    {
+      "id": "es_evening_002",
+      "category": "evening",
+      "text": "Buenas noches[, {name}].\nTerminó el día, ahora toca descansar. Hasta mañana."
+    },
+    {
+      "id": "es_weekday_001",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "¡Feliz lunes[, {name}]!\nQue la semana empiece con buena energía."
+    },
+    {
+      "id": "es_weekday_002",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "¡Feliz viernes[, {name}]!\nYa llega el fin de semana, a disfrutar."
+    },
+    {
+      "id": "es_weekday_003",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "¡Feliz fin de semana[, {name}]!\nA descansar y pasar tiempo con los seres queridos."
+    },
+    {
+      "id": "es_weekday_004",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "¡Feliz miércoles[, {name}]!\nYa vamos a mitad de semana. ¡Ánimo!"
+    },
+    {
+      "id": "es_season_001",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "¡Buenos días[, {name}]!\nLlegó la primavera con flores y días más alegres."
+    },
+    {
+      "id": "es_season_002",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "¡Buenos días[, {name}]!\nHace calor: agua fresca y ropa ligera para hoy."
+    },
+    {
+      "id": "es_season_003",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "¡Buenos días[, {name}]!\nEl otoño trae mañanas frescas y tardes tranquilas."
+    },
+    {
+      "id": "es_season_004",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "¡Buenos días[, {name}]!\nHace frío: a abrigarse bien y tomar algo calientito."
+    },
+    {
+      "id": "es_holiday_001",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "¡Feliz Navidad[, {name}]!\nQue estas fiestas estén llenas de amor y unión."
+    },
+    {
+      "id": "es_birthday_001",
+      "category": "birthday",
+      "text": "¡Feliz cumpleaños[, {name}]!\nQue este nuevo año de vida traiga mucha alegría."
+    },
+    {
+      "id": "es_thanks_001",
+      "category": "thanks",
+      "text": "¡Gracias[, {name}]!\nEl cariño de siempre vale muchísimo."
+    },
+    {
+      "id": "es_cheer_001",
+      "category": "cheer",
+      "text": "¡Ánimo[, {name}]!\nTodo pasa, y vienen días mejores."
+    },
+    {
+      "id": "es_health_001",
+      "category": "health",
+      "text": "¡Buenos días[, {name}]!\nRecordatorio: tomar agua seguido y caminar un ratito."
+    },
+    {
+      "id": "es_blessing_001",
+      "category": "blessing",
+      "text": "[{name}, ]que la paz y la alegría\nacompañen cada paso de este día."
+    },
+    {
+      "id": "es_holiday_002",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "¡Feliz Año Nuevo[, {name}]!\nQue este año llegue con salud y alegría."
+    },
+    {
+      "id": "es_holiday_003",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "¡Feliz Año Nuevo[, {name}]!\nQue no falten la paz y los buenos momentos."
+    }
+  ]
+}

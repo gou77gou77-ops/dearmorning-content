@@ -1,0 +1,1830 @@
+{
+  "language": "ko",
+  "name_hint": "예: 엄마, 김영희 님",
+  "phrases": [
+    {
+      "id": "ko_morning_001",
+      "category": "morning",
+      "text": "[{name}, ]좋은 아침이에요.\n오늘도 웃는 일이 많기를 바라요."
+    },
+    {
+      "id": "ko_morning_002",
+      "category": "morning",
+      "text": "[{name}, ]잘 주무셨어요?\n오늘 하루도 편안하게 보내요."
+    },
+    {
+      "id": "ko_morning_003",
+      "category": "morning",
+      "text": "[{name}, ]아침 햇살이 참 고와요.\n기분 좋은 하루 보내세요."
+    },
+    {
+      "id": "ko_morning_004",
+      "category": "morning",
+      "text": "[{name}, ]새 아침이 밝았어요.\n오늘도 힘내요."
+    },
+    {
+      "id": "ko_evening_001",
+      "category": "evening",
+      "text": "[{name}, ]오늘 하루 수고 많았어요.\n푹 쉬어요."
+    },
+    {
+      "id": "ko_evening_002",
+      "category": "evening",
+      "text": "[{name}, ]편안한 저녁 보내요.\n좋은 꿈 꾸세요."
+    },
+    {
+      "id": "ko_weekday_001",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "[{name}, ]한 주를 여는 월요일이에요.\n이번 주도 힘내요."
+    },
+    {
+      "id": "ko_weekday_002",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}, ]벌써 금요일이에요.\n한 주 동안 고생 많았어요."
+    },
+    {
+      "id": "ko_weekday_003",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "[{name}, ]즐거운 주말이에요.\n가족과 오순도순 보내요."
+    },
+    {
+      "id": "ko_weekday_004",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}, ]벌써 수요일이에요.\n한 주의 반이 지났어요.\n조금만 더 힘내요."
+    },
+    {
+      "id": "ko_season_001",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]꽃 피는 봄이에요.\n봄바람처럼 포근한 하루 보내요."
+    },
+    {
+      "id": "ko_season_002",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]날이 많이 덥지요?\n시원하게 지내고\n물도 자주 마셔요."
+    },
+    {
+      "id": "ko_season_003",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]하늘 높은 가을이에요.\n넉넉하고 풍성한 하루 보내요."
+    },
+    {
+      "id": "ko_season_004",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]날이 많이 추워요.\n따뜻하게 입고 나가요."
+    },
+    {
+      "id": "ko_holiday_001",
+      "category": "holiday",
+      "holiday": "chuseok",
+      "text": "[{name}, ]즐거운 한가위 보내요.\n보름달처럼 넉넉한 날 되세요."
+    },
+    {
+      "id": "ko_birthday_001",
+      "category": "birthday",
+      "text": "[{name}, ]생일 축하해요.\n늘 곁에 있어 줘서 고마워요."
+    },
+    {
+      "id": "ko_thanks_001",
+      "category": "thanks",
+      "text": "[{name}, ]늘 고마워요.\n덕분에 오늘도 마음이 든든해요."
+    },
+    {
+      "id": "ko_cheer_001",
+      "category": "cheer",
+      "text": "[{name}, ]힘든 일 있어도 괜찮아요.\n늘 응원하고 있어요."
+    },
+    {
+      "id": "ko_health_001",
+      "category": "health",
+      "text": "[{name}, ]물 자주 마시고\n가볍게 산책도 해요."
+    },
+    {
+      "id": "ko_blessing_001",
+      "category": "blessing",
+      "text": "[{name}, ]오늘 하루\n좋은 일만 가득하길 바라요."
+    },
+    {
+      "id": "ko_morning_005",
+      "category": "morning",
+      "text": "[{name}, ]좋은 아침이에요.\n오늘도 기분 좋게 시작해요."
+    },
+    {
+      "id": "ko_morning_006",
+      "category": "morning",
+      "text": "[{name}, ]아침 공기가 상쾌해요.\n오늘도 건강하게 보내요."
+    },
+    {
+      "id": "ko_morning_007",
+      "category": "morning",
+      "text": "[{name}, ]오늘 아침도 반가워요.\n웃는 하루 되세요."
+    },
+    {
+      "id": "ko_morning_008",
+      "category": "morning",
+      "text": "[{name}, ]밤새 잘 잤어요?\n오늘도 즐거운 일 가득하길."
+    },
+    {
+      "id": "ko_morning_009",
+      "category": "morning",
+      "text": "[{name}, ]해가 반짝 떴어요.\n마음도 환한 하루 보내요."
+    },
+    {
+      "id": "ko_morning_010",
+      "category": "morning",
+      "text": "[{name}, ]아침밥 꼭 챙겨 먹어요.\n든든하게 하루 시작해요."
+    },
+    {
+      "id": "ko_morning_011",
+      "category": "morning",
+      "text": "[{name}, ]새로운 하루가 왔어요.\n좋은 일이 생길 거예요."
+    },
+    {
+      "id": "ko_morning_012",
+      "category": "morning",
+      "text": "[{name}, ]오늘도 고운 아침이에요.\n편안한 하루 보내세요."
+    },
+    {
+      "id": "ko_morning_013",
+      "category": "morning",
+      "text": "[{name}, ]상쾌한 아침이에요.\n오늘도 활짝 웃어요."
+    },
+    {
+      "id": "ko_morning_014",
+      "category": "morning",
+      "text": "[{name}, ]아침 인사 보내요.\n오늘 하루도 행복하세요."
+    },
+    {
+      "id": "ko_morning_015",
+      "category": "morning",
+      "text": "[{name}, ]오늘 아침 하늘이 예뻐요.\n좋은 하루 보내요."
+    },
+    {
+      "id": "ko_morning_016",
+      "category": "morning",
+      "text": "[{name}, ]따뜻한 차 한잔 하면서\n여유로운 아침 보내요."
+    },
+    {
+      "id": "ko_morning_017",
+      "category": "morning",
+      "text": "[{name}, ]오늘도 무리하지 말고\n천천히 하루 시작해요."
+    },
+    {
+      "id": "ko_morning_018",
+      "category": "morning",
+      "text": "[{name}, ]아침 햇살처럼\n환하게 웃는 하루 되세요."
+    },
+    {
+      "id": "ko_morning_019",
+      "category": "morning",
+      "text": "[{name}, ]생각나서 연락했어요.\n좋은 아침이에요."
+    },
+    {
+      "id": "ko_morning_020",
+      "category": "morning",
+      "text": "[{name}, ]오늘도 평안한 하루\n보내시길 바라요."
+    },
+    {
+      "id": "ko_morning_021",
+      "category": "morning",
+      "text": "[{name}, ]아침부터 반가운 마음으로\n인사 보내요."
+    },
+    {
+      "id": "ko_morning_022",
+      "category": "morning",
+      "text": "[{name}, ]오늘 하루도\n꽃처럼 활짝 피어나요."
+    },
+    {
+      "id": "ko_morning_023",
+      "category": "morning",
+      "text": "[{name}, ]오늘도 좋은 소식만\n가득하길 바라요."
+    },
+    {
+      "id": "ko_morning_024",
+      "category": "morning",
+      "text": "[{name}, ]아침 바람이 시원해요.\n가볍게 하루 시작해요."
+    },
+    {
+      "id": "ko_morning_025",
+      "category": "morning",
+      "text": "[{name}, ]새 하루 선물 받았어요.\n소중하게 보내요."
+    },
+    {
+      "id": "ko_morning_026",
+      "category": "morning",
+      "text": "[{name}, ]오늘도 건강이 최고예요.\n좋은 아침이에요."
+    },
+    {
+      "id": "ko_morning_027",
+      "category": "morning",
+      "text": "[{name}, ]즐거운 아침이에요.\n오늘도 행복 가득하세요."
+    },
+    {
+      "id": "ko_morning_028",
+      "category": "morning",
+      "text": "[{name}, ]오늘도 고마운 하루예요.\n좋은 아침 보내요."
+    },
+    {
+      "id": "ko_morning_029",
+      "category": "morning",
+      "text": "[{name}, ]아침 인사 드려요.\n오늘도 기쁜 일만 있길."
+    },
+    {
+      "id": "ko_morning_030",
+      "category": "morning",
+      "text": "[{name}, ]눈부신 아침이에요.\n힘차게 하루 열어요."
+    },
+    {
+      "id": "ko_morning_031",
+      "category": "morning",
+      "text": "[{name}, ]따스한 아침이에요.\n마음도 따뜻한 하루 되세요."
+    },
+    {
+      "id": "ko_morning_032",
+      "category": "morning",
+      "text": "[{name}, ]오늘도 반가운 마음으로\n안부 전해요."
+    },
+    {
+      "id": "ko_morning_033",
+      "category": "morning",
+      "text": "[{name}, ]좋은 아침이에요.\n오늘도 몸 잘 챙겨요."
+    },
+    {
+      "id": "ko_morning_034",
+      "category": "morning",
+      "text": "[{name}, ]오늘도 웃음이\n끊이지 않길 바라요."
+    },
+    {
+      "id": "ko_morning_035",
+      "category": "morning",
+      "text": "[{name}, ]상쾌하게 일어났나요?\n오늘도 기운 내요."
+    },
+    {
+      "id": "ko_morning_036",
+      "category": "morning",
+      "text": "[{name}, ]아침 햇살이 좋아요.\n창문 열고 바람 쐬어요."
+    },
+    {
+      "id": "ko_morning_037",
+      "category": "morning",
+      "text": "[{name}, ]오늘 하루도\n순조롭게 흘러가길 바라요."
+    },
+    {
+      "id": "ko_morning_038",
+      "category": "morning",
+      "text": "[{name}, ]좋은 아침이에요.\n오늘은 좋은 일이 있을 거예요."
+    },
+    {
+      "id": "ko_morning_039",
+      "category": "morning",
+      "text": "[{name}, ]일찍 일어났네요.\n오늘도 부지런한 하루 보내요."
+    },
+    {
+      "id": "ko_morning_040",
+      "category": "morning",
+      "text": "[{name}, ]아침마다 생각나요.\n오늘도 건강하세요."
+    },
+    {
+      "id": "ko_morning_041",
+      "category": "morning",
+      "text": "[{name}, ]반짝반짝 빛나는\n하루 되세요."
+    },
+    {
+      "id": "ko_morning_042",
+      "category": "morning",
+      "text": "[{name}, ]오늘도 사랑 가득한\n아침 보내요."
+    },
+    {
+      "id": "ko_morning_043",
+      "category": "morning",
+      "text": "[{name}, ]기분 좋은 아침이에요.\n오늘도 즐겁게 지내요."
+    },
+    {
+      "id": "ko_morning_044",
+      "category": "morning",
+      "text": "[{name}, ]새 아침 맞이했어요.\n마음 편히 하루 보내요."
+    },
+    {
+      "id": "ko_morning_045",
+      "category": "morning",
+      "text": "[{name}, ]오늘도 맑은 마음으로\n하루 시작해요."
+    },
+    {
+      "id": "ko_morning_046",
+      "category": "morning",
+      "text": "[{name}, ]좋은 아침이에요.\n따뜻한 밥 한 끼 해요."
+    },
+    {
+      "id": "ko_morning_047",
+      "category": "morning",
+      "text": "[{name}, ]오늘 아침도\n안녕하신지 궁금해요."
+    },
+    {
+      "id": "ko_morning_048",
+      "category": "morning",
+      "text": "[{name}, ]상쾌한 하루 시작이에요.\n오늘도 웃어요."
+    },
+    {
+      "id": "ko_morning_049",
+      "category": "morning",
+      "text": "[{name}, ]아침 인사 전해요.\n늘 건강하고 행복하세요."
+    },
+    {
+      "id": "ko_morning_050",
+      "category": "morning",
+      "text": "[{name}, ]하루를 여는 인사예요.\n좋은 일 가득하길 바라요."
+    },
+    {
+      "id": "ko_morning_051",
+      "category": "morning",
+      "text": "[{name}, ]오늘도 소소한 기쁨이\n함께하길 바라요."
+    },
+    {
+      "id": "ko_morning_052",
+      "category": "morning",
+      "text": "[{name}, ]푹 잤으면 좋겠어요.\n오늘도 개운한 하루 보내요."
+    },
+    {
+      "id": "ko_morning_053",
+      "category": "morning",
+      "text": "[{name}, ]좋은 아침이에요.\n오늘 하루도 응원해요."
+    },
+    {
+      "id": "ko_morning_054",
+      "category": "morning",
+      "text": "[{name}, ]오늘 아침 기분은 어때요?\n좋은 하루 되길 바라요."
+    },
+    {
+      "id": "ko_morning_055",
+      "category": "morning",
+      "text": "[{name}, ]새날이 밝았어요.\n오늘도 감사한 하루예요."
+    },
+    {
+      "id": "ko_morning_056",
+      "category": "morning",
+      "text": "[{name}, ]아침부터 웃음 보내요.\n행복한 하루 되세요."
+    },
+    {
+      "id": "ko_morning_057",
+      "category": "morning",
+      "text": "[{name}, ]평온한 아침이에요.\n편안히 지내요."
+    },
+    {
+      "id": "ko_morning_058",
+      "category": "morning",
+      "text": "[{name}, ]좋은 아침이에요.\n오늘도 마음 가볍게 지내요."
+    },
+    {
+      "id": "ko_morning_059",
+      "category": "morning",
+      "text": "[{name}, ]산뜻한 아침이에요.\n오늘도 좋은 하루 만들어요."
+    },
+    {
+      "id": "ko_morning_060",
+      "category": "morning",
+      "text": "[{name}, ]오늘도 함께라서\n든든한 아침이에요."
+    },
+    {
+      "id": "ko_evening_003",
+      "category": "evening",
+      "text": "[{name}, ]저녁 맛있게 먹었어요?\n편안한 밤 보내요."
+    },
+    {
+      "id": "ko_evening_004",
+      "category": "evening",
+      "text": "[{name}, ]오늘 하루 어땠어요?\n푹 쉬고 내일 또 만나요."
+    },
+    {
+      "id": "ko_evening_005",
+      "category": "evening",
+      "text": "[{name}, ]수고한 하루였어요.\n따뜻하게 쉬어요."
+    },
+    {
+      "id": "ko_evening_006",
+      "category": "evening",
+      "text": "[{name}, ]노을이 참 예뻐요.\n평온한 저녁 보내요."
+    },
+    {
+      "id": "ko_evening_007",
+      "category": "evening",
+      "text": "[{name}, ]하루 마무리 잘 해요.\n좋은 꿈 꾸세요."
+    },
+    {
+      "id": "ko_evening_008",
+      "category": "evening",
+      "text": "[{name}, ]오늘도 고생 많았어요.\n일찍 쉬어요."
+    },
+    {
+      "id": "ko_evening_009",
+      "category": "evening",
+      "text": "[{name}, ]포근한 저녁이에요.\n마음 편히 쉬어요."
+    },
+    {
+      "id": "ko_evening_010",
+      "category": "evening",
+      "text": "[{name}, ]오늘 하루도 잘 보냈어요.\n고마운 하루였어요."
+    },
+    {
+      "id": "ko_evening_011",
+      "category": "evening",
+      "text": "[{name}, ]저녁 바람이 선선해요.\n따뜻하게 지내요."
+    },
+    {
+      "id": "ko_evening_012",
+      "category": "evening",
+      "text": "[{name}, ]오늘 밤 푹 자고\n내일 또 힘내요."
+    },
+    {
+      "id": "ko_evening_013",
+      "category": "evening",
+      "text": "[{name}, ]하루 동안 애썼어요.\n편안한 저녁 되세요."
+    },
+    {
+      "id": "ko_evening_014",
+      "category": "evening",
+      "text": "[{name}, ]고요한 저녁이에요.\n차 한잔 하며 쉬어요."
+    },
+    {
+      "id": "ko_evening_015",
+      "category": "evening",
+      "text": "[{name}, ]오늘 하루도 감사해요.\n좋은 밤 보내요."
+    },
+    {
+      "id": "ko_evening_016",
+      "category": "evening",
+      "text": "[{name}, ]별이 뜨는 밤이에요.\n단잠 자요."
+    },
+    {
+      "id": "ko_evening_017",
+      "category": "evening",
+      "text": "[{name}, ]오늘도 무사히 지났어요.\n편히 쉬어요."
+    },
+    {
+      "id": "ko_evening_018",
+      "category": "evening",
+      "text": "[{name}, ]따뜻한 저녁 보내요.\n가족과 즐거운 시간 되세요."
+    },
+    {
+      "id": "ko_evening_019",
+      "category": "evening",
+      "text": "[{name}, ]하루 끝에 인사 보내요.\n오늘도 고마웠어요."
+    },
+    {
+      "id": "ko_evening_020",
+      "category": "evening",
+      "text": "[{name}, ]달이 밝은 밤이에요.\n좋은 꿈 꿔요."
+    },
+    {
+      "id": "ko_evening_021",
+      "category": "evening",
+      "text": "[{name}, ]피곤한 몸 잘 쉬어요.\n내일도 힘내요."
+    },
+    {
+      "id": "ko_evening_022",
+      "category": "evening",
+      "text": "[{name}, ]저녁 인사 보내요.\n오늘 밤도 평안하세요."
+    },
+    {
+      "id": "ko_evening_023",
+      "category": "evening",
+      "text": "[{name}, ]하루가 저물어요.\n마음도 편히 내려놓아요."
+    },
+    {
+      "id": "ko_evening_024",
+      "category": "evening",
+      "text": "[{name}, ]오늘 수고 많았어요.\n스스로 토닥토닥해 줘요."
+    },
+    {
+      "id": "ko_evening_025",
+      "category": "evening",
+      "text": "[{name}, ]따뜻한 물에 씻고\n푹 쉬어요."
+    },
+    {
+      "id": "ko_evening_026",
+      "category": "evening",
+      "text": "[{name}, ]좋은 저녁이에요.\n오늘 하루 잘 마무리해요."
+    },
+    {
+      "id": "ko_evening_027",
+      "category": "evening",
+      "text": "[{name}, ]오늘도 잘 해냈어요.\n편안한 밤 되세요."
+    },
+    {
+      "id": "ko_evening_028",
+      "category": "evening",
+      "text": "[{name}, ]밤공기가 시원해요.\n감기 조심하고 푹 자요."
+    },
+    {
+      "id": "ko_evening_029",
+      "category": "evening",
+      "text": "[{name}, ]오늘 밤은 걱정 내려놓고\n편히 쉬어요."
+    },
+    {
+      "id": "ko_evening_030",
+      "category": "evening",
+      "text": "[{name}, ]하루 동안 고마웠어요.\n잘 자요."
+    },
+    {
+      "id": "ko_weekday_005",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "[{name}, ]월요일 아침이에요.\n가볍게 한 주 시작해요."
+    },
+    {
+      "id": "ko_weekday_006",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "[{name}, ]새로운 한 주예요.\n이번 주도 좋은 일 가득하길."
+    },
+    {
+      "id": "ko_weekday_007",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "[{name}, ]월요일도 웃으면서\n힘차게 시작해요."
+    },
+    {
+      "id": "ko_weekday_008",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "[{name}, ]한 주의 첫날이에요.\n무리하지 말고 천천히 해요."
+    },
+    {
+      "id": "ko_weekday_009",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}, ]화요일이에요.\n오늘도 차근차근 해 나가요."
+    },
+    {
+      "id": "ko_weekday_010",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}, ]화요일 아침이에요.\n어제보다 가벼운 하루 되세요."
+    },
+    {
+      "id": "ko_weekday_011",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}, ]벌써 화요일이에요.\n오늘도 건강하게 보내요."
+    },
+    {
+      "id": "ko_weekday_012",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}, ]화요일도 힘내요.\n늘 응원하고 있어요."
+    },
+    {
+      "id": "ko_weekday_013",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}, ]활기찬 화요일이에요.\n좋은 하루 보내요."
+    },
+    {
+      "id": "ko_weekday_014",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}, ]수요일 아침이에요.\n한 주의 한가운데예요."
+    },
+    {
+      "id": "ko_weekday_015",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}, ]수요일도 반가워요.\n오늘도 웃으며 지내요."
+    },
+    {
+      "id": "ko_weekday_016",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}, ]한 주 절반을 왔어요.\n조금 쉬어 가도 괜찮아요."
+    },
+    {
+      "id": "ko_weekday_017",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}, ]수요일이에요.\n오늘도 즐거운 일만 있길."
+    },
+    {
+      "id": "ko_weekday_018",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}, ]목요일이에요.\n주말이 가까워졌어요."
+    },
+    {
+      "id": "ko_weekday_019",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}, ]목요일 아침이에요.\n조금만 더 힘내요."
+    },
+    {
+      "id": "ko_weekday_020",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}, ]벌써 목요일이에요.\n시간이 참 빨라요."
+    },
+    {
+      "id": "ko_weekday_021",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}, ]목요일도 좋은 하루\n보내길 바라요."
+    },
+    {
+      "id": "ko_weekday_022",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}, ]목요일이에요.\n오늘도 건강 챙겨요."
+    },
+    {
+      "id": "ko_weekday_023",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}, ]금요일이에요.\n한 주 정말 수고했어요."
+    },
+    {
+      "id": "ko_weekday_024",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}, ]기다리던 금요일이에요.\n즐거운 하루 보내요."
+    },
+    {
+      "id": "ko_weekday_025",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}, ]금요일 아침이에요.\n주말 계획 있어요?"
+    },
+    {
+      "id": "ko_weekday_026",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}, ]신나는 금요일이에요.\n오늘도 웃으며 마무리해요."
+    },
+    {
+      "id": "ko_weekday_027",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name}, ]토요일 아침이에요.\n느긋하게 쉬어요."
+    },
+    {
+      "id": "ko_weekday_028",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name}, ]기분 좋은 토요일이에요.\n여유로운 하루 보내요."
+    },
+    {
+      "id": "ko_weekday_029",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name}, ]토요일이에요.\n좋아하는 일 하며 지내요."
+    },
+    {
+      "id": "ko_weekday_030",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name}, ]주말 아침이에요.\n늦잠 자도 괜찮아요."
+    },
+    {
+      "id": "ko_weekday_031",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name}, ]일요일 아침이에요.\n편안한 휴일 보내요."
+    },
+    {
+      "id": "ko_weekday_032",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name}, ]일요일이에요.\n가족과 따뜻한 시간 보내요."
+    },
+    {
+      "id": "ko_weekday_033",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name}, ]느긋한 일요일이에요.\n푹 쉬고 내일 힘내요."
+    },
+    {
+      "id": "ko_weekday_034",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name}, ]휴일 아침이에요.\n맛있는 거 먹고 쉬어요."
+    },
+    {
+      "id": "ko_weekday_035",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "[{name}, ]행복한 주말 보내요.\n푹 쉬고 재충전해요."
+    },
+    {
+      "id": "ko_season_005",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]봄볕이 따스해요.\n꽃구경 다녀와요."
+    },
+    {
+      "id": "ko_season_006",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]개나리가 피었어요.\n봄 내음 가득한 하루 보내요."
+    },
+    {
+      "id": "ko_season_007",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]봄비가 내려요.\n촉촉한 하루 보내요."
+    },
+    {
+      "id": "ko_season_008",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]꽃샘추위 조심해요.\n따뜻하게 입고 다녀요."
+    },
+    {
+      "id": "ko_season_009",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]벚꽃이 활짝 폈어요.\n마음도 환한 하루 되세요."
+    },
+    {
+      "id": "ko_season_010",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]새싹이 돋는 봄이에요.\n우리 마음에도 새싹이 돋길."
+    },
+    {
+      "id": "ko_season_011",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]봄바람이 살랑거려요.\n가벼운 걸음으로 산책해요."
+    },
+    {
+      "id": "ko_season_012",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]무더운 여름이에요.\n시원한 곳에서 쉬어요."
+    },
+    {
+      "id": "ko_season_013",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]장마철이에요.\n빗길 조심하세요."
+    },
+    {
+      "id": "ko_season_014",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]햇볕이 뜨거워요.\n모자 꼭 쓰고 나가요."
+    },
+    {
+      "id": "ko_season_015",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]여름밤이 시원해요.\n좋은 꿈 꿔요."
+    },
+    {
+      "id": "ko_season_016",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]수박 한 조각 어때요?\n시원한 하루 보내요."
+    },
+    {
+      "id": "ko_season_017",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]더위에 지치지 말고\n틈틈이 쉬어요."
+    },
+    {
+      "id": "ko_season_018",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]매미가 우는 여름이에요.\n건강하게 여름 나요."
+    },
+    {
+      "id": "ko_season_019",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]단풍이 곱게 물들었어요.\n가을 정취 즐겨요."
+    },
+    {
+      "id": "ko_season_020",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]선선한 가을바람이에요.\n산책하기 좋은 날이에요."
+    },
+    {
+      "id": "ko_season_021",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]가을 하늘이 참 맑아요.\n마음도 맑은 하루 되세요."
+    },
+    {
+      "id": "ko_season_022",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]코스모스가 한들한들해요.\n기분 좋은 하루 보내요."
+    },
+    {
+      "id": "ko_season_023",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]아침저녁 쌀쌀해요.\n겉옷 챙겨 나가요."
+    },
+    {
+      "id": "ko_season_024",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]풍성한 가을이에요.\n감사한 마음 가득한 날 되세요."
+    },
+    {
+      "id": "ko_season_025",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]낙엽이 소복해요.\n따뜻한 차 한잔 해요."
+    },
+    {
+      "id": "ko_season_026",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]첫눈이 왔어요.\n따뜻하게 지내요."
+    },
+    {
+      "id": "ko_season_027",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]바람이 매서워요.\n목도리 꼭 해요."
+    },
+    {
+      "id": "ko_season_028",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]눈길 미끄러워요.\n천천히 조심해서 다녀요."
+    },
+    {
+      "id": "ko_season_029",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]따끈한 국물 생각나요.\n몸 따뜻하게 챙겨요."
+    },
+    {
+      "id": "ko_season_030",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]겨울 햇살이 고마워요.\n포근한 하루 보내요."
+    },
+    {
+      "id": "ko_season_031",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]한 해가 저물어 가요.\n올해도 고마웠어요."
+    },
+    {
+      "id": "ko_season_032",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]추운 날씨예요.\n감기 조심하세요."
+    },
+    {
+      "id": "ko_season_033",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]오늘도 날이 더워요.\n물 자주 마셔요."
+    },
+    {
+      "id": "ko_season_034",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]비가 많이 오네요.\n우산 꼭 챙겨요."
+    },
+    {
+      "id": "ko_season_035",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]소나기가 지나갔어요.\n상쾌한 하루 보내요."
+    },
+    {
+      "id": "ko_season_036",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]햇볕이 강해요.\n그늘에서 쉬엄쉬엄 해요."
+    },
+    {
+      "id": "ko_season_037",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]비 온 뒤 하늘이 맑아요.\n기분 좋은 하루 되세요."
+    },
+    {
+      "id": "ko_season_038",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]무더운 날이에요.\n시원하게 지내요."
+    },
+    {
+      "id": "ko_season_039",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]비가 그쳤어요.\n산뜻한 하루 보내요."
+    },
+    {
+      "id": "ko_season_040",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]맑고 화창한 날이에요.\n즐거운 하루 보내요."
+    },
+    {
+      "id": "ko_holiday_002",
+      "category": "holiday",
+      "holiday": "chuseok",
+      "text": "[{name}, ]풍성한 한가위예요.\n가족과 행복한 시간 보내요."
+    },
+    {
+      "id": "ko_holiday_003",
+      "category": "holiday",
+      "holiday": "chuseok",
+      "text": "[{name}, ]추석 잘 보내요.\n오가는 길 조심하세요."
+    },
+    {
+      "id": "ko_holiday_004",
+      "category": "holiday",
+      "holiday": "chuseok",
+      "text": "[{name}, ]보름달 보며\n소원 꼭 빌어요."
+    },
+    {
+      "id": "ko_holiday_005",
+      "category": "holiday",
+      "holiday": "chuseok",
+      "text": "[{name}, ]더도 말고 덜도 말고\n한가위만 같길 바라요."
+    },
+    {
+      "id": "ko_holiday_006",
+      "category": "holiday",
+      "holiday": "chuseok",
+      "text": "[{name}, ]즐거운 추석이에요.\n맛있는 송편 많이 드세요."
+    },
+    {
+      "id": "ko_holiday_007",
+      "category": "holiday",
+      "holiday": "chuseok",
+      "text": "[{name}, ]명절 음식 하느라\n고생 많았어요."
+    },
+    {
+      "id": "ko_holiday_008",
+      "category": "holiday",
+      "holiday": "chuseok",
+      "text": "[{name}, ]둥근 달처럼\n웃음 가득한 추석 되세요."
+    },
+    {
+      "id": "ko_holiday_009",
+      "category": "holiday",
+      "holiday": "chuseok",
+      "text": "[{name}, ]추석 연휴 잘 쉬어요.\n건강하게 다시 만나요."
+    },
+    {
+      "id": "ko_holiday_010",
+      "category": "holiday",
+      "holiday": "chuseok",
+      "text": "[{name}, ]가족이 모이는 날이에요.\n따뜻한 한가위 보내요."
+    },
+    {
+      "id": "ko_holiday_011",
+      "category": "holiday",
+      "holiday": "chuseok",
+      "text": "[{name}, ]올 추석도\n복 많이 받으세요."
+    },
+    {
+      "id": "ko_holiday_012",
+      "category": "holiday",
+      "holiday": "chuseok",
+      "text": "[{name}, ]멀리 있어도\n마음은 함께예요.\n행복한 추석 보내요."
+    },
+    {
+      "id": "ko_holiday_013",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]새해 복 많이 받으세요.\n올해도 건강하세요."
+    },
+    {
+      "id": "ko_holiday_014",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]설날 잘 보내요.\n떡국 한 그릇 꼭 드세요."
+    },
+    {
+      "id": "ko_holiday_015",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]즐거운 설 명절이에요.\n가족과 따뜻하게 보내요."
+    },
+    {
+      "id": "ko_holiday_016",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]새해에는\n좋은 일만 가득하길 바라요."
+    },
+    {
+      "id": "ko_holiday_017",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]설 연휴 잘 쉬어요.\n오가는 길 조심하세요."
+    },
+    {
+      "id": "ko_holiday_018",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]새해 첫 명절이에요.\n복 가득한 한 해 되세요."
+    },
+    {
+      "id": "ko_holiday_019",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]떡국 먹고 한 살 더!\n올해도 건강하게 지내요."
+    },
+    {
+      "id": "ko_holiday_020",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]새해에도\n늘 웃음 가득하세요."
+    },
+    {
+      "id": "ko_holiday_021",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]설날 아침이에요.\n새해 복 듬뿍 받아요."
+    },
+    {
+      "id": "ko_holiday_022",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]올해도 잘 부탁해요.\n행복한 설 보내요."
+    },
+    {
+      "id": "ko_holiday_023",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]명절 준비하느라\n수고 많았어요."
+    },
+    {
+      "id": "ko_holiday_024",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]멀리 있어도\n마음은 함께예요.\n새해 복 많이 받아요."
+    },
+    {
+      "id": "ko_holiday_025",
+      "category": "holiday",
+      "holiday": "seollal",
+      "text": "[{name}, ]새해 소망\n모두 이루길 바라요."
+    },
+    {
+      "id": "ko_birthday_002",
+      "category": "birthday",
+      "text": "[{name}, ]생일 진심으로 축하해요.\n행복한 하루 보내요."
+    },
+    {
+      "id": "ko_birthday_003",
+      "category": "birthday",
+      "text": "[{name}, ]태어나 줘서 고마워요.\n생일 축하해요."
+    },
+    {
+      "id": "ko_birthday_004",
+      "category": "birthday",
+      "text": "[{name}, ]오늘은 특별한 날이에요.\n생일 축하해요."
+    },
+    {
+      "id": "ko_birthday_005",
+      "category": "birthday",
+      "text": "[{name}, ]생일 축하해요.\n늘 건강하고 행복하세요."
+    },
+    {
+      "id": "ko_birthday_006",
+      "category": "birthday",
+      "text": "[{name}, ]생일 맞은 오늘\n웃음 가득하길 바라요."
+    },
+    {
+      "id": "ko_birthday_007",
+      "category": "birthday",
+      "text": "[{name}, ]생일 축하드려요.\n좋은 일만 가득한 한 해 되세요."
+    },
+    {
+      "id": "ko_birthday_008",
+      "category": "birthday",
+      "text": "[{name}, ]미역국은 먹었어요?\n생일 축하해요."
+    },
+    {
+      "id": "ko_birthday_009",
+      "category": "birthday",
+      "text": "[{name}, ]생일 축하해요.\n소원 꼭 이루어지길."
+    },
+    {
+      "id": "ko_birthday_010",
+      "category": "birthday",
+      "text": "[{name}, ]오늘의 주인공이에요.\n생일 축하해요."
+    },
+    {
+      "id": "ko_birthday_011",
+      "category": "birthday",
+      "text": "[{name}, ]생일 축하해요.\n늘 함께해 줘서 고마워요."
+    },
+    {
+      "id": "ko_birthday_012",
+      "category": "birthday",
+      "text": "[{name}, ]행복한 생일이에요.\n사랑하고 축하해요."
+    },
+    {
+      "id": "ko_birthday_013",
+      "category": "birthday",
+      "text": "[{name}, ]생일 축하해요.\n올해도 멋진 날들 되길."
+    },
+    {
+      "id": "ko_birthday_014",
+      "category": "birthday",
+      "text": "[{name}, ]생일 축하해요.\n케이크처럼 달콤한 하루 보내요."
+    },
+    {
+      "id": "ko_birthday_015",
+      "category": "birthday",
+      "text": "[{name}, ]오늘 생일이지요?\n마음 가득 축하 보내요."
+    },
+    {
+      "id": "ko_birthday_016",
+      "category": "birthday",
+      "text": "[{name}, ]오늘 하루는\n마음껏 행복하세요."
+    },
+    {
+      "id": "ko_birthday_017",
+      "category": "birthday",
+      "text": "[{name}, ]생일 축하해요.\n늘 지금처럼 웃어요."
+    },
+    {
+      "id": "ko_birthday_018",
+      "category": "birthday",
+      "text": "[{name}, ]생일을 축하해요.\n건강이 제일이에요."
+    },
+    {
+      "id": "ko_birthday_019",
+      "category": "birthday",
+      "text": "[{name}, ]기쁜 생일이에요.\n축하와 사랑을 보내요."
+    },
+    {
+      "id": "ko_birthday_020",
+      "category": "birthday",
+      "text": "[{name}, ]생일 축하해요.\n함께 나이 들어 가서 좋아요."
+    },
+    {
+      "id": "ko_thanks_002",
+      "category": "thanks",
+      "text": "[{name}, ]정말 고마워요.\n덕분에 힘이 나요."
+    },
+    {
+      "id": "ko_thanks_003",
+      "category": "thanks",
+      "text": "[{name}, ]늘 챙겨 줘서 고마워요.\n마음이 따뜻해요."
+    },
+    {
+      "id": "ko_thanks_004",
+      "category": "thanks",
+      "text": "[{name}, ]고마운 마음 전해요.\n오늘도 좋은 하루 보내요."
+    },
+    {
+      "id": "ko_thanks_005",
+      "category": "thanks",
+      "text": "[{name}, ]곁에 있어 줘서 고마워요.\n늘 든든해요."
+    },
+    {
+      "id": "ko_thanks_006",
+      "category": "thanks",
+      "text": "[{name}, ]감사한 하루예요.\n함께라서 행복해요."
+    },
+    {
+      "id": "ko_thanks_007",
+      "category": "thanks",
+      "text": "[{name}, ]그동안 고마웠어요.\n앞으로도 잘 부탁해요."
+    },
+    {
+      "id": "ko_thanks_008",
+      "category": "thanks",
+      "text": "[{name}, ]마음 써 줘서 고마워요.\n잊지 않을게요."
+    },
+    {
+      "id": "ko_thanks_009",
+      "category": "thanks",
+      "text": "[{name}, ]늘 감사해요.\n건강하게 오래오래 함께해요."
+    },
+    {
+      "id": "ko_thanks_010",
+      "category": "thanks",
+      "text": "[{name}, ]고마운 사람에게\n감사 인사 보내요."
+    },
+    {
+      "id": "ko_thanks_011",
+      "category": "thanks",
+      "text": "[{name}, ]도와줘서 고마워요.\n큰 힘이 됐어요."
+    },
+    {
+      "id": "ko_thanks_012",
+      "category": "thanks",
+      "text": "[{name}, ]따뜻한 말 고마워요.\n오늘 하루가 환해졌어요."
+    },
+    {
+      "id": "ko_thanks_013",
+      "category": "thanks",
+      "text": "[{name}, ]언제나 고마워요.\n덕분에 자주 웃어요."
+    },
+    {
+      "id": "ko_thanks_014",
+      "category": "thanks",
+      "text": "[{name}, ]고맙다는 말\n자주 못 해서 미안해요."
+    },
+    {
+      "id": "ko_thanks_015",
+      "category": "thanks",
+      "text": "[{name}, ]선물 고마워요.\n정말 기뻤어요."
+    },
+    {
+      "id": "ko_thanks_016",
+      "category": "thanks",
+      "text": "[{name}, ]연락 줘서 고마워요.\n반가웠어요."
+    },
+    {
+      "id": "ko_thanks_017",
+      "category": "thanks",
+      "text": "[{name}, ]늘 응원해 줘서 고마워요.\n힘이 나요."
+    },
+    {
+      "id": "ko_thanks_018",
+      "category": "thanks",
+      "text": "[{name}, ]함께한 시간들\n모두 고마워요."
+    },
+    {
+      "id": "ko_thanks_019",
+      "category": "thanks",
+      "text": "[{name}, ]감사합니다.\n좋은 일만 가득하세요."
+    },
+    {
+      "id": "ko_thanks_020",
+      "category": "thanks",
+      "text": "[{name}, ]챙겨 준 마음\n고맙게 받을게요."
+    },
+    {
+      "id": "ko_thanks_021",
+      "category": "thanks",
+      "text": "[{name}, ]오늘도 고마운 마음이\n가득해요."
+    },
+    {
+      "id": "ko_thanks_022",
+      "category": "thanks",
+      "text": "[{name}, ]수고해 줘서 고마워요.\n덕분에 잘 됐어요."
+    },
+    {
+      "id": "ko_thanks_023",
+      "category": "thanks",
+      "text": "[{name}, ]작은 것 하나하나\n모두 고마워요."
+    },
+    {
+      "id": "ko_thanks_024",
+      "category": "thanks",
+      "text": "[{name}, ]고마운 마음 담아\n인사 보내요."
+    },
+    {
+      "id": "ko_thanks_025",
+      "category": "thanks",
+      "text": "[{name}, ]늘 한결같아서 고마워요.\n사랑해요."
+    },
+    {
+      "id": "ko_cheer_002",
+      "category": "cheer",
+      "text": "[{name}, ]잘하고 있어요.\n조금만 더 힘내요."
+    },
+    {
+      "id": "ko_cheer_003",
+      "category": "cheer",
+      "text": "[{name}, ]걱정하지 마요.\n다 잘될 거예요."
+    },
+    {
+      "id": "ko_cheer_004",
+      "category": "cheer",
+      "text": "[{name}, ]오늘도 응원해요.\n분명 할 수 있어요."
+    },
+    {
+      "id": "ko_cheer_005",
+      "category": "cheer",
+      "text": "[{name}, ]힘들면 쉬어 가요.\n괜찮아요."
+    },
+    {
+      "id": "ko_cheer_006",
+      "category": "cheer",
+      "text": "[{name}, ]언제나 편이 되어 줄게요.\n힘내요."
+    },
+    {
+      "id": "ko_cheer_007",
+      "category": "cheer",
+      "text": "[{name}, ]천천히 가도 괜찮아요.\n한 걸음씩 가요."
+    },
+    {
+      "id": "ko_cheer_008",
+      "category": "cheer",
+      "text": "[{name}, ]충분히 잘하고 있어요.\n자신 있게 해요."
+    },
+    {
+      "id": "ko_cheer_009",
+      "category": "cheer",
+      "text": "[{name}, ]좋은 날이 꼭 올 거예요.\n힘내요."
+    },
+    {
+      "id": "ko_cheer_010",
+      "category": "cheer",
+      "text": "[{name}, ]마음 단단히 먹고\n오늘도 파이팅이에요."
+    },
+    {
+      "id": "ko_cheer_011",
+      "category": "cheer",
+      "text": "[{name}, ]혼자가 아니에요.\n늘 함께할게요."
+    },
+    {
+      "id": "ko_cheer_012",
+      "category": "cheer",
+      "text": "[{name}, ]힘든 일도 지나가요.\n조금만 견뎌요."
+    },
+    {
+      "id": "ko_cheer_013",
+      "category": "cheer",
+      "text": "[{name}, ]오늘도 최선을 다했네요.\n정말 멋져요."
+    },
+    {
+      "id": "ko_cheer_014",
+      "category": "cheer",
+      "text": "[{name}, ]웃으면 복이 와요.\n오늘도 웃어요."
+    },
+    {
+      "id": "ko_cheer_015",
+      "category": "cheer",
+      "text": "[{name}, ]걱정은 내려놓고\n좋은 생각만 해요."
+    },
+    {
+      "id": "ko_cheer_016",
+      "category": "cheer",
+      "text": "[{name}, ]할 수 있어요.\n늘 믿고 있어요."
+    },
+    {
+      "id": "ko_cheer_017",
+      "category": "cheer",
+      "text": "[{name}, ]지쳤다면\n잠깐 쉬어도 괜찮아요."
+    },
+    {
+      "id": "ko_cheer_018",
+      "category": "cheer",
+      "text": "[{name}, ]비 온 뒤에 땅이 굳어요.\n힘내요."
+    },
+    {
+      "id": "ko_cheer_019",
+      "category": "cheer",
+      "text": "[{name}, ]오늘 하루도\n씩씩하게 보내요."
+    },
+    {
+      "id": "ko_cheer_020",
+      "category": "cheer",
+      "text": "[{name}, ]잘 될 거예요.\n마음 편히 가져요."
+    },
+    {
+      "id": "ko_cheer_021",
+      "category": "cheer",
+      "text": "[{name}, ]작은 일에도\n스스로 칭찬해 줘요."
+    },
+    {
+      "id": "ko_cheer_022",
+      "category": "cheer",
+      "text": "[{name}, ]늘 응원하고 있어요.\n힘들 땐 연락해요."
+    },
+    {
+      "id": "ko_cheer_023",
+      "category": "cheer",
+      "text": "[{name}, ]조급해하지 말아요.\n잘 해낼 거예요."
+    },
+    {
+      "id": "ko_cheer_024",
+      "category": "cheer",
+      "text": "[{name}, ]늘 곁에 있어 든든해요.\n오늘도 힘내요."
+    },
+    {
+      "id": "ko_cheer_025",
+      "category": "cheer",
+      "text": "[{name}, ]꿈을 향해\n오늘도 한 걸음 가요."
+    },
+    {
+      "id": "ko_health_002",
+      "category": "health",
+      "text": "[{name}, ]오늘도 건강 잘 챙겨요.\n물 자주 마셔요."
+    },
+    {
+      "id": "ko_health_003",
+      "category": "health",
+      "text": "[{name}, ]걷기 좋은 날이에요.\n산책 다녀와요."
+    },
+    {
+      "id": "ko_health_004",
+      "category": "health",
+      "text": "[{name}, ]밥 잘 챙겨 먹어요.\n건강이 최고예요."
+    },
+    {
+      "id": "ko_health_005",
+      "category": "health",
+      "text": "[{name}, ]무리하지 말고\n쉬엄쉬엄 해요."
+    },
+    {
+      "id": "ko_health_006",
+      "category": "health",
+      "text": "[{name}, ]충분히 자는 게\n제일 좋은 보약이에요."
+    },
+    {
+      "id": "ko_health_007",
+      "category": "health",
+      "text": "[{name}, ]기지개 한 번 켜고\n하루 시작해요."
+    },
+    {
+      "id": "ko_health_008",
+      "category": "health",
+      "text": "[{name}, ]따뜻한 물 한 잔\n마시고 시작해요."
+    },
+    {
+      "id": "ko_health_009",
+      "category": "health",
+      "text": "[{name}, ]건강하게 오래오래\n함께해요."
+    },
+    {
+      "id": "ko_health_010",
+      "category": "health",
+      "text": "[{name}, ]하루 한 번은\n하늘 보며 숨 쉬어요."
+    },
+    {
+      "id": "ko_health_011",
+      "category": "health",
+      "text": "[{name}, ]제철 과일 챙겨 먹어요.\n건강한 하루 보내요."
+    },
+    {
+      "id": "ko_health_012",
+      "category": "health",
+      "text": "[{name}, ]허리 펴고 어깨 쭉!\n스트레칭해요."
+    },
+    {
+      "id": "ko_health_013",
+      "category": "health",
+      "text": "[{name}, ]오늘은 일찍 쉬어요.\n몸이 좋아할 거예요."
+    },
+    {
+      "id": "ko_health_014",
+      "category": "health",
+      "text": "[{name}, ]골고루 먹고\n즐겁게 지내요."
+    },
+    {
+      "id": "ko_health_015",
+      "category": "health",
+      "text": "[{name}, ]마음이 건강해야\n몸도 건강해요."
+    },
+    {
+      "id": "ko_health_016",
+      "category": "health",
+      "text": "[{name}, ]햇볕 쬐며\n잠깐 걸어 봐요."
+    },
+    {
+      "id": "ko_health_017",
+      "category": "health",
+      "text": "[{name}, ]오늘도 몸 아끼고\n건강 챙기세요."
+    },
+    {
+      "id": "ko_health_018",
+      "category": "health",
+      "text": "[{name}, ]계단 조심하고\n천천히 다녀요."
+    },
+    {
+      "id": "ko_health_019",
+      "category": "health",
+      "text": "[{name}, ]웃는 게 최고의\n건강 비결이에요."
+    },
+    {
+      "id": "ko_health_020",
+      "category": "health",
+      "text": "[{name}, ]물 한 잔 마시며\n잠깐 쉬어 가요."
+    },
+    {
+      "id": "ko_blessing_002",
+      "category": "blessing",
+      "text": "[{name}, ]복 많이 받는\n하루 되세요."
+    },
+    {
+      "id": "ko_blessing_003",
+      "category": "blessing",
+      "text": "[{name}, ]오늘도 행운이\n함께하길 바라요."
+    },
+    {
+      "id": "ko_blessing_004",
+      "category": "blessing",
+      "text": "[{name}, ]좋은 기운 가득한\n하루 보내요."
+    },
+    {
+      "id": "ko_blessing_005",
+      "category": "blessing",
+      "text": "[{name}, ]하는 일마다\n술술 잘 풀리길 바라요."
+    },
+    {
+      "id": "ko_blessing_006",
+      "category": "blessing",
+      "text": "[{name}, ]건강과 행복이\n늘 함께하길 빌어요."
+    },
+    {
+      "id": "ko_blessing_007",
+      "category": "blessing",
+      "text": "[{name}, ]오늘 하루도\n평안하길 바라요."
+    },
+    {
+      "id": "ko_blessing_008",
+      "category": "blessing",
+      "text": "[{name}, ]가정에 웃음과\n행복이 가득하길."
+    },
+    {
+      "id": "ko_blessing_009",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "[{name}, ]하나님의 은혜가\n늘 함께하길 기도해요."
+    },
+    {
+      "id": "ko_blessing_010",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "[{name}, ]주님의 평안이\n오늘도 함께하길 바라요."
+    },
+    {
+      "id": "ko_blessing_011",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "[{name}, ]축복받는 하루 되세요.\n늘 기도할게요."
+    },
+    {
+      "id": "ko_blessing_012",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "[{name}, ]부처님의 자비가\n늘 함께하길 바라요."
+    },
+    {
+      "id": "ko_blessing_013",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "[{name}, ]마음 평안한 하루 되세요.\n성불하세요."
+    },
+    {
+      "id": "ko_blessing_014",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "[{name}, ]좋은 인연 가득한\n하루 되세요."
+    },
+    {
+      "id": "ko_blessing_015",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "[{name}, ]신의 축복이\n늘 함께하길 바라요."
+    },
+    {
+      "id": "ko_blessing_016",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "[{name}, ]빛과 평화가 가득한\n하루 되세요."
+    },
+    {
+      "id": "ko_blessing_017",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "[{name}, ]평안과 번영이\n늘 함께하길 빌어요."
+    },
+    {
+      "id": "ko_blessing_018",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "[{name}, ]알라의 평화가\n늘 함께하길 바라요."
+    },
+    {
+      "id": "ko_blessing_019",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "[{name}, ]축복 가득한\n평안한 하루 되세요."
+    },
+    {
+      "id": "ko_blessing_020",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "[{name}, ]오늘도 평화와 은총이\n함께하길 기도해요."
+    },
+    {
+      "id": "ko_holiday_026",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]새해가 밝았어요.\n올해도 행복 가득하세요."
+    },
+    {
+      "id": "ko_holiday_027",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]희망찬 새해예요.\n좋은 일만 가득하길 바라요."
+    },
+    {
+      "id": "ko_holiday_028",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]새해 첫날이에요.\n올 한 해도 잘 부탁해요."
+    },
+    {
+      "id": "ko_holiday_029",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]지난해 고마웠어요.\n새해에도 늘 함께해요."
+    },
+    {
+      "id": "ko_holiday_030",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]새해에는\n꿈꾸는 일 모두 이루세요."
+    },
+    {
+      "id": "ko_holiday_031",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]메리 크리스마스!\n따뜻하고 즐거운 성탄 보내세요."
+    },
+    {
+      "id": "ko_holiday_032",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]즐거운 크리스마스예요.\n오늘 하루 선물 같은 날 되세요."
+    },
+    {
+      "id": "ko_holiday_033",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]메리 크리스마스!\n소중한 사람들과 행복한 시간 보내세요."
+    },
+    {
+      "id": "ko_holiday_034",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]크리스마스 아침이에요.\n마음까지 포근한 하루 되세요."
+    },
+    {
+      "id": "ko_holiday_035",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]메리 크리스마스!\n올 한 해도 정말 고마웠어요."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "year": 2028,
+  "holidays": [
+    {
+      "key": "new_year",
+      "date": "2028-01-01",
+      "languages": [
+        "ko",
+        "en",
+        "hi",
+        "pt",
+        "es",
+        "id",
+        "ja",
+        "vi"
+      ],
+      "days_before": 1,
+      "days_after": 2,
+      "note": "New Year's Day, every language"
+    }
+  ]
+}

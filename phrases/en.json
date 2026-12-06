@@ -1,0 +1,144 @@
+{
+  "language": "en",
+  "name_hint": "e.g. Mom, Aunt Mary",
+  "phrases": [
+    {
+      "id": "en_morning_001",
+      "category": "morning",
+      "text": "Good morning[, {name}]!\nWishing you a day full of smiles."
+    },
+    {
+      "id": "en_morning_002",
+      "category": "morning",
+      "text": "Rise and shine[, {name}]!\nHope you slept well and woke up rested."
+    },
+    {
+      "id": "en_morning_003",
+      "category": "morning",
+      "text": "Good morning[, {name}].\nA fresh new day is here. Enjoy every moment of it."
+    },
+    {
+      "id": "en_morning_004",
+      "category": "morning",
+      "text": "Morning[, {name}]!\nPour a cup of coffee and have a lovely day."
+    },
+    {
+      "id": "en_evening_001",
+      "category": "evening",
+      "text": "Good evening[, {name}].\nYou did well today. Time to put your feet up."
+    },
+    {
+      "id": "en_evening_002",
+      "category": "evening",
+      "text": "Good night[, {name}].\nSleep tight, and see you in the morning."
+    },
+    {
+      "id": "en_weekday_001",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "Happy Monday[, {name}]!\nHere's to a good start to the week."
+    },
+    {
+      "id": "en_weekday_002",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Happy Friday[, {name}]!\nThe weekend is almost here."
+    },
+    {
+      "id": "en_weekday_003",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "Happy weekend[, {name}]!\nTake it easy and enjoy some time with family."
+    },
+    {
+      "id": "en_weekday_004",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "Happy Wednesday[, {name}]!\nHalfway through the week. Keep going."
+    },
+    {
+      "id": "en_season_001",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "Good morning[, {name}]!\nThe flowers are blooming. Enjoy the spring air."
+    },
+    {
+      "id": "en_season_002",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Good morning[, {name}]!\nStay cool and enjoy the summer sunshine."
+    },
+    {
+      "id": "en_season_003",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Good morning[, {name}]!\nEnjoy the crisp fall air and the colorful leaves."
+    },
+    {
+      "id": "en_season_004",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Good morning[, {name}]!\nIt's cold out there. Bundle up and stay warm."
+    },
+    {
+      "id": "en_holiday_001",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Merry Christmas[, {name}]!\nWishing you a warm and happy holiday at home."
+    },
+    {
+      "id": "en_birthday_001",
+      "category": "birthday",
+      "text": "Happy birthday[, {name}]!\nWishing you a year full of joy and laughter."
+    },
+    {
+      "id": "en_thanks_001",
+      "category": "thanks",
+      "text": "Thank you[, {name}].\nI'm so grateful to have you in my life."
+    },
+    {
+      "id": "en_cheer_001",
+      "category": "cheer",
+      "text": "Hang in there[, {name}].\nBetter days are coming, and I'm right here with you."
+    },
+    {
+      "id": "en_health_001",
+      "category": "health",
+      "text": "Good morning[, {name}]!\nRemember to drink water and take a short walk today."
+    },
+    {
+      "id": "en_blessing_001",
+      "category": "blessing",
+      "text": "[{name}, ]may your day be filled\nwith peace, love and good things."
+    },
+    {
+      "id": "en_holiday_002",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Happy New Year[, {name}]!\nWishing you good health and joy all year."
+    },
+    {
+      "id": "en_holiday_003",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Happy New Year[, {name}]!\nMay this year bring you peace and many smiles."
+    }
+  ]
+}
