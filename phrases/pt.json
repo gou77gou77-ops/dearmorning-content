@@ -1154,6 +1154,7 @@
       "id": "pt_holiday_017",
       "category": "holiday",
       "holiday": "christmas",
+      "timing": "before_day",
       "text": "Noite de Natal,\nnoite de família.\nFeliz Natal[, {name}]!"
     },
     {
@@ -1190,6 +1191,7 @@
       "id": "pt_holiday_023",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "before_day",
       "text": "Boas entradas[, {name}]!\nQue o ano que vem\nseja generoso com você."
     },
     {

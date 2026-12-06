@@ -5,32 +5,452 @@
     {
       "id": "hi_morning_001",
       "category": "morning",
-      "text": "सुप्रभात[, {name}]!\nआपका दिन मुस्कुराहटों से भरा रहे।"
+      "text": "सुप्रभात[, {name}]!\nआपका दिन\nमुस्कुराहटों से भरा रहे।"
     },
     {
       "id": "hi_morning_002",
       "category": "morning",
-      "text": "[{name}, ]गुड मॉर्निंग!\nनया दिन, नई उम्मीद। खुश रहिए।"
+      "text": "[{name}, ]गुड मॉर्निंग!\nनया दिन, नई उम्मीद।\nखुश रहिए।"
     },
     {
       "id": "hi_morning_003",
       "category": "morning",
-      "text": "सुप्रभात[, {name}]!\nचाय का कप उठाइए और दिन की शुरुआत मुस्कान से कीजिए।"
+      "text": "सुप्रभात[, {name}]!\nगरम चाय के साथ\nदिन की शुरुआत मुस्कान से कीजिए।"
     },
     {
       "id": "hi_morning_004",
       "category": "morning",
-      "text": "[{name}, ]नमस्ते और सुप्रभात!\nआज का दिन आपके लिए शुभ हो।"
+      "text": "[{name}, ]नमस्ते!\nआज का दिन आपके लिए शुभ हो।"
+    },
+    {
+      "id": "hi_morning_005",
+      "category": "morning",
+      "text": "शुभ प्रभात[, {name}]।\nसूरज की पहली किरण\nआपके लिए ख़ुशियाँ लाए।"
+    },
+    {
+      "id": "hi_morning_006",
+      "category": "morning",
+      "text": "नई सुबह आई है[, {name}]।\nआज का दिन अच्छा बीते।"
+    },
+    {
+      "id": "hi_morning_007",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nउम्मीद है रात को\nअच्छी नींद आई होगी।"
+    },
+    {
+      "id": "hi_morning_008",
+      "category": "morning",
+      "text": "[{name}, ]सुबह का नमस्कार।\nआपकी याद के साथ\nमेरे दिन की शुरुआत हुई।"
+    },
+    {
+      "id": "hi_morning_009",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]!\nताज़ी हवा, खिली धूप\nऔर ढेर सारी ख़ुशियाँ।"
+    },
+    {
+      "id": "hi_morning_010",
+      "category": "morning",
+      "text": "[{name}, ]सुप्रभात।\nआज का दिन धीरे-धीरे\nऔर प्यार से बिताइए।"
+    },
+    {
+      "id": "hi_morning_011",
+      "category": "morning",
+      "text": "गुड मॉर्निंग[, {name}]!\nआज कुछ ऐसा हो\nजो आपको मुस्कुरा दे।"
+    },
+    {
+      "id": "hi_morning_012",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nआपकी सुबह फूलों-सी\nताज़ा और महकती रहे।"
+    },
+    {
+      "id": "hi_morning_013",
+      "category": "morning",
+      "text": "[{name}, ]नमस्ते।\nसुबह-सुबह\nआपको याद किया।"
+    },
+    {
+      "id": "hi_morning_014",
+      "category": "morning",
+      "text": "शुभ प्रभात[, {name}]!\nहर नई सुबह\nएक नया मौका है।"
+    },
+    {
+      "id": "hi_morning_015",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nएक कप चाय पीजिए\nऔर दिन को हल्का रखिए।"
+    },
+    {
+      "id": "hi_morning_016",
+      "category": "morning",
+      "text": "[{name}, ]सुबह मुबारक हो।\nआज का दिन\nआपके मन का हो।"
+    },
+    {
+      "id": "hi_morning_017",
+      "category": "morning",
+      "text": "नमस्कार[, {name}]!\nसुबह की धूप की तरह\nआपका मन भी खिला रहे।"
+    },
+    {
+      "id": "hi_morning_018",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nआज के दिन में\nसुकून के कुछ पल ज़रूर हों।"
+    },
+    {
+      "id": "hi_morning_019",
+      "category": "morning",
+      "text": "[{name}, ]गुड मॉर्निंग।\nआप जहाँ भी हों,\nख़ुश और स्वस्थ रहें।"
+    },
+    {
+      "id": "hi_morning_020",
+      "category": "morning",
+      "text": "शुभ प्रभात[, {name}]।\nआज का दिन बीते\nहँसी और अपनों के साथ।"
+    },
+    {
+      "id": "hi_morning_021",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]!\nपंछी गा रहे हैं,\nआप भी मुस्कुराइए।"
+    },
+    {
+      "id": "hi_morning_022",
+      "category": "morning",
+      "text": "[{name}, ]नई सुबह की\nढेर सारी शुभकामनाएँ।"
+    },
+    {
+      "id": "hi_morning_023",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nआज जो भी करें,\nमन लगाकर और ख़ुशी से करें।"
+    },
+    {
+      "id": "hi_morning_024",
+      "category": "morning",
+      "text": "नमस्ते[, {name}]!\nसुबह की ठंडी हवा\nआपके दिन को ताज़गी दे।"
+    },
+    {
+      "id": "hi_morning_025",
+      "category": "morning",
+      "text": "[{name}, ]सुप्रभात।\nआपकी मुस्कान से\nसबका दिन अच्छा बनता है।"
+    },
+    {
+      "id": "hi_morning_026",
+      "category": "morning",
+      "text": "गुड मॉर्निंग[, {name}]।\nआज का दिन\nशांति से भरा रहे।"
+    },
+    {
+      "id": "hi_morning_027",
+      "category": "morning",
+      "text": "शुभ प्रभात[, {name}]।\nनाश्ता ज़रूर कीजिए\nऔर दिन अच्छे से शुरू कीजिए।"
+    },
+    {
+      "id": "hi_morning_028",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]!\nकल की चिंता छोड़िए,\nआज का दिन जी भर जिएँ।"
+    },
+    {
+      "id": "hi_morning_029",
+      "category": "morning",
+      "text": "[{name}, ]आपके लिए\nसुबह का प्यार भरा नमस्कार।"
+    },
+    {
+      "id": "hi_morning_030",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nआज आसमान साफ़ हो\nऔर मन भी हल्का रहे।"
+    },
+    {
+      "id": "hi_morning_031",
+      "category": "morning",
+      "text": "नई सुबह[, {name}]!\nनई ऊर्जा, नई ख़ुशियाँ\nआपका इंतज़ार कर रही हैं।"
+    },
+    {
+      "id": "hi_morning_032",
+      "category": "morning",
+      "text": "[{name}, ]सुप्रभात!\nआज का दिन\nअच्छी ख़बरें लेकर आए।"
+    },
+    {
+      "id": "hi_morning_033",
+      "category": "morning",
+      "text": "शुभ प्रभात[, {name}]।\nआँखें खोलिए,\nएक सुंदर दिन आपका है।"
+    },
+    {
+      "id": "hi_morning_034",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nआपके घर में\nसुख और शांति बनी रहे।"
+    },
+    {
+      "id": "hi_morning_035",
+      "category": "morning",
+      "text": "[{name}, ]नमस्ते।\nसुबह की पहली चाय\nआपके नाम।"
+    },
+    {
+      "id": "hi_morning_036",
+      "category": "morning",
+      "text": "गुड मॉर्निंग[, {name}]!\nछोटी-छोटी बातों में\nआज ख़ुशी ढूँढिए।"
+    },
+    {
+      "id": "hi_morning_037",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nहर सुबह यही दुआ है\nकि आप खुश रहें।"
+    },
+    {
+      "id": "hi_morning_038",
+      "category": "morning",
+      "text": "[{name}, ]शुभ प्रभात।\nआपका दिन\nआसान और अच्छा बीते।"
+    },
+    {
+      "id": "hi_morning_039",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]!\nआज थोड़ा हँसिए,\nथोड़ा गुनगुनाइए।"
+    },
+    {
+      "id": "hi_morning_040",
+      "category": "morning",
+      "text": "नमस्कार[, {name}]।\nयह सुबह आपके लिए\nनई ताज़गी लाए।"
+    },
+    {
+      "id": "hi_morning_041",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nअपनों से बात कीजिए,\nदिन अपने आप अच्छा होगा।"
+    },
+    {
+      "id": "hi_morning_042",
+      "category": "morning",
+      "text": "[{name}, ]सुबह हो गई!\nउठिए, मुस्कुराइए\nऔर दिन का स्वागत कीजिए।"
+    },
+    {
+      "id": "hi_morning_043",
+      "category": "morning",
+      "text": "शुभ प्रभात[, {name}]!\nसूरज की तरह\nआप भी चमकते रहें।"
+    },
+    {
+      "id": "hi_morning_044",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nआपकी सेहत अच्छी रहे\nऔर मन प्रसन्न रहे।"
+    },
+    {
+      "id": "hi_morning_045",
+      "category": "morning",
+      "text": "[{name}, ]गुड मॉर्निंग।\nदूर हैं तो क्या,\nदिल से हम साथ हैं।"
+    },
+    {
+      "id": "hi_morning_046",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]!\nआज के दिन में\nप्यार और अपनापन हो।"
+    },
+    {
+      "id": "hi_morning_047",
+      "category": "morning",
+      "text": "नई सुबह मुबारक[, {name}]।\nआज का हर पल\nअच्छा गुज़रे।"
+    },
+    {
+      "id": "hi_morning_048",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nताज़ी सुबह, गरम चाय\nऔर आपकी याद।"
+    },
+    {
+      "id": "hi_morning_049",
+      "category": "morning",
+      "text": "[{name}, ]नमस्ते!\nआज का दिन\nआपके लिए अच्छी शुरुआत बने।"
+    },
+    {
+      "id": "hi_morning_050",
+      "category": "morning",
+      "text": "शुभ प्रभात[, {name}]।\nमन शांत रखिए,\nसब अच्छा होगा।"
+    },
+    {
+      "id": "hi_morning_051",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]!\nसुबह की सैर\nऔर खुली हवा का आनंद लीजिए।"
+    },
+    {
+      "id": "hi_morning_052",
+      "category": "morning",
+      "text": "[{name}, ]सुप्रभात।\nआज भी आपके लिए\nढेर सारी दुआएँ।"
+    },
+    {
+      "id": "hi_morning_053",
+      "category": "morning",
+      "text": "गुड मॉर्निंग[, {name}]।\nनया दिन है,\nनई शुरुआत कीजिए।"
+    },
+    {
+      "id": "hi_morning_054",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nआपकी सुबह उतनी ही मीठी हो\nजितनी आपकी बातें।"
+    },
+    {
+      "id": "hi_morning_055",
+      "category": "morning",
+      "text": "[{name}, ]नमस्कार।\nदिन की शुरुआत\nएक मुस्कान से कीजिए।"
+    },
+    {
+      "id": "hi_morning_056",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]!\nआज का दिन\nआपको सुकून और ख़ुशी दे।"
+    },
+    {
+      "id": "hi_morning_057",
+      "category": "morning",
+      "text": "शुभ प्रभात[, {name}]।\nखिड़की खोलिए,\nसुबह आपका इंतज़ार कर रही है।"
+    },
+    {
+      "id": "hi_morning_058",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]।\nआप हैं तो\nहमारी सुबह भी अच्छी है।"
+    },
+    {
+      "id": "hi_morning_059",
+      "category": "morning",
+      "text": "[{name}, ]सुप्रभात।\nआपका दिन\nहल्का-फुल्का और प्यारा रहे।"
+    },
+    {
+      "id": "hi_morning_060",
+      "category": "morning",
+      "text": "सुप्रभात[, {name}]!\nआज भी अपना ध्यान रखिए\nऔर खुश रहिए।"
     },
     {
       "id": "hi_evening_001",
       "category": "evening",
-      "text": "शुभ संध्या[, {name}]!\nदिन भर की थकान भूलकर आराम कीजिए।"
+      "text": "शुभ संध्या[, {name}]!\nदिन भर की थकान भूलकर\nआराम कीजिए।"
     },
     {
       "id": "hi_evening_002",
       "category": "evening",
-      "text": "शुभ रात्रि[, {name}]!\nमीठे सपने देखिए, कल फिर मिलते हैं।"
+      "text": "शुभ रात्रि[, {name}]!\nमीठे सपने देखिए,\nकल फिर मिलते हैं।"
+    },
+    {
+      "id": "hi_evening_003",
+      "category": "evening",
+      "text": "[{name}, ]शुभ संध्या।\nउम्मीद है\nआज का दिन अच्छा बीता।"
+    },
+    {
+      "id": "hi_evening_004",
+      "category": "evening",
+      "text": "शुभ रात्रि[, {name}]।\nआराम से सोइए,\nकल नई सुबह आएगी।"
+    },
+    {
+      "id": "hi_evening_005",
+      "category": "evening",
+      "text": "[{name}, ]गुड नाइट।\nआज की सारी चिंताएँ\nयहीं छोड़ दीजिए।"
+    },
+    {
+      "id": "hi_evening_006",
+      "category": "evening",
+      "text": "शुभ संध्या[, {name}]।\nशाम की चाय के साथ\nथोड़ा आराम कीजिए।"
+    },
+    {
+      "id": "hi_evening_007",
+      "category": "evening",
+      "text": "शुभ रात्रि[, {name}]!\nचाँद-तारे आपकी\nनींद का ख़याल रखें।"
+    },
+    {
+      "id": "hi_evening_008",
+      "category": "evening",
+      "text": "[{name}, ]शाम का नमस्कार।\nआज बहुत काम हुआ,\nअब थोड़ा आराम कीजिए।"
+    },
+    {
+      "id": "hi_evening_009",
+      "category": "evening",
+      "text": "शुभ रात्रि[, {name}]।\nगहरी नींद आए\nऔर सुबह ताज़गी भरी हो।"
+    },
+    {
+      "id": "hi_evening_010",
+      "category": "evening",
+      "text": "शुभ संध्या[, {name}]!\nढलते सूरज की तरह\nमन भी शांत हो जाए।"
+    },
+    {
+      "id": "hi_evening_011",
+      "category": "evening",
+      "text": "[{name}, ]शुभ रात्रि।\nआज जो हुआ, अच्छा हुआ।\nकल और अच्छा होगा।"
+    },
+    {
+      "id": "hi_evening_012",
+      "category": "evening",
+      "text": "गुड नाइट[, {name}]।\nअपनों के साथ\nसुकून भरी रात बिताइए।"
+    },
+    {
+      "id": "hi_evening_013",
+      "category": "evening",
+      "text": "शुभ संध्या[, {name}]।\nआज का दिन जैसा भी रहा,\nशाम सुकून से बीते।"
+    },
+    {
+      "id": "hi_evening_014",
+      "category": "evening",
+      "text": "शुभ रात्रि[, {name}]!\nफ़ोन रखिए, आँखें बंद कीजिए\nऔर आराम से सोइए।"
+    },
+    {
+      "id": "hi_evening_015",
+      "category": "evening",
+      "text": "[{name}, ]रात हो गई।\nदिन की सारी बातें भूलकर\nचैन से सोइए।"
+    },
+    {
+      "id": "hi_evening_016",
+      "category": "evening",
+      "text": "शुभ संध्या[, {name}]।\nशाम की ठंडी हवा\nआपको ताज़गी दे।"
+    },
+    {
+      "id": "hi_evening_017",
+      "category": "evening",
+      "text": "शुभ रात्रि[, {name}]।\nतारों भरी रात\nआपको मीठे सपने दे।"
+    },
+    {
+      "id": "hi_evening_018",
+      "category": "evening",
+      "text": "[{name}, ]गुड इवनिंग।\nघर पहुँचकर\nथोड़ा आराम ज़रूर कीजिए।"
+    },
+    {
+      "id": "hi_evening_019",
+      "category": "evening",
+      "text": "शुभ रात्रि[, {name}]!\nकल फिर नई उम्मीद के साथ\nमिलेंगे।"
+    },
+    {
+      "id": "hi_evening_020",
+      "category": "evening",
+      "text": "शुभ संध्या[, {name}]।\nआज की मेहनत के बाद\nअब सुकून का समय है।"
+    },
+    {
+      "id": "hi_evening_021",
+      "category": "evening",
+      "text": "[{name}, ]शुभ रात्रि।\nसोने से पहले\nएक गिलास गुनगुना दूध पीजिए।"
+    },
+    {
+      "id": "hi_evening_022",
+      "category": "evening",
+      "text": "शुभ रात्रि[, {name}]।\nआपकी रात शांत\nऔर नींद गहरी हो।"
+    },
+    {
+      "id": "hi_evening_023",
+      "category": "evening",
+      "text": "शुभ संध्या[, {name}]!\nपरिवार के साथ बैठिए\nऔर जी भर के बातें कीजिए।"
+    },
+    {
+      "id": "hi_evening_024",
+      "category": "evening",
+      "text": "[{name}, ]गुड नाइट।\nआज भी आपको\nदिल से याद किया।"
+    },
+    {
+      "id": "hi_evening_025",
+      "category": "evening",
+      "text": "शुभ रात्रि[, {name}]।\nचाँदनी रात की तरह\nआपका मन भी उजला रहे।"
+    },
+    {
+      "id": "hi_evening_026",
+      "category": "evening",
+      "text": "शुभ संध्या[, {name}]।\nआसमान के रंग देखिए,\nदिन अच्छे से विदा हो रहा है।"
+    },
+    {
+      "id": "hi_evening_027",
+      "category": "evening",
+      "text": "शुभ रात्रि[, {name}]!\nअच्छे से सोइए,\nकल फिर बात करेंगे।"
+    },
+    {
+      "id": "hi_evening_028",
+      "category": "evening",
+      "text": "[{name}, ]शुभ संध्या।\nआज का दिन\nआपके लिए अच्छा रहा हो।"
+    },
+    {
+      "id": "hi_evening_029",
+      "category": "evening",
+      "text": "शुभ रात्रि[, {name}]।\nआँखों में मीठे सपने\nऔर दिल में सुकून हो।"
+    },
+    {
+      "id": "hi_evening_030",
+      "category": "evening",
+      "text": "[{name}, ]रात का नमस्कार।\nअपना ख़याल रखिए\nऔर आराम से सोइए।"
     },
     {
       "id": "hi_weekday_001",
@@ -38,32 +458,281 @@
       "weekdays": [
         1
       ],
-      "text": "[{name}, ]सोमवार की सुप्रभात!\nनए हफ्ते की शुरुआत अच्छी हो।"
+      "text": "सोमवार की सुबह[, {name}]!\nनए हफ़्ते की\nबहुत शुभकामनाएँ।"
     },
     {
       "id": "hi_weekday_002",
       "category": "weekday",
       "weekdays": [
-        5
+        1
       ],
-      "text": "[{name}, ]शुक्रवार आ गया!\nहफ्ते भर की मेहनत के बाद अब थोड़ा आराम।"
+      "text": "[{name}, ]सुप्रभात।\nसोमवार है,\nनए हफ़्ते की अच्छी शुरुआत हो।"
     },
     {
       "id": "hi_weekday_003",
       "category": "weekday",
       "weekdays": [
-        6,
-        7
+        1
       ],
-      "text": "[{name}, ]शुभ सप्ताहांत!\nपरिवार के साथ हँसी-खुशी समय बिताइए।"
+      "text": "सोमवार मुबारक[, {name}]।\nयह हफ़्ता\nआपके लिए अच्छी ख़बरें लाए।"
     },
     {
       "id": "hi_weekday_004",
       "category": "weekday",
       "weekdays": [
+        1
+      ],
+      "text": "शुभ सोमवार[, {name}]!\nहफ़्ते की शुरुआत\nमुस्कान के साथ कीजिए।"
+    },
+    {
+      "id": "hi_weekday_005",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "[{name}, ]नया हफ़्ता है।\nआराम से चलिए,\nसब अच्छा होगा।"
+    },
+    {
+      "id": "hi_weekday_006",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "शुभ मंगलवार[, {name}]!\nआज का दिन\nमंगलमय हो।"
+    },
+    {
+      "id": "hi_weekday_007",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}, ]नमस्ते।\nमंगलवार की सुप्रभात।\nहफ़्ता ऐसे ही अच्छा चलता रहे।"
+    },
+    {
+      "id": "hi_weekday_008",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "मंगलवार की सुबह[, {name}]।\nआज का दिन\nआपके लिए शुभ हो।"
+    },
+    {
+      "id": "hi_weekday_009",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "शुभ मंगलवार[, {name}]।\nआज थोड़ा समय\nअपने लिए भी निकालिए।"
+    },
+    {
+      "id": "hi_weekday_010",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}, ]सुप्रभात।\nमंगलवार है,\nमन में उमंग बनी रहे।"
+    },
+    {
+      "id": "hi_weekday_011",
+      "category": "weekday",
+      "weekdays": [
         3
       ],
-      "text": "[{name}, ]बुधवार की सुप्रभात!\nआधा हफ्ता निकल गया, बस ऐसे ही आगे बढ़ते रहिए।"
+      "text": "शुभ बुधवार[, {name}]!\nआधा हफ़्ता बीत गया,\nबस ऐसे ही मुस्कुराते रहिए।"
+    },
+    {
+      "id": "hi_weekday_012",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}, ]नमस्कार।\nबुधवार की सुप्रभात।\nबीच में थोड़ा आराम कीजिए।"
+    },
+    {
+      "id": "hi_weekday_013",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "बुधवार की सुबह[, {name}]।\nआज का दिन\nहल्का और ख़ुशनुमा रहे।"
+    },
+    {
+      "id": "hi_weekday_014",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "शुभ बुधवार[, {name}]।\nआज किसी अपने को\nफ़ोन ज़रूर कीजिए।"
+    },
+    {
+      "id": "hi_weekday_015",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}, ]गुड मॉर्निंग।\nबुधवार है,\nआपका दिन अच्छा बीते।"
+    },
+    {
+      "id": "hi_weekday_016",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "शुभ गुरुवार[, {name}]!\nआज का दिन\nआपके लिए ख़ुशियाँ लाए।"
+    },
+    {
+      "id": "hi_weekday_017",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}, ]गुरुवार है।\nहफ़्ता लगभग पूरा हुआ,\nबस थोड़ा और।"
+    },
+    {
+      "id": "hi_weekday_018",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "गुरुवार की सुबह[, {name}]।\nआपके घर में\nसुख-शांति बनी रहे।"
+    },
+    {
+      "id": "hi_weekday_019",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "शुभ गुरुवार[, {name}]।\nआज भी हँसते रहिए\nऔर हँसाते रहिए।"
+    },
+    {
+      "id": "hi_weekday_020",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}, ]सुप्रभात।\nगुरुवार है,\nमन को शांत और खुश रखिए।"
+    },
+    {
+      "id": "hi_weekday_021",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "शुभ शुक्रवार[, {name}]!\nछुट्टी क़रीब है,\nबस आज का दिन और।"
+    },
+    {
+      "id": "hi_weekday_022",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}, ]शुक्रवार है।\nहफ़्ता अच्छा बीता,\nआज का दिन भी अच्छा हो।"
+    },
+    {
+      "id": "hi_weekday_023",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "शुक्रवार की सुबह[, {name}]।\nहफ़्ते की थकान भूलिए,\nमन खुश रखिए।"
+    },
+    {
+      "id": "hi_weekday_024",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "शुभ शुक्रवार[, {name}]।\nइस हफ़्ते की थकान\nआज मुस्कान से उतारिए।"
+    },
+    {
+      "id": "hi_weekday_025",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}, ]गुड मॉर्निंग।\nशुक्रवार है,\nआज कुछ अच्छा खाइए।"
+    },
+    {
+      "id": "hi_weekday_026",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "शुभ शनिवार[, {name}]!\nआज आराम से उठिए\nऔर दिन का मज़ा लीजिए।"
+    },
+    {
+      "id": "hi_weekday_027",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name}, ]शनिवार आ गया।\nआज परिवार के साथ\nअच्छा समय बिताइए।"
+    },
+    {
+      "id": "hi_weekday_028",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "शनिवार की सुबह[, {name}]।\nआज कोई जल्दी नहीं,\nधीरे-धीरे चाय पीजिए।"
+    },
+    {
+      "id": "hi_weekday_029",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "शुभ शनिवार[, {name}]।\nछुट्टी का दिन\nहँसी-ख़ुशी से बीते।"
+    },
+    {
+      "id": "hi_weekday_030",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "शुभ रविवार[, {name}]!\nआज पूरा दिन\nआराम और अपनों के नाम।"
+    },
+    {
+      "id": "hi_weekday_031",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name}, ]रविवार है।\nआज गरम नाश्ता\nऔर अपनों का साथ हो।"
+    },
+    {
+      "id": "hi_weekday_032",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "रविवार की सुबह[, {name}]।\nआज मन भर के\nआराम कीजिए।"
+    },
+    {
+      "id": "hi_weekday_033",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "शुभ रविवार[, {name}]।\nनए हफ़्ते से पहले\nथोड़ा सुकून जमा कर लीजिए।"
+    },
+    {
+      "id": "hi_weekday_034",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "[{name}, ]शुभ सप्ताहांत!\nछुट्टी के दिन\nख़ुशियों से भरे रहें।"
+    },
+    {
+      "id": "hi_weekday_035",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "सप्ताहांत मुबारक[, {name}]।\nआराम कीजिए,\nअपनों से मिलिए।"
     },
     {
       "id": "hi_season_001",
@@ -71,86 +740,1102 @@
       "seasons": [
         "spring"
       ],
-      "text": "सुप्रभात[, {name}]!\nबसंत आया है, फूलों जैसी खिली रहे आपकी सुबह।"
+      "text": "बसंत की सुप्रभात[, {name}]!\nफूलों की तरह\nआपका मन भी खिला रहे।"
     },
     {
       "id": "hi_season_002",
       "category": "season",
       "seasons": [
-        "summer"
+        "spring"
       ],
-      "text": "सुप्रभात[, {name}]!\nगर्मी बहुत है, धूप से बचिए और पानी पीते रहिए।"
+      "text": "[{name}, ]बसंत आ गया।\nहवा में ताज़गी है,\nआपके दिन में भी हो।"
     },
     {
       "id": "hi_season_003",
       "category": "season",
       "seasons": [
-        "autumn"
+        "spring"
       ],
-      "text": "सुप्रभात[, {name}]!\nहल्की ठंडी हवा चल रही है, सुहाना दिन बिताइए।"
+      "text": "सुप्रभात[, {name}]।\nबसंत के रंग\nआपके जीवन में ख़ुशियाँ भरें।"
     },
     {
       "id": "hi_season_004",
       "category": "season",
       "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]नमस्ते।\nपेड़ों पर नए पत्ते आए हैं,\nआपके लिए भी नई उम्मीदें आएँ।"
+    },
+    {
+      "id": "hi_season_005",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "बसंत मुबारक[, {name}]!\nहल्की धूप में\nथोड़ी सैर कीजिए।"
+    },
+    {
+      "id": "hi_season_006",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]सुप्रभात।\nकोयल की आवाज़ के साथ\nदिन की शुरुआत कीजिए।"
+    },
+    {
+      "id": "hi_season_007",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "बसंती सुबह[, {name}]।\nमौसम सुहाना है,\nमन भी सुहाना रहे।"
+    },
+    {
+      "id": "hi_season_008",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}, ]शुभ प्रभात।\nफूलों की ख़ुशबू जैसी\nआपकी सुबह महके।"
+    },
+    {
+      "id": "hi_season_009",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "गर्मी की सुबह[, {name}]।\nख़ूब पानी पीजिए\nऔर धूप से बचिए।"
+    },
+    {
+      "id": "hi_season_010",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]सुप्रभात।\nगर्मी बढ़ रही है,\nअपना ख़याल रखिए।"
+    },
+    {
+      "id": "hi_season_011",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "सुप्रभात[, {name}]!\nठंडी छाछ और मीठे आम,\nगर्मी का यही मज़ा है।"
+    },
+    {
+      "id": "hi_season_012",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]नमस्ते।\nदोपहर की धूप में\nबाहर कम निकलिए।"
+    },
+    {
+      "id": "hi_season_013",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "सुप्रभात[, {name}]!\nसुबह की ठंडक में\nथोड़ी सैर कर लीजिए।"
+    },
+    {
+      "id": "hi_season_014",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]गुड मॉर्निंग।\nगर्मी के दिनों में\nहल्का खाना और ठंडा पानी।"
+    },
+    {
+      "id": "hi_season_015",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "सुप्रभात[, {name}]।\nलंबे दिन हैं,\nबीच में आराम भी कीजिए।"
+    },
+    {
+      "id": "hi_season_016",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}, ]शुभ प्रभात।\nगर्मी में भी\nआपका मन ठंडा और शांत रहे।"
+    },
+    {
+      "id": "hi_season_017",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "शरद की सुप्रभात[, {name}]!\nमौसम सुहाना है,\nदिन भी सुहाना रहे।"
+    },
+    {
+      "id": "hi_season_018",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]नमस्ते।\nहल्की ठंडक आने लगी है,\nअपना ध्यान रखिए।"
+    },
+    {
+      "id": "hi_season_019",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "सुप्रभात[, {name}]।\nसाफ़ नीला आसमान\nआपके मन को भी साफ़ रखे।"
+    },
+    {
+      "id": "hi_season_020",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]पतझड़ की सुबह है।\nगिरते पत्ते कहते हैं,\nहर बदलाव सुंदर है।"
+    },
+    {
+      "id": "hi_season_021",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]शरद ऋतु आई।\nठंडी हवा में\nगरम चाय का आनंद लीजिए।"
+    },
+    {
+      "id": "hi_season_022",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "सुप्रभात[, {name}]!\nपतझड़ के रंगों जैसा\nआपका दिन रंगीन रहे।"
+    },
+    {
+      "id": "hi_season_023",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}, ]शुभ प्रभात।\nसुबह-शाम ठंडक है,\nहल्की शॉल साथ रखिए।"
+    },
+    {
+      "id": "hi_season_024",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "शरद की सुबह[, {name}]।\nयह सुहाना मौसम\nआपको सुकून दे।"
+    },
+    {
+      "id": "hi_season_025",
+      "category": "season",
+      "seasons": [
         "winter"
       ],
-      "text": "सुप्रभात[, {name}]!\nसर्दी बढ़ गई है, गर्म कपड़े पहनिए और गरम चाय पीजिए।"
+      "text": "सर्दी आ गई[, {name}]!\nगरम कपड़े पहनिए\nऔर अपना ख़याल रखिए।"
+    },
+    {
+      "id": "hi_season_026",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]सुप्रभात।\nधूप में बैठकर\nगरम चाय पीजिए।"
+    },
+    {
+      "id": "hi_season_027",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "सुप्रभात[, {name}]।\nठंडी सुबह में\nआपकी याद की गरमाहट।"
+    },
+    {
+      "id": "hi_season_028",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]नमस्ते।\nकोहरे वाली सुबह है,\nबाहर ध्यान से निकलिए।"
+    },
+    {
+      "id": "hi_season_029",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "सर्दी की सुबह[, {name}]।\nरज़ाई से निकलना मुश्किल है,\nपर दिन सुंदर है।"
+    },
+    {
+      "id": "hi_season_030",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]गुड मॉर्निंग।\nगरम खिचड़ी और गुड़,\nसर्दी का असली स्वाद।"
+    },
+    {
+      "id": "hi_season_031",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "सुप्रभात[, {name}]!\nसर्दी की नरम धूप\nआपको ख़ुशी दे।"
+    },
+    {
+      "id": "hi_season_032",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}, ]शुभ प्रभात।\nठंड बढ़ गई है,\nगरम पानी पीते रहिए।"
+    },
+    {
+      "id": "hi_season_033",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "बारिश की सुबह[, {name}]!\nगरम चाय और पकौड़े,\nमौसम का मज़ा लीजिए।"
+    },
+    {
+      "id": "hi_season_034",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]सुप्रभात।\nबारिश हो रही है,\nछाता साथ रखिए।"
+    },
+    {
+      "id": "hi_season_035",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "सुप्रभात[, {name}]।\nमानसून की ठंडी हवा\nआपका दिन ताज़ा रखे।"
+    },
+    {
+      "id": "hi_season_036",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]नमस्ते।\nआज उमस बहुत है,\nख़ूब पानी पीते रहिए।"
+    },
+    {
+      "id": "hi_season_037",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "सुप्रभात[, {name}]!\nतेज़ धूप है,\nछाँव में रहिए।"
+    },
+    {
+      "id": "hi_season_038",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]गुड मॉर्निंग।\nबारिश की बूँदों के साथ\nढेर सारी ख़ुशियाँ आएँ।"
+    },
+    {
+      "id": "hi_season_039",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "शुभ प्रभात[, {name}]।\nभीगी सुबह, हरी-भरी धरती,\nमन भी हरा-भरा रहे।"
+    },
+    {
+      "id": "hi_season_040",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}, ]सुप्रभात।\nगर्मी और उमस में\nहल्के कपड़े पहनिए।"
     },
     {
       "id": "hi_holiday_001",
       "category": "holiday",
       "holiday": "diwali",
-      "text": "[{name}, ]दीपावली की हार्दिक शुभकामनाएँ!\nआपका घर रोशनी और खुशियों से भरा रहे।"
-    },
-    {
-      "id": "hi_birthday_001",
-      "category": "birthday",
-      "text": "[{name}, ]जन्मदिन की बहुत-बहुत बधाई!\nआप हमेशा खुश रहें, मुस्कुराते रहें।"
-    },
-    {
-      "id": "hi_thanks_001",
-      "category": "thanks",
-      "text": "[{name}, ]दिल से धन्यवाद!\nआपका साथ हमेशा हिम्मत देता है।"
-    },
-    {
-      "id": "hi_cheer_001",
-      "category": "cheer",
-      "text": "[{name}, ]हिम्मत रखिए।\nमुश्किल वक्त भी गुज़र जाएगा, हम साथ हैं।"
-    },
-    {
-      "id": "hi_health_001",
-      "category": "health",
-      "text": "सुप्रभात[, {name}]!\nपानी खूब पीजिए और सुबह थोड़ा टहलना न भूलिए।"
-    },
-    {
-      "id": "hi_blessing_001",
-      "category": "blessing",
-      "text": "[{name}, ]आपका हर दिन\nसुख, शांति और खुशियों से भरा रहे।"
+      "text": "शुभ दीपावली[, {name}]!\nदीयों की रोशनी\nआपके घर को जगमग करे।"
     },
     {
       "id": "hi_holiday_002",
       "category": "holiday",
-      "holiday": "new_year",
-      "text": "नया साल मुबारक हो[, {name}]!\nयह साल आपके लिए सेहत और खुशियाँ लाए।"
+      "holiday": "diwali",
+      "text": "[{name}, ]दीपावली की\nहार्दिक शुभकामनाएँ।"
     },
     {
       "id": "hi_holiday_003",
       "category": "holiday",
-      "holiday": "new_year",
-      "text": "[{name}, ]नववर्ष की हार्दिक शुभकामनाएँ!\nआपका हर दिन मंगलमय हो।"
+      "holiday": "diwali",
+      "text": "हैप्पी दिवाली[, {name}]!\nमिठाई, रोशनी और अपने,\nयही तो है दिवाली।"
     },
     {
       "id": "hi_holiday_004",
       "category": "holiday",
-      "holiday": "christmas",
-      "text": "[{name}, ]क्रिसमस की हार्दिक शुभकामनाएँ!\nखुशियों से भरा दिन हो।"
+      "holiday": "diwali",
+      "text": "शुभ दीपावली[, {name}]।\nलक्ष्मी जी की कृपा\nआप पर सदा बनी रहे।"
     },
     {
       "id": "hi_holiday_005",
       "category": "holiday",
+      "holiday": "diwali",
+      "text": "[{name}, ]दिवाली मुबारक।\nआपका जीवन\nदीयों की तरह रोशन रहे।"
+    },
+    {
+      "id": "hi_holiday_006",
+      "category": "holiday",
+      "holiday": "diwali",
+      "text": "[{name}, ]रोशनी के पर्व की\nढेर सारी शुभकामनाएँ।"
+    },
+    {
+      "id": "hi_holiday_007",
+      "category": "holiday",
+      "holiday": "diwali",
+      "text": "शुभ दीपावली[, {name}]!\nसुंदर रंगोली की तरह\nआपका जीवन रंगों से भरा रहे।"
+    },
+    {
+      "id": "hi_holiday_008",
+      "category": "holiday",
+      "holiday": "diwali",
+      "timing": "before_day",
+      "text": "[{name}, ]दिवाली आ रही है।\nघर में रोशनी\nऔर मन में ख़ुशी हो।"
+    },
+    {
+      "id": "hi_holiday_009",
+      "category": "holiday",
+      "holiday": "diwali",
+      "text": "हैप्पी दिवाली[, {name}]।\nमीठी मिठाइयों जैसा\nमीठा हो आपका साल।"
+    },
+    {
+      "id": "hi_holiday_010",
+      "category": "holiday",
+      "holiday": "diwali",
+      "text": "शुभ दीपावली[, {name}]।\nमाँ लक्ष्मी आपके घर\nसुख-समृद्धि लेकर आएँ।"
+    },
+    {
+      "id": "hi_holiday_011",
+      "category": "holiday",
+      "holiday": "diwali",
+      "text": "[{name}, ]दीपावली की बधाई।\nहर अँधेरा दूर हो\nऔर उजाला बना रहे।"
+    },
+    {
+      "id": "hi_holiday_012",
+      "category": "holiday",
+      "holiday": "diwali",
+      "timing": "from_day",
+      "text": "[{name}, ]आज की रात\nदीयों की रोशनी\nआपके घर-आँगन को भर दे।"
+    },
+    {
+      "id": "hi_holiday_013",
+      "category": "holiday",
+      "holiday": "diwali",
+      "text": "शुभ दीपावली[, {name}]!\nपरिवार के साथ\nहँसी-ख़ुशी से त्योहार मनाइए।"
+    },
+    {
+      "id": "hi_holiday_014",
+      "category": "holiday",
+      "holiday": "diwali",
+      "text": "[{name}, ]दीयों का त्योहार\nआपके जीवन में\nनई रोशनी लाए।"
+    },
+    {
+      "id": "hi_holiday_015",
+      "category": "holiday",
+      "holiday": "diwali",
+      "text": "हैप्पी दिवाली[, {name}]!\nशुभ लाभ और ढेर सारी ख़ुशियाँ\nआपके घर आएँ।"
+    },
+    {
+      "id": "hi_holiday_016",
+      "category": "holiday",
+      "holiday": "diwali",
+      "text": "[{name}, ]शुभ दीपावली।\nगणेश जी और लक्ष्मी जी का\nआशीर्वाद मिले।"
+    },
+    {
+      "id": "hi_holiday_017",
+      "category": "holiday",
+      "holiday": "diwali",
+      "timing": "from_day",
+      "text": "दिवाली के बाद भी[, {name}]\nयह रोशनी और मिठास\nबनी रहे।"
+    },
+    {
+      "id": "hi_holiday_018",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "नया साल मुबारक[, {name}]!\nयह नया साल\nख़ुशियों से भरा रहे।"
+    },
+    {
+      "id": "hi_holiday_019",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]नए साल की\nहार्दिक शुभकामनाएँ।"
+    },
+    {
+      "id": "hi_holiday_020",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "हैप्पी न्यू ईयर[, {name}]!\nनए साल में\nसेहत और सुकून बना रहे।"
+    },
+    {
+      "id": "hi_holiday_021",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "[{name}, ]नया साल आ गया।\nनई उम्मीदें और नई ख़ुशियाँ\nलेकर आए।"
+    },
+    {
+      "id": "hi_holiday_022",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]नववर्ष मंगलमय हो।\nपूरा साल\nआपके लिए अच्छा बीते।"
+    },
+    {
+      "id": "hi_holiday_023",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "नया साल मुबारक[, {name}]।\nपिछले साल के लिए शुक्रिया,\nनए साल में भी साथ रहें।"
+    },
+    {
+      "id": "hi_holiday_024",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}, ]आज साल का\nआख़िरी दिन है।\nइस साल के साथ के लिए शुक्रिया।"
+    },
+    {
+      "id": "hi_holiday_025",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}, ]कल नया साल है।\nआने वाला साल\nख़ुशियों से भरा हो।"
+    },
+    {
+      "id": "hi_holiday_026",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}, ]नमस्ते।\nपुराने साल को विदा,\nआने वाले साल का स्वागत।"
+    },
+    {
+      "id": "hi_holiday_027",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "हैप्पी न्यू ईयर[, {name}]।\nनए साल का हर दिन\nआपके लिए शुभ हो।"
+    },
+    {
+      "id": "hi_holiday_028",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "[{name}, ]नए साल की\nपहली सुबह मुबारक हो।"
+    },
+    {
+      "id": "hi_holiday_029",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}, ]नए साल की बधाई।\nबारह महीने ख़ुशियों भरे\nऔर दिन सुकून भरे हों।"
+    },
+    {
+      "id": "hi_holiday_030",
+      "category": "holiday",
       "holiday": "christmas",
-      "text": "[{name}, ]मेरी क्रिसमस!\nआपका त्योहार प्यार और खुशी से भरा हो।"
+      "text": "मेरी क्रिसमस[, {name}]!\nआपके घर में\nप्यार और ख़ुशियाँ भरी रहें।"
+    },
+    {
+      "id": "hi_holiday_031",
+      "category": "holiday",
+      "holiday": "christmas",
+      "timing": "before_day",
+      "text": "[{name}, ]नमस्ते।\nक्रिसमस आने वाला है,\nतैयारी ख़ुशी से कीजिए।"
+    },
+    {
+      "id": "hi_holiday_032",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "मेरी क्रिसमस[, {name}]।\nपरिवार के साथ\nयह त्योहार अच्छे से मनाइए।"
+    },
+    {
+      "id": "hi_holiday_033",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}, ]बड़े दिन की बधाई।\nआपका घर रोशनी\nऔर मिठास से भरा रहे।"
+    },
+    {
+      "id": "hi_holiday_034",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "क्रिसमस मुबारक[, {name}]!\nतोहफ़े, मिठाई और अपनों का साथ,\nयह दिन यादगार बने।"
+    },
+    {
+      "id": "hi_holiday_035",
+      "category": "holiday",
+      "holiday": "christmas",
+      "timing": "from_day",
+      "text": "[{name}, ]आज क्रिसमस है।\nआपको सुकून\nऔर शांति मिले।"
+    },
+    {
+      "id": "hi_birthday_001",
+      "category": "birthday",
+      "text": "जन्मदिन मुबारक[, {name}]!\nआप हमेशा खुश\nऔर स्वस्थ रहें।"
+    },
+    {
+      "id": "hi_birthday_002",
+      "category": "birthday",
+      "text": "[{name}, ]जन्मदिन की\nहार्दिक शुभकामनाएँ।"
+    },
+    {
+      "id": "hi_birthday_003",
+      "category": "birthday",
+      "text": "हैप्पी बर्थडे[, {name}]!\nआपका नया साल\nख़ुशियों से भरा रहे।"
+    },
+    {
+      "id": "hi_birthday_004",
+      "category": "birthday",
+      "text": "[{name}, ]जन्मदिन मुबारक।\nआप ऐसे ही\nमुस्कुराते रहें।"
+    },
+    {
+      "id": "hi_birthday_005",
+      "category": "birthday",
+      "text": "जन्मदिन की बधाई[, {name}]।\nआपकी हर इच्छा\nपूरी हो।"
+    },
+    {
+      "id": "hi_birthday_006",
+      "category": "birthday",
+      "text": "[{name}, ]आज ख़ास दिन है।\nढेर सारा प्यार\nऔर शुभकामनाएँ।"
+    },
+    {
+      "id": "hi_birthday_007",
+      "category": "birthday",
+      "text": "जन्मदिन मुबारक[, {name}]।\nआपकी उम्र लंबी हो\nऔर जीवन सुखी हो।"
+    },
+    {
+      "id": "hi_birthday_008",
+      "category": "birthday",
+      "text": "हैप्पी बर्थडे[, {name}]।\nआज मिठाई ज़रूर खाइए\nऔर ख़ूब हँसिए।"
+    },
+    {
+      "id": "hi_birthday_009",
+      "category": "birthday",
+      "text": "[{name}, ]आप हमारे लिए\nबहुत ख़ास हैं।\nजन्मदिन की शुभकामनाएँ।"
+    },
+    {
+      "id": "hi_birthday_010",
+      "category": "birthday",
+      "text": "जन्मदिन मुबारक[, {name}]!\nआपके होने से\nहमारा जीवन सुंदर है।"
+    },
+    {
+      "id": "hi_birthday_011",
+      "category": "birthday",
+      "text": "[{name}, ]जन्मदिन पर\nढेर सारा आशीर्वाद\nऔर प्यार।"
+    },
+    {
+      "id": "hi_birthday_012",
+      "category": "birthday",
+      "text": "शुभ जन्मदिन[, {name}]!\nनए साल की शुरुआत\nसेहत और ख़ुशी से हो।"
+    },
+    {
+      "id": "hi_birthday_013",
+      "category": "birthday",
+      "text": "[{name}, ]हैप्पी बर्थडे।\nआपकी मुस्कान\nयूँ ही बनी रहे।"
+    },
+    {
+      "id": "hi_birthday_014",
+      "category": "birthday",
+      "text": "जन्मदिन मुबारक[, {name}]।\nआपके साथ बिताया हर पल\nहमारे लिए अनमोल है।"
+    },
+    {
+      "id": "hi_birthday_015",
+      "category": "birthday",
+      "text": "[{name}, ]आज के दिन\nआपको दिल से बधाई।\nख़ूब खुश रहिए।"
+    },
+    {
+      "id": "hi_birthday_016",
+      "category": "birthday",
+      "text": "शुभ जन्मदिन[, {name}]।\nआपका आने वाला साल\nअच्छी ख़बरों से भरा हो।"
+    },
+    {
+      "id": "hi_birthday_017",
+      "category": "birthday",
+      "text": "[{name}, ]जन्मदिन मुबारक।\nआपकी हर सुबह\nनई ख़ुशी लेकर आए।"
+    },
+    {
+      "id": "hi_birthday_018",
+      "category": "birthday",
+      "text": "हैप्पी बर्थडे[, {name}]!\nआज का दिन\nपूरी तरह आपका है।"
+    },
+    {
+      "id": "hi_birthday_019",
+      "category": "birthday",
+      "text": "[{name}, ]जन्मदिन की बधाई।\nसौ बरस जिएँ\nऔर हँसते रहें।"
+    },
+    {
+      "id": "hi_birthday_020",
+      "category": "birthday",
+      "text": "शुभ जन्मदिन[, {name}]!\nघर-परिवार के साथ\nयह दिन ख़ुशी से मनाइए।"
+    },
+    {
+      "id": "hi_thanks_001",
+      "category": "thanks",
+      "text": "शुक्रिया[, {name}]!\nआपके साथ के लिए\nदिल से धन्यवाद।"
+    },
+    {
+      "id": "hi_thanks_002",
+      "category": "thanks",
+      "text": "[{name}, ]धन्यवाद।\nआपकी मदद\nहमेशा याद रहेगी।"
+    },
+    {
+      "id": "hi_thanks_003",
+      "category": "thanks",
+      "text": "बहुत शुक्रिया[, {name}]।\nआप हैं तो\nसब आसान लगता है।"
+    },
+    {
+      "id": "hi_thanks_004",
+      "category": "thanks",
+      "text": "[{name}, ]दिल से आभार।\nआपके प्यार और अपनेपन के लिए\nशुक्रिया।"
+    },
+    {
+      "id": "hi_thanks_005",
+      "category": "thanks",
+      "text": "धन्यवाद[, {name}]।\nआपकी बातों से\nमन हल्का हो जाता है।"
+    },
+    {
+      "id": "hi_thanks_006",
+      "category": "thanks",
+      "text": "[{name}, ]शुक्रिया।\nहमेशा साथ देने के लिए\nआपका आभार।"
+    },
+    {
+      "id": "hi_thanks_007",
+      "category": "thanks",
+      "text": "आपका धन्यवाद[, {name}]!\nआपकी मुस्कान ने\nमेरा दिन बना दिया।"
+    },
+    {
+      "id": "hi_thanks_008",
+      "category": "thanks",
+      "text": "[{name}, ]बहुत धन्यवाद।\nआपकी दुआओं से\nसब अच्छा चल रहा है।"
+    },
+    {
+      "id": "hi_thanks_009",
+      "category": "thanks",
+      "text": "शुक्रिया[, {name}]।\nआपने जो किया,\nउसे कभी नहीं भूलेंगे।"
+    },
+    {
+      "id": "hi_thanks_010",
+      "category": "thanks",
+      "text": "[{name}, ]आपका आभार।\nआपके जैसे लोग\nबहुत कम मिलते हैं।"
+    },
+    {
+      "id": "hi_thanks_011",
+      "category": "thanks",
+      "text": "थैंक यू[, {name}]!\nआपकी फ़िक्र और प्यार\nबहुत मायने रखते हैं।"
+    },
+    {
+      "id": "hi_thanks_012",
+      "category": "thanks",
+      "text": "[{name}, ]शुक्रिया।\nहर मुश्किल में\nआपका साथ मिला।"
+    },
+    {
+      "id": "hi_thanks_013",
+      "category": "thanks",
+      "text": "धन्यवाद[, {name}]।\nआपकी सलाह\nबहुत काम आई।"
+    },
+    {
+      "id": "hi_thanks_014",
+      "category": "thanks",
+      "text": "[{name}, ]दिल से शुक्रिया।\nआपने याद किया,\nबहुत अच्छा लगा।"
+    },
+    {
+      "id": "hi_thanks_015",
+      "category": "thanks",
+      "text": "शुक्रिया[, {name}]!\nआपके भेजे संदेश से\nसुबह अच्छी हो गई।"
+    },
+    {
+      "id": "hi_thanks_016",
+      "category": "thanks",
+      "text": "[{name}, ]धन्यवाद।\nआपका अपनापन\nहमेशा याद रहता है।"
+    },
+    {
+      "id": "hi_thanks_017",
+      "category": "thanks",
+      "text": "आभार[, {name}]।\nआपकी मेहनत और प्यार से\nघर रोशन है।"
+    },
+    {
+      "id": "hi_thanks_018",
+      "category": "thanks",
+      "text": "[{name}, ]थैंक यू।\nआपकी वजह से\nआज का दिन ख़ास बना।"
+    },
+    {
+      "id": "hi_thanks_019",
+      "category": "thanks",
+      "text": "बहुत धन्यवाद[, {name}]।\nआपके साथ बिताया समय\nबहुत अच्छा लगा।"
+    },
+    {
+      "id": "hi_thanks_020",
+      "category": "thanks",
+      "text": "[{name}, ]शुक्रिया।\nइतने सालों के साथ के लिए\nदिल से आभार।"
+    },
+    {
+      "id": "hi_thanks_021",
+      "category": "thanks",
+      "text": "धन्यवाद[, {name}]!\nआपकी शुभकामनाओं ने\nदिल खुश कर दिया।"
+    },
+    {
+      "id": "hi_thanks_022",
+      "category": "thanks",
+      "text": "[{name}, ]आपका शुक्रिया।\nछोटी-छोटी बातों में भी\nआपका प्यार दिखता है।"
+    },
+    {
+      "id": "hi_thanks_023",
+      "category": "thanks",
+      "text": "शुक्रिया[, {name}]।\nआप जैसे अपनों के लिए\nरोज़ आभारी हूँ।"
+    },
+    {
+      "id": "hi_thanks_024",
+      "category": "thanks",
+      "text": "[{name}, ]धन्यवाद।\nआपके अच्छे दिल के लिए\nबहुत-बहुत आभार।"
+    },
+    {
+      "id": "hi_thanks_025",
+      "category": "thanks",
+      "text": "थैंक यू[, {name}]।\nआपका साथ\nसबसे बड़ा तोहफ़ा है।"
+    },
+    {
+      "id": "hi_cheer_001",
+      "category": "cheer",
+      "text": "हिम्मत रखिए[, {name}]!\nसब अच्छा होगा।"
+    },
+    {
+      "id": "hi_cheer_002",
+      "category": "cheer",
+      "text": "[{name}, ]चिंता मत कीजिए।\nहमें आप पर\nपूरा भरोसा है।"
+    },
+    {
+      "id": "hi_cheer_003",
+      "category": "cheer",
+      "text": "[{name}, ]हिम्मत मत हारिए।\nमुश्किल वक़्त भी\nबीत जाएगा।"
+    },
+    {
+      "id": "hi_cheer_004",
+      "category": "cheer",
+      "text": "चिंता छोड़िए[, {name}]।\nहर रात के बाद\nसुबह ज़रूर आती है।"
+    },
+    {
+      "id": "hi_cheer_005",
+      "category": "cheer",
+      "text": "[{name}, ]धीरे-धीरे ही सही,\nहर दिन आगे बढ़िए।"
+    },
+    {
+      "id": "hi_cheer_006",
+      "category": "cheer",
+      "text": "हौसला रखिए[, {name}]।\nहम आपके साथ हैं।"
+    },
+    {
+      "id": "hi_cheer_007",
+      "category": "cheer",
+      "text": "[{name}, ]आगे बढ़िए।\nआज का दिन\nआपके नाम है।"
+    },
+    {
+      "id": "hi_cheer_008",
+      "category": "cheer",
+      "text": "मुस्कुराते रहिए[, {name}]।\nपरेशानियाँ ज़्यादा देर\nनहीं टिकतीं।"
+    },
+    {
+      "id": "hi_cheer_009",
+      "category": "cheer",
+      "text": "[{name}, ]थोड़ा आराम कीजिए,\nफिर नई ताक़त से\nशुरू कीजिए।"
+    },
+    {
+      "id": "hi_cheer_010",
+      "category": "cheer",
+      "text": "घबराइए मत[, {name}]।\nआप अकेले नहीं हैं।"
+    },
+    {
+      "id": "hi_cheer_011",
+      "category": "cheer",
+      "text": "[{name}, ]आपकी मेहनत\nज़रूर रंग लाएगी।"
+    },
+    {
+      "id": "hi_cheer_012",
+      "category": "cheer",
+      "text": "भरोसा रखिए[, {name}]।\nअच्छा समय\nफिर लौटेगा।"
+    },
+    {
+      "id": "hi_cheer_013",
+      "category": "cheer",
+      "text": "[{name}, ]जो बीत गया,\nउसे जाने दीजिए।\nआगे सब अच्छा है।"
+    },
+    {
+      "id": "hi_cheer_014",
+      "category": "cheer",
+      "text": "[{name}, ]एक-एक कदम चलिए।\nमंज़िल दूर नहीं है।"
+    },
+    {
+      "id": "hi_cheer_015",
+      "category": "cheer",
+      "text": "शाबाश[, {name}]!\nआपकी मेहनत पर\nहमें गर्व है।"
+    },
+    {
+      "id": "hi_cheer_016",
+      "category": "cheer",
+      "text": "[{name}, ]उदास मत होइए।\nहम सब\nआपके साथ खड़े हैं।"
+    },
+    {
+      "id": "hi_cheer_017",
+      "category": "cheer",
+      "text": "चलते रहिए[, {name}]।\nछोटी जीत भी\nबड़ी ख़ुशी देती है।"
+    },
+    {
+      "id": "hi_cheer_018",
+      "category": "cheer",
+      "text": "[{name}, ]मन छोटा मत कीजिए।\nकल का दिन\nनई उम्मीद लाएगा।"
+    },
+    {
+      "id": "hi_cheer_019",
+      "category": "cheer",
+      "text": "[{name}, ]आप मज़बूत हैं।\nयह मुश्किल भी\nपार हो जाएगी।"
+    },
+    {
+      "id": "hi_cheer_020",
+      "category": "cheer",
+      "text": "हिम्मत बनाए रखिए[, {name}]।\nहर कोशिश\nकुछ न कुछ सिखाती है।"
+    },
+    {
+      "id": "hi_cheer_021",
+      "category": "cheer",
+      "text": "[{name}, ]आज जो भी हो,\nमुस्कुराकर सामना कीजिए।"
+    },
+    {
+      "id": "hi_cheer_022",
+      "category": "cheer",
+      "text": "खुश रहिए[, {name}]।\nआपकी ख़ुशी से\nहमें भी ख़ुशी मिलती है।"
+    },
+    {
+      "id": "hi_cheer_023",
+      "category": "cheer",
+      "text": "[{name}, ]जल्दी मत कीजिए।\nसब कुछ\nअपने समय पर होगा।"
+    },
+    {
+      "id": "hi_cheer_024",
+      "category": "cheer",
+      "text": "आगे बढ़ते रहिए[, {name}]!\nहमारी शुभकामनाएँ\nहमेशा आपके साथ हैं।"
+    },
+    {
+      "id": "hi_cheer_025",
+      "category": "cheer",
+      "text": "[{name}, ]थकान हो तो रुकिए,\nपर हार मत मानिए।"
+    },
+    {
+      "id": "hi_health_001",
+      "category": "health",
+      "text": "अपना ख़याल रखिए[, {name}]।\nसमय पर खाना\nऔर भरपूर नींद लीजिए।"
+    },
+    {
+      "id": "hi_health_002",
+      "category": "health",
+      "text": "[{name}, ]सुबह की सैर\nमन और शरीर दोनों को\nताज़ा रखती है।"
+    },
+    {
+      "id": "hi_health_003",
+      "category": "health",
+      "text": "सुप्रभात[, {name}]।\nआज ख़ूब पानी पीजिए\nऔर थोड़ा टहलिए।"
+    },
+    {
+      "id": "hi_health_004",
+      "category": "health",
+      "text": "[{name}, ]नमस्ते।\nथोड़ा योग, थोड़ा आराम\nऔर ढेर सारी मुस्कान।"
+    },
+    {
+      "id": "hi_health_005",
+      "category": "health",
+      "text": "स्वस्थ रहिए[, {name}]!\nताज़े फल खाइए\nऔर खुश रहिए।"
+    },
+    {
+      "id": "hi_health_006",
+      "category": "health",
+      "text": "[{name}, ]नमस्ते।\nआज थोड़ी देर\nधूप में बैठिए।"
+    },
+    {
+      "id": "hi_health_007",
+      "category": "health",
+      "text": "[{name}, ]थोड़ा रुकिए।\nकाम के बीच\nआराम भी ज़रूरी है।"
+    },
+    {
+      "id": "hi_health_008",
+      "category": "health",
+      "text": "[{name}, ]रात को जल्दी सोइए\nऔर सुबह ताज़गी से उठिए।"
+    },
+    {
+      "id": "hi_health_009",
+      "category": "health",
+      "text": "[{name}, ]सेहत ही\nसबसे बड़ा धन है।\nअपना ध्यान रखिए।"
+    },
+    {
+      "id": "hi_health_010",
+      "category": "health",
+      "text": "[{name}, ]गुड मॉर्निंग।\nहल्का नाश्ता, गुनगुना पानी\nऔर खुला मन।"
+    },
+    {
+      "id": "hi_health_011",
+      "category": "health",
+      "text": "सुप्रभात[, {name}]!\nआज योग के लिए\nदस मिनट निकालिए।"
+    },
+    {
+      "id": "hi_health_012",
+      "category": "health",
+      "text": "[{name}, ]ख़ूब हँसिए।\nहँसी मन को\nहल्का कर देती है।"
+    },
+    {
+      "id": "hi_health_013",
+      "category": "health",
+      "text": "अपना ध्यान रखिए[, {name}]।\nमौसम बदल रहा है,\nगुनगुना पानी पीते रहिए।"
+    },
+    {
+      "id": "hi_health_014",
+      "category": "health",
+      "text": "[{name}, ]रोज़ थोड़ा चलिए।\nछोटी सैर भी\nदिन को अच्छा बनाती है।"
+    },
+    {
+      "id": "hi_health_015",
+      "category": "health",
+      "text": "[{name}, ]स्वस्थ रहें,\nखुश रहें।"
+    },
+    {
+      "id": "hi_health_016",
+      "category": "health",
+      "text": "[{name}, ]खाना धीरे-धीरे\nऔर मन से खाइए।"
+    },
+    {
+      "id": "hi_health_017",
+      "category": "health",
+      "text": "शुभ प्रभात[, {name}]।\nगहरी साँस लीजिए,\nमन शांत रहेगा।"
+    },
+    {
+      "id": "hi_health_018",
+      "category": "health",
+      "text": "[{name}, ]फ़ोन दूर रखिए\nऔर आँखों को आराम दीजिए।"
+    },
+    {
+      "id": "hi_health_019",
+      "category": "health",
+      "text": "सुप्रभात[, {name}]।\nदाल, सब्ज़ी और फल,\nथाली रंगीन रखिए।"
+    },
+    {
+      "id": "hi_health_020",
+      "category": "health",
+      "text": "[{name}, ]सेहतमंद रहिए।\nअपनों के लिए\nआपका स्वस्थ रहना ज़रूरी है।"
+    },
+    {
+      "id": "hi_blessing_001",
+      "category": "blessing",
+      "text": "[{name}, ]आप पर\nसदा ख़ुशियों की बरसात हो।"
+    },
+    {
+      "id": "hi_blessing_002",
+      "category": "blessing",
+      "text": "सदा सुखी रहिए[, {name}]।\nआपका घर\nप्यार से भरा रहे।"
+    },
+    {
+      "id": "hi_blessing_003",
+      "category": "blessing",
+      "text": "[{name}, ]आपके जीवन में\nसुख, शांति और समृद्धि हो।"
+    },
+    {
+      "id": "hi_blessing_004",
+      "category": "blessing",
+      "text": "ढेर सारी दुआएँ[, {name}]।\nआप जहाँ रहें,\nख़ुशियाँ साथ रहें।"
+    },
+    {
+      "id": "hi_blessing_005",
+      "category": "blessing",
+      "text": "[{name}, ]आपके घर-परिवार पर\nसदा आशीर्वाद बना रहे।"
+    },
+    {
+      "id": "hi_blessing_006",
+      "category": "blessing",
+      "text": "शुभकामनाएँ[, {name}]।\nआपकी हर राह\nआसान और सुंदर हो।"
+    },
+    {
+      "id": "hi_blessing_007",
+      "category": "blessing",
+      "text": "[{name}, ]आपका मन शांत रहे\nऔर दिल खुश रहे।"
+    },
+    {
+      "id": "hi_blessing_008",
+      "category": "blessing",
+      "text": "आशीर्वाद[, {name}]!\nआप हमेशा\nहँसते-मुस्कुराते रहें।"
+    },
+    {
+      "id": "hi_blessing_009",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "[{name}, ]प्रभु यीशु\nआपको सदा आशीष दें।"
+    },
+    {
+      "id": "hi_blessing_010",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "[{name}, ]प्रभु साथ हैं।\nउनकी शांति\nआपके दिल में रहे।"
+    },
+    {
+      "id": "hi_blessing_011",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "[{name}, ]यीशु का प्रेम\nआपके घर को\nरोशन करे।"
+    },
+    {
+      "id": "hi_blessing_012",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "बुद्धम् शरणम् गच्छामि।\n[{name}, ]आपका मन\nशांत और निर्मल रहे।"
+    },
+    {
+      "id": "hi_blessing_013",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "[{name}, ]बुद्ध की करुणा\nआपके जीवन में\nशांति लाए।"
+    },
+    {
+      "id": "hi_blessing_014",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "नमो बुद्धाय[, {name}]।\nकरुणा और प्रेम से\nआपका दिन भरा रहे।"
+    },
+    {
+      "id": "hi_blessing_015",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "जय श्री कृष्ण[, {name}]!\nभगवान आपको\nसदा खुश रखें।"
+    },
+    {
+      "id": "hi_blessing_016",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "[{name}, ]ईश्वर की कृपा\nआप पर सदा बनी रहे।"
+    },
+    {
+      "id": "hi_blessing_017",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "राम राम[, {name}]।\nभगवान आपके घर में\nसुख-शांति बनाए रखें।"
+    },
+    {
+      "id": "hi_blessing_018",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "अस्सलाम अलैकुम[, {name}]।\nअल्लाह की रहमत\nआप पर बनी रहे।"
+    },
+    {
+      "id": "hi_blessing_019",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "[{name}, ]ख़ुदा आपको\nहमेशा सेहत और ख़ुशी दे।"
+    },
+    {
+      "id": "hi_blessing_020",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "[{name}, ]अल्लाह आपको\nहर मुश्किल से बचाए।\nख़ुदा हाफ़िज़।"
     }
   ]
 }

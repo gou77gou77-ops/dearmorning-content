@@ -1088,6 +1088,7 @@
       "id": "en_holiday_006",
       "category": "holiday",
       "holiday": "christmas",
+      "timing": "from_day",
       "text": "Merry Christmas[, {name}].\nHope Santa was good to you."
     },
     {
@@ -1124,12 +1125,14 @@
       "id": "en_holiday_012",
       "category": "holiday",
       "holiday": "christmas",
+      "timing": "from_day",
       "text": "[{name}, ]Christmas is here.\nEnjoy every moment\nwith the ones you love."
     },
     {
       "id": "en_holiday_013",
       "category": "holiday",
       "holiday": "christmas",
+      "timing": "before_day",
       "text": "Sleep well[, {name}].\nIt's Christmas Eve.\nTomorrow is a happy day."
     },
     {
@@ -1154,6 +1157,7 @@
       "id": "en_holiday_017",
       "category": "holiday",
       "holiday": "christmas",
+      "timing": "from_day",
       "text": "Hello[, {name}]!\nIt's Christmas morning.\nEnjoy every good thing."
     },
     {
@@ -1172,6 +1176,7 @@
       "id": "en_holiday_020",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "[{name}, ]happy New Year.\nMay this year be\nyour best one yet."
     },
     {
@@ -1196,6 +1201,7 @@
       "id": "en_holiday_024",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "Happy New Year[, {name}].\nThank you for being there\nall last year."
     },
     {
@@ -1208,18 +1214,21 @@
       "id": "en_holiday_026",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "Happy New Year[, {name}]!\nLet's make lots of\nhappy memories this year."
     },
     {
       "id": "en_holiday_027",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "[{name}, ]a fresh year begins.\nMay it be gentle\nand kind to you."
     },
     {
       "id": "en_holiday_028",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "Happy New Year[, {name}].\nMay all your wishes\ncome true this year."
     },
     {
@@ -1238,6 +1247,7 @@
       "id": "en_holiday_031",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "Hello[, {name}].\nHappy New Year's Day.\nMay good surprises find you."
     },
     {
@@ -1262,6 +1272,7 @@
       "id": "en_holiday_035",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "before_day",
       "text": "Hi[, {name}].\nHappy New Year's Eve.\nSee you next year!"
     },
     {

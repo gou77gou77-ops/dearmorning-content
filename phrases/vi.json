@@ -5,32 +5,452 @@
     {
       "id": "vi_morning_001",
       "category": "morning",
-      "text": "[{name} ơi, ]chào buổi sáng!\nChúc một ngày mới thật nhiều niềm vui."
+      "text": "Chào[ {name}]!\nChúc buổi sáng an lành,\nngày mới thật nhiều niềm vui."
     },
     {
       "id": "vi_morning_002",
       "category": "morning",
-      "text": "[{name} ơi, ]đêm qua ngủ có ngon không?\nChúc ngày mới bình yên."
+      "text": "[{name} ơi, ]dậy rồi?\nĐêm qua ngủ có ngon không?\nChúc ngày mới bình yên."
     },
     {
       "id": "vi_morning_003",
       "category": "morning",
-      "text": "[{name} ơi, ]chào ngày mới!\nMột tách cà phê, một nụ cười, ngày sẽ thật đẹp."
+      "text": "Sáng rồi[, {name}]!\nMột tách cà phê, một nụ cười,\nngày sẽ thật đẹp."
     },
     {
       "id": "vi_morning_004",
       "category": "morning",
-      "text": "[{name} ơi, ]nắng sớm đẹp quá!\nChúc một ngày nhẹ nhàng và vui vẻ."
+      "text": "Sáng vui[, {name}]!\nNắng sớm đẹp quá,\nchúc một ngày nhẹ nhàng."
+    },
+    {
+      "id": "vi_morning_005",
+      "category": "morning",
+      "text": "Kính chúc[ {name}]\nbuổi sáng tốt lành,\nmọi việc đều thuận lợi."
+    },
+    {
+      "id": "vi_morning_006",
+      "category": "morning",
+      "text": "Ngày mới[, {name}]!\nDậy thong thả,\năn sáng thật ngon nhé."
+    },
+    {
+      "id": "vi_morning_007",
+      "category": "morning",
+      "text": "An lành[, {name}]!\nChúc mọi điều tốt đẹp\nđến trong ngày hôm nay."
+    },
+    {
+      "id": "vi_morning_008",
+      "category": "morning",
+      "text": "[{name} ơi, ]chào!\nSáng rồi, mở cửa đón gió mát\nvà bắt đầu ngày mới nhé."
+    },
+    {
+      "id": "vi_morning_009",
+      "category": "morning",
+      "text": "Chúc[ {name}]\nbuổi sáng thật khỏe\nvà thật vui."
+    },
+    {
+      "id": "vi_morning_010",
+      "category": "morning",
+      "text": "[{name} ơi, ]chào!\nNgày mới đến rồi,\nchúc mọi việc suôn sẻ."
+    },
+    {
+      "id": "vi_morning_011",
+      "category": "morning",
+      "text": "[{name} ơi, ]vui nhé!\nMong hôm nay có nhiều\nchuyện đáng cười."
+    },
+    {
+      "id": "vi_morning_012",
+      "category": "morning",
+      "text": "Mến chúc[ {name}]\nmột ngày mới đầy sức khỏe\nvà niềm vui."
+    },
+    {
+      "id": "vi_morning_013",
+      "category": "morning",
+      "text": "Chào[ {name}]!\nBuổi sáng tốt lành,\nchúc hôm nay mọi điều như ý."
+    },
+    {
+      "id": "vi_morning_014",
+      "category": "morning",
+      "text": "Sáng rồi[, {name}].\nĂn sáng đầy đủ rồi\nhãy bắt đầu ngày mới."
+    },
+    {
+      "id": "vi_morning_015",
+      "category": "morning",
+      "text": "Bình an[, {name}]!\nMong lòng luôn thảnh thơi,\nnụ cười luôn tươi."
+    },
+    {
+      "id": "vi_morning_016",
+      "category": "morning",
+      "text": "[{name} ơi, ]an lành!\nSáng nay thế nào?\nChúc một ngày khỏe, an vui."
+    },
+    {
+      "id": "vi_morning_017",
+      "category": "morning",
+      "text": "Chào[ {name}]!\nChim hót rộn ràng sáng nay.\nChúc buổi sáng thật tươi vui."
+    },
+    {
+      "id": "vi_morning_018",
+      "category": "morning",
+      "text": "Kính chúc[ {name}]\nlòng nhẹ như mây,\nngày êm như gió."
+    },
+    {
+      "id": "vi_morning_019",
+      "category": "morning",
+      "text": "Sáng vui[, {name}]!\nThức dậy thật khỏe nhé,\nhôm nay sẽ là một ngày đẹp."
+    },
+    {
+      "id": "vi_morning_020",
+      "category": "morning",
+      "text": "Sáng vui[, {name}].\nBình minh lên rồi,\nchúc ngày mới ấm áp, an lành."
+    },
+    {
+      "id": "vi_morning_021",
+      "category": "morning",
+      "text": "[{name} ơi, ]chào!\nNhớ uống một ly nước ấm\nrồi hãy bắt đầu ngày mới nhé."
+    },
+    {
+      "id": "vi_morning_022",
+      "category": "morning",
+      "text": "[{name} ơi, ]chào!\nMột nụ cười buổi sáng\ngửi kèm chút nắng mai."
+    },
+    {
+      "id": "vi_morning_023",
+      "category": "morning",
+      "text": "Nhớ[ {name}] lắm.\nGửi lời chào buổi sáng\nvà lời chúc bình an."
+    },
+    {
+      "id": "vi_morning_024",
+      "category": "morning",
+      "text": "Ngày mới[, {name}].\nChúc mọi việc hôm nay\nđều thuận buồm xuôi gió."
+    },
+    {
+      "id": "vi_morning_025",
+      "category": "morning",
+      "text": "Chúc[ {name}]\nbuổi sáng tràn đầy năng lượng\nvà thật nhiều niềm vui."
+    },
+    {
+      "id": "vi_morning_026",
+      "category": "morning",
+      "text": "Chúc[ {name}]\nmột ngày mới\nthật bình an và vui vẻ."
+    },
+    {
+      "id": "vi_morning_027",
+      "category": "morning",
+      "text": "Mến chúc[ {name}]\nsáng nay thật khỏe, thật vui,\nmọi việc suôn sẻ."
+    },
+    {
+      "id": "vi_morning_028",
+      "category": "morning",
+      "text": "Bình an[, {name}].\nThật vui vì lại được\ngửi lời chào buổi sáng."
+    },
+    {
+      "id": "vi_morning_029",
+      "category": "morning",
+      "text": "Sáng rồi[, {name}].\nHít thở không khí trong lành\nvà mỉm cười nhé."
+    },
+    {
+      "id": "vi_morning_030",
+      "category": "morning",
+      "text": "An lành[, {name}].\nSáng nay thật đẹp,\nmong niềm vui theo cả ngày."
+    },
+    {
+      "id": "vi_morning_031",
+      "category": "morning",
+      "text": "Chào[ {name}]!\nMong hôm nay\nchỉ toàn tin vui."
+    },
+    {
+      "id": "vi_morning_032",
+      "category": "morning",
+      "text": "Kính chúc[ {name}]\nbữa sáng ngon miệng,\nngày mới đủ đầy, ấm áp."
+    },
+    {
+      "id": "vi_morning_033",
+      "category": "morning",
+      "text": "Chúc[ {name}]\nmột sáng nhẹ nhàng như gió,\ntươi tắn như hoa."
+    },
+    {
+      "id": "vi_morning_034",
+      "category": "morning",
+      "text": "[{name} ơi, ]sáng rồi!\nDù bận cũng nhớ giữ sức,\nchúc một ngày nhẹ nhàng."
+    },
+    {
+      "id": "vi_morning_035",
+      "category": "morning",
+      "text": "Bình an[, {name}].\nMột buổi sáng thật yên,\nchúc lòng thư thái cả ngày."
+    },
+    {
+      "id": "vi_morning_036",
+      "category": "morning",
+      "text": "Sáng vui[, {name}]!\nTrời xanh quá,\nchúc ngày mới nhiều may mắn."
+    },
+    {
+      "id": "vi_morning_037",
+      "category": "morning",
+      "text": "[{name} ơi, ]sáng rồi!\nNắng mai đã lên,\nchúc một ngày thật vui."
+    },
+    {
+      "id": "vi_morning_038",
+      "category": "morning",
+      "text": "Ngày mới[, {name}]!\nGửi chút nắng sớm\nvà lời chúc bình an."
+    },
+    {
+      "id": "vi_morning_039",
+      "category": "morning",
+      "text": "Ngày mới[, {name}]!\nDậy đón nắng mai nhé,\nnhiều điều tốt đẹp đang chờ."
+    },
+    {
+      "id": "vi_morning_040",
+      "category": "morning",
+      "text": "Chúc[ {name}]\nngày mới thật nhiều sức khỏe\nvà nhiều nụ cười."
+    },
+    {
+      "id": "vi_morning_041",
+      "category": "morning",
+      "text": "[{name} ơi, ]an vui!\nSáng ra thấy vui,\nchúc mọi chuyện hanh thông."
+    },
+    {
+      "id": "vi_morning_042",
+      "category": "morning",
+      "text": "[{name} ơi, ]chào!\nMong sáng nay thật khỏe\nvà lòng thật vui."
+    },
+    {
+      "id": "vi_morning_043",
+      "category": "morning",
+      "text": "[{name} ơi, ]an lành!\nMong hôm nay gặp người tốt,\nviệc tốt, chuyện vui."
+    },
+    {
+      "id": "vi_morning_044",
+      "category": "morning",
+      "text": "[{name} ơi, ]vui lên!\nMột nụ cười buổi sáng\nlàm cả ngày rạng rỡ."
+    },
+    {
+      "id": "vi_morning_045",
+      "category": "morning",
+      "text": "Sáng rồi[, {name}]!\nChúc hôm nay\nmọi chuyện đều êm."
+    },
+    {
+      "id": "vi_morning_046",
+      "category": "morning",
+      "text": "Kính chúc[ {name}]\nmột ngày thảnh thơi,\ndễ chịu như gió sớm."
+    },
+    {
+      "id": "vi_morning_047",
+      "category": "morning",
+      "text": "Chúc[ {name}]\nngày mới nhiều niềm vui mới\nvà những tin lành."
+    },
+    {
+      "id": "vi_morning_048",
+      "category": "morning",
+      "text": "[{name} ơi, ]bình an!\nHôm nay thế nào?\nMong mọi việc trôi qua êm ả."
+    },
+    {
+      "id": "vi_morning_049",
+      "category": "morning",
+      "text": "[{name} ơi, ]chào!\nChúc một buổi sớm\nthật bình an."
+    },
+    {
+      "id": "vi_morning_050",
+      "category": "morning",
+      "text": "Sáng vui[, {name}].\nChào sáng tinh mơ,\nchúc ngày mới nhẹ tênh."
+    },
+    {
+      "id": "vi_morning_051",
+      "category": "morning",
+      "text": "Chúc[ {name}]\nbuổi sớm thật trong lành\nvà một ngày bình yên."
+    },
+    {
+      "id": "vi_morning_052",
+      "category": "morning",
+      "text": "Ngày mới[, {name}].\nĐừng quên ăn sáng\nvà uống đủ nước nhé."
+    },
+    {
+      "id": "vi_morning_053",
+      "category": "morning",
+      "text": "[{name} ơi, ]vui chứ?\nMong sáng nay có thật nhiều\nđiều khiến lòng mỉm cười."
+    },
+    {
+      "id": "vi_morning_054",
+      "category": "morning",
+      "text": "Kính chúc[ {name}]\nsáng an lành,\nmột ngày mạnh khỏe, vui tươi."
+    },
+    {
+      "id": "vi_morning_055",
+      "category": "morning",
+      "text": "[{name} ơi, ]chào!\nHương cà phê thơm,\nchúc một sáng thật thư thái."
+    },
+    {
+      "id": "vi_morning_056",
+      "category": "morning",
+      "text": "Sáng rồi[, {name}].\nPhơi chút nắng sớm,\nlòng cũng ấm hơn."
+    },
+    {
+      "id": "vi_morning_057",
+      "category": "morning",
+      "text": "[{name} ơi, ]chào!\nVươn vai thật dài,\nmột ngày mới đang chờ."
+    },
+    {
+      "id": "vi_morning_058",
+      "category": "morning",
+      "text": "Mến chúc[ {name}]\nsáng nay bình an trong lòng,\nvui tươi trên môi."
+    },
+    {
+      "id": "vi_morning_059",
+      "category": "morning",
+      "text": "[{name} ơi, ]chào!\nGửi chút nắng sáng nay\nvà một lời thương."
+    },
+    {
+      "id": "vi_morning_060",
+      "category": "morning",
+      "text": "An lành[, {name}]!\nSáng nay mây trắng,\nchúc lòng nhẹ tênh cả ngày."
     },
     {
       "id": "vi_evening_001",
       "category": "evening",
-      "text": "[{name} ơi, ]một ngày vất vả rồi.\nTối nay nghỉ ngơi thật thoải mái nhé."
+      "text": "[{name} ơi, ]tối rồi.\nVất vả cả ngày rồi,\nnghỉ ngơi thật thoải mái nhé."
     },
     {
       "id": "vi_evening_002",
       "category": "evening",
-      "text": "[{name} ơi, ]chúc ngủ ngon!\nHẹn gặp lại vào sáng mai nhé."
+      "text": "Ngủ ngon[, {name}]!\nHẹn gặp lại\nvào sáng mai nhé."
+    },
+    {
+      "id": "vi_evening_003",
+      "category": "evening",
+      "text": "Chúc[ {name}]\nbuổi tối an lành,\năn tối ngon và nghỉ sớm nhé."
+    },
+    {
+      "id": "vi_evening_004",
+      "category": "evening",
+      "text": "Kính chúc[ {name}]\nbuổi tối bình yên.\nGác lo toan, ngủ thật ngon."
+    },
+    {
+      "id": "vi_evening_005",
+      "category": "evening",
+      "text": "Bình an[, {name}].\nTrời tối rồi, nhớ đóng cửa\ncẩn thận và ngủ ngon nhé."
+    },
+    {
+      "id": "vi_evening_006",
+      "category": "evening",
+      "text": "Chúc[ {name}]\nmột đêm ngủ thật sâu,\nsáng mai dậy thật khỏe."
+    },
+    {
+      "id": "vi_evening_007",
+      "category": "evening",
+      "text": "[{name} ơi, ]chào!\nTrăng lên rồi,\nchúc một đêm yên ả, êm đềm."
+    },
+    {
+      "id": "vi_evening_008",
+      "category": "evening",
+      "text": "[{name} ơi, ]ổn chứ?\nMong ngày đã qua nhẹ nhàng\nvà đêm nay thật yên."
+    },
+    {
+      "id": "vi_evening_009",
+      "category": "evening",
+      "text": "Chúc[ {name}]\nngủ ngon\nvà mơ những giấc mơ đẹp."
+    },
+    {
+      "id": "vi_evening_010",
+      "category": "evening",
+      "text": "Kính chúc[ {name}]\nbuổi tối vui vẻ,\nquây quần bên mâm cơm."
+    },
+    {
+      "id": "vi_evening_011",
+      "category": "evening",
+      "text": "Ngủ ngon[, {name}].\nNghỉ ngơi đi nhé,\nmai còn nhiều điều tốt đẹp."
+    },
+    {
+      "id": "vi_evening_012",
+      "category": "evening",
+      "text": "Bình an[, {name}].\nMột ngày đã qua,\nchúc đêm nay thật yên giấc."
+    },
+    {
+      "id": "vi_evening_013",
+      "category": "evening",
+      "text": "Mến chúc[ {name}]\nngủ ngon, đắp chăn cho ấm\nvà thả lòng thật nhẹ."
+    },
+    {
+      "id": "vi_evening_014",
+      "category": "evening",
+      "text": "[{name} ơi, ]tối rồi.\nTrời mát dịu, chúc giấc ngủ\nthật sâu và thật êm."
+    },
+    {
+      "id": "vi_evening_015",
+      "category": "evening",
+      "text": "Chúc[ {name}]\nbuổi tối ấm áp bên gia đình\nvà một đêm ngon giấc."
+    },
+    {
+      "id": "vi_evening_016",
+      "category": "evening",
+      "text": "Chào[ {name}]!\nSao đã lên rồi,\nchúc đêm nay ngủ thật ngon."
+    },
+    {
+      "id": "vi_evening_017",
+      "category": "evening",
+      "text": "Kính chúc[ {name}]\nbuổi tối an vui.\nMai lại là một ngày tươi đẹp."
+    },
+    {
+      "id": "vi_evening_018",
+      "category": "evening",
+      "text": "Ngủ ngon[, {name}].\nĐêm đã khuya, đừng thức muộn,\nnghỉ sớm cho khỏe nhé."
+    },
+    {
+      "id": "vi_evening_019",
+      "category": "evening",
+      "text": "[{name} ơi, ]an lành!\nTắt đèn, nghỉ ngơi thôi,\nchúc ngủ một mạch đến sáng."
+    },
+    {
+      "id": "vi_evening_020",
+      "category": "evening",
+      "text": "Bình an[, {name}].\nNgày dài rồi, thả lỏng vai,\nuống ly nước ấm rồi ngủ nhé."
+    },
+    {
+      "id": "vi_evening_021",
+      "category": "evening",
+      "text": "Chúc[ {name}]\nđêm nay ngủ thật bình yên,\nsáng mai tỉnh dậy thật vui."
+    },
+    {
+      "id": "vi_evening_022",
+      "category": "evening",
+      "text": "Mến chúc[ {name}]\nbuổi tối thong thả,\nlòng nhẹ nhõm sau ngày dài."
+    },
+    {
+      "id": "vi_evening_023",
+      "category": "evening",
+      "text": "Ngủ ngon[, {name}]!\nCả nhà đều bình an,\nyên tâm nghỉ ngơi nhé."
+    },
+    {
+      "id": "vi_evening_024",
+      "category": "evening",
+      "text": "[{name} ơi, ]chào!\nHoàng hôn đẹp quá,\nchúc một buổi tối thật êm đềm."
+    },
+    {
+      "id": "vi_evening_025",
+      "category": "evening",
+      "text": "Chúc[ {name}]\ntối nay ăn ngon, ngủ yên\nvà mơ thật đẹp."
+    },
+    {
+      "id": "vi_evening_026",
+      "category": "evening",
+      "text": "[{name} ơi, ]tối rồi.\nCất hết mệt mỏi\nvà ngủ thật ngon nhé."
+    },
+    {
+      "id": "vi_evening_027",
+      "category": "evening",
+      "text": "Kính chúc[ {name}]\nđêm yên tĩnh, giấc ngủ êm\nnhư lời ru ngày xưa."
+    },
+    {
+      "id": "vi_evening_028",
+      "category": "evening",
+      "text": "Bình an[, {name}].\nChúc đêm an lành,\nhẹn sáng mai lại gửi lời chào."
+    },
+    {
+      "id": "vi_evening_029",
+      "category": "evening",
+      "text": "Ngủ ngon[, {name}].\nGió đêm dịu mát,\nchúc mai dậy thật khỏe."
+    },
+    {
+      "id": "vi_evening_030",
+      "category": "evening",
+      "text": "Chúc[ {name}]\nngủ thật ngon,\nchuyện hôm nay để lại sau nhé."
     },
     {
       "id": "vi_weekday_001",
@@ -38,32 +458,281 @@
       "weekdays": [
         1
       ],
-      "text": "[{name} ơi, ]thứ Hai vui vẻ!\nChúc tuần mới thật suôn sẻ."
+      "text": "[{name} ơi, ]thứ Hai!\nChúc tuần mới thật suôn sẻ\nvà nhiều niềm vui."
     },
     {
       "id": "vi_weekday_002",
       "category": "weekday",
       "weekdays": [
-        5
+        1
       ],
-      "text": "[{name} ơi, ]thứ Sáu rồi!\nCuối tuần sắp đến, cố lên một chút nữa nhé."
+      "text": "Chào[ {name}]!\nTuần mới rồi, chúc khởi đầu\nthật tốt đẹp."
     },
     {
       "id": "vi_weekday_003",
       "category": "weekday",
       "weekdays": [
-        6,
-        7
+        1
       ],
-      "text": "[{name} ơi, ]cuối tuần vui vẻ!\nNghỉ ngơi và quây quần bên gia đình nhé."
+      "text": "Kính chúc[ {name}]\nthứ Hai an lành,\ncả tuần đều khỏe và vui."
     },
     {
       "id": "vi_weekday_004",
       "category": "weekday",
       "weekdays": [
+        1
+      ],
+      "text": "Ngày mới[, {name}]!\nThứ Hai rồi, chúc một tuần\nnhiều niềm vui, ít lo âu."
+    },
+    {
+      "id": "vi_weekday_005",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "Chúc[ {name}]\nthứ Hai nhẹ nhàng, thuận lợi\nvà đầy năng lượng."
+    },
+    {
+      "id": "vi_weekday_006",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name} ơi, ]thứ Ba!\nChúc ngày hôm nay\nmọi điều đều tốt."
+    },
+    {
+      "id": "vi_weekday_007",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "Bình an[, {name}].\nThứ Ba rồi, nhớ nghỉ tay\nuống chút nước nhé."
+    },
+    {
+      "id": "vi_weekday_008",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "Chúc[ {name}]\nthứ Ba thật nhiều nụ cười\nvà tin vui."
+    },
+    {
+      "id": "vi_weekday_009",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "Chào[ {name}]!\nTuần mới đã quen nhịp,\nchúc thứ Ba trôi chảy."
+    },
+    {
+      "id": "vi_weekday_010",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "Mến chúc[ {name}]\nthứ Ba thật êm\nvà lòng thật nhẹ."
+    },
+    {
+      "id": "vi_weekday_011",
+      "category": "weekday",
+      "weekdays": [
         3
       ],
-      "text": "[{name} ơi, ]thứ Tư rồi!\nĐã qua nửa tuần, cùng cố gắng nhé."
+      "text": "[{name} ơi, ]thứ Tư!\nĐã nửa tuần rồi,\nchúc luôn khỏe và vui."
+    },
+    {
+      "id": "vi_weekday_012",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "Kính chúc[ {name}]\nthứ Tư vui vẻ,\ngiữa tuần thật thong thả."
+    },
+    {
+      "id": "vi_weekday_013",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "Chúc[ {name}]\nthứ Tư bình an\nvà may mắn."
+    },
+    {
+      "id": "vi_weekday_014",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name} ơi, ]chào!\nGiữa tuần rồi, nghỉ ngơi\nchút xíu rồi tiếp tục nhé."
+    },
+    {
+      "id": "vi_weekday_015",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "Sáng vui[, {name}]!\nThứ Tư rồi, mong hôm nay\ncó thật nhiều chuyện vui."
+    },
+    {
+      "id": "vi_weekday_016",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name} ơi, ]vui nhé!\nThứ Năm rồi,\ncuối tuần đang đến gần."
+    },
+    {
+      "id": "vi_weekday_017",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "Kính chúc[ {name}]\nthứ Năm an lành,\nmọi việc đều đâu vào đấy."
+    },
+    {
+      "id": "vi_weekday_018",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "Chúc[ {name}]\nthứ Năm thật khỏe,\nthật tươi."
+    },
+    {
+      "id": "vi_weekday_019",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "Chào[ {name}]!\nThứ Năm rồi, cố thêm chút nữa,\ncuối tuần sắp tới."
+    },
+    {
+      "id": "vi_weekday_020",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "Mến chúc[ {name}]\nthứ Năm nhiều nắng ấm\nvà bình an."
+    },
+    {
+      "id": "vi_weekday_021",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name} ơi, ]thứ Sáu!\nChúc một ngày vui\nđể đón cuối tuần."
+    },
+    {
+      "id": "vi_weekday_022",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Chào[ {name}]!\nThứ Sáu rồi, tuần vất vả qua,\ncuối tuần nghỉ thật khỏe nhé."
+    },
+    {
+      "id": "vi_weekday_023",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Chúc[ {name}]\nthứ Sáu nhẹ nhàng\nvà thảnh thơi."
+    },
+    {
+      "id": "vi_weekday_024",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Kính chúc[ {name}]\nthứ Sáu vui vẻ,\ncuối tuần thật nhiều niềm vui."
+    },
+    {
+      "id": "vi_weekday_025",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "Ngày mới[, {name}].\nHôm nay thứ Sáu,\ntối nay sum họp bên nhà nhé."
+    },
+    {
+      "id": "vi_weekday_026",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name} ơi, ]thứ Bảy!\nNgủ nướng một chút\ncũng chẳng sao."
+    },
+    {
+      "id": "vi_weekday_027",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "Kính chúc[ {name}]\nthứ Bảy thong thả,\nthư giãn và vui vẻ."
+    },
+    {
+      "id": "vi_weekday_028",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "Chúc[ {name}]\nthứ Bảy thật nhiều tiếng cười\nbên người thân."
+    },
+    {
+      "id": "vi_weekday_029",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "Chào[ {name}]!\nThứ Bảy đi dạo một vòng,\nhít thở chút gió trong lành."
+    },
+    {
+      "id": "vi_weekday_030",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name} ơi, ]vui nhé!\nChủ nhật rồi,\nnghỉ ngơi thật thoải mái nhé."
+    },
+    {
+      "id": "vi_weekday_031",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "Kính chúc[ {name}]\nChủ nhật an lành,\nsum vầy và ấm áp."
+    },
+    {
+      "id": "vi_weekday_032",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "Chúc[ {name}]\nChủ nhật thật bình yên\nvà nhiều niềm vui."
+    },
+    {
+      "id": "vi_weekday_033",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "Chào[ {name}]!\nChủ nhật nạp lại năng lượng\ncho tuần mới nhé."
+    },
+    {
+      "id": "vi_weekday_034",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "Mến chúc[ {name}]\ncuối tuần vui vẻ,\nnghỉ thật khỏe, cười thật vui."
+    },
+    {
+      "id": "vi_weekday_035",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "[{name} ơi, ]chào!\nCuối tuần rồi, chúc ngày nghỉ\nthật ấm áp bên gia đình."
     },
     {
       "id": "vi_season_001",
@@ -71,86 +740,1104 @@
       "seasons": [
         "spring"
       ],
-      "text": "[{name} ơi, ]xuân về rồi!\nChúc một ngày ấm áp như nắng xuân."
+      "text": "[{name} ơi, ]xuân rồi!\nChúc lòng luôn tươi\nnhư hoa đầu mùa."
     },
     {
       "id": "vi_season_002",
       "category": "season",
       "seasons": [
-        "summer"
+        "spring"
       ],
-      "text": "[{name} ơi, ]trời hè nóng lắm!\nNhớ uống đủ nước và giữ mát nhé."
+      "text": "Xuân vui[, {name}]!\nChúc một ngày rạng rỡ\nnhư nắng xuân ấm áp."
     },
     {
       "id": "vi_season_003",
       "category": "season",
       "seasons": [
-        "autumn"
+        "spring"
       ],
-      "text": "[{name} ơi, ]trời vào thu mát rồi!\nChúc một ngày thật dễ chịu."
+      "text": "Chúc[ {name}]\nmột ngày xuân\nthật nhiều niềm vui."
     },
     {
       "id": "vi_season_004",
       "category": "season",
       "seasons": [
+        "spring"
+      ],
+      "text": "Kính chúc[ {name}]\nhoa nở khắp nơi,\nngày nào cũng đẹp như hoa."
+    },
+    {
+      "id": "vi_season_005",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "Chào[ {name}]!\nTrời xuân dịu quá,\nđi dạo ngắm hoa một chút nhé."
+    },
+    {
+      "id": "vi_season_006",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "Mến chúc[ {name}]\ngió xuân nhè nhẹ,\nlòng thư thái, ngày an vui."
+    },
+    {
+      "id": "vi_season_007",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "Xuân vui[, {name}].\nChúc khỏe mạnh, bình an\nvà tràn đầy sức sống."
+    },
+    {
+      "id": "vi_season_008",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name} ơi, ]an lành!\nMầm non đã nhú,\nmong mọi điều tốt cũng nảy nở."
+    },
+    {
+      "id": "vi_season_009",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name} ơi, ]hè rồi!\nNắng lắm, nhớ uống đủ nước\nvà đội mũ khi ra ngoài."
+    },
+    {
+      "id": "vi_season_010",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Hè vui[, {name}]!\nChúc một ngày\nmát mẻ và vui tươi."
+    },
+    {
+      "id": "vi_season_011",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Chúc[ {name}]\nngày hè thật mát lành,\ndễ chịu."
+    },
+    {
+      "id": "vi_season_012",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Kính chúc[ {name}]\nmùa hè khỏe mạnh.\nNắng gắt, nghỉ trưa chút nhé."
+    },
+    {
+      "id": "vi_season_013",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name} ơi, ]an lành!\nHôm nay oi quá,\năn chút trái cây mát nhé."
+    },
+    {
+      "id": "vi_season_014",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Hè vui[, {name}].\nHoa phượng đỏ rồi,\nchúc mọi điều tươi vui."
+    },
+    {
+      "id": "vi_season_015",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "Mến chúc[ {name}]\nmùa hè nhiều gió mát\nvà nhiều nụ cười."
+    },
+    {
+      "id": "vi_season_016",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name} ơi, ]chào!\nVe kêu rộn ràng,\nchúc ngày hè thong thả."
+    },
+    {
+      "id": "vi_season_017",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name} ơi, ]thu rồi.\nTrời dịu mát,\nchúc lòng cũng dịu dàng."
+    },
+    {
+      "id": "vi_season_018",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Thu vui[, {name}].\nMùa thu êm đềm,\nchúc một ngày thật nhẹ nhàng."
+    },
+    {
+      "id": "vi_season_019",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Chúc[ {name}]\nmột ngày thu trong trẻo\nvà an vui."
+    },
+    {
+      "id": "vi_season_020",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Chào[ {name}]!\nGió heo may về,\nra ngoài nhớ khoác thêm áo."
+    },
+    {
+      "id": "vi_season_021",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name} ơi, ]an lành!\nLá vàng rơi rồi,\nchúc mùa thu thật thảnh thơi."
+    },
+    {
+      "id": "vi_season_022",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Thu vui[, {name}]!\nTrời thu xanh ngắt,\nchúc lòng thênh thang."
+    },
+    {
+      "id": "vi_season_023",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "Mến chúc[ {name}]\nmùa thu đủ đầy, an lành\nnhư mùa trái chín."
+    },
+    {
+      "id": "vi_season_024",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name} ơi, ]an lành!\nSáng thu se lạnh,\nuống ly trà nóng cho ấm nhé."
+    },
+    {
+      "id": "vi_season_025",
+      "category": "season",
+      "seasons": [
         "winter"
       ],
-      "text": "[{name} ơi, ]trời trở lạnh rồi!\nNhớ mặc ấm khi ra ngoài nhé."
+      "text": "[{name} ơi, ]đông rồi.\nTrời lạnh, nhớ mặc thật ấm\nkhi ra ngoài nhé."
+    },
+    {
+      "id": "vi_season_026",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name} ơi, ]chào!\nMùa đông về rồi,\ngiữ ấm và ngủ đủ giấc nhé."
+    },
+    {
+      "id": "vi_season_027",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Chúc[ {name}]\nngày đông ấm áp\nbên gia đình."
+    },
+    {
+      "id": "vi_season_028",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Kính chúc[ {name}]\nmùa đông ấm áp.\nRa ngoài nhớ quàng khăn nhé."
+    },
+    {
+      "id": "vi_season_029",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name} ơi, ]chào!\nSáng nay rét quá,\năn bát cháo nóng cho ấm nhé."
+    },
+    {
+      "id": "vi_season_030",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Mến chúc[ {name}]\nnhững ngày đông giá lạnh\nthật nhiều hơi ấm."
+    },
+    {
+      "id": "vi_season_031",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Bình an[, {name}].\nChúc mùa đông ấm áp\nvà luôn khỏe mạnh."
+    },
+    {
+      "id": "vi_season_032",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "Ngủ ngon[, {name}].\nĐêm đông dài,\nđắp chăn thật ấm nhé."
+    },
+    {
+      "id": "vi_season_033",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name} ơi, ]mưa rồi.\nMùa mưa về, ra ngoài nhớ\nmang theo áo mưa nhé."
+    },
+    {
+      "id": "vi_season_034",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Chào[ {name}]!\nNắng nóng, uống nhiều nước\nvà tránh nắng trưa nhé."
+    },
+    {
+      "id": "vi_season_035",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Kính chúc[ {name}]\nngày mưa rào bình an.\nNhớ mang ô khi ra khỏi nhà."
+    },
+    {
+      "id": "vi_season_036",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Chúc[ {name}]\nmùa khô mát mẻ, khỏe mạnh\nvà nhiều niềm vui."
+    },
+    {
+      "id": "vi_season_037",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Mến chúc[ {name}]\nmột ngày dễ chịu.\nMưa xuống, trời mát rồi."
+    },
+    {
+      "id": "vi_season_038",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name} ơi, ]an lành!\nNắng gắt quá, đi đâu nhớ\nđội nón, mặc áo dài tay."
+    },
+    {
+      "id": "vi_season_039",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Bình an[, {name}].\nSau cơn mưa trời lại trong,\nchúc lòng cũng nhẹ tênh."
+    },
+    {
+      "id": "vi_season_040",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "Chúc[ {name}]\nmùa mưa bình an, ấm áp,\nđường đi luôn thuận lợi."
     },
     {
       "id": "vi_holiday_001",
       "category": "holiday",
       "holiday": "lunar_new_year",
-      "text": "[{name} ơi, ]chúc mừng năm mới!\nAn khang thịnh vượng, vạn sự như ý."
-    },
-    {
-      "id": "vi_birthday_001",
-      "category": "birthday",
-      "text": "[{name} ơi, ]chúc mừng sinh nhật!\nChúc thật nhiều niềm vui và hạnh phúc."
-    },
-    {
-      "id": "vi_thanks_001",
-      "category": "thanks",
-      "text": "[{name} ơi, ]cảm ơn thật nhiều!\nCó nhau thật là quý."
-    },
-    {
-      "id": "vi_cheer_001",
-      "category": "cheer",
-      "text": "[{name} ơi, ]đừng buồn nhé!\nRồi sẽ ổn cả thôi, cố lên nhé."
-    },
-    {
-      "id": "vi_health_001",
-      "category": "health",
-      "text": "[{name} ơi, ]nhớ uống nước thường xuyên\nvà đi bộ một chút cho thư thả nhé."
-    },
-    {
-      "id": "vi_blessing_001",
-      "category": "blessing",
-      "text": "[{name} ơi, ]chúc một ngày\nbình an, vui vẻ và thật nhiều may mắn."
+      "timing": "from_day",
+      "text": "[{name} ơi, ]Tết rồi!\nChúc năm mới\nan khang thịnh vượng."
     },
     {
       "id": "vi_holiday_002",
       "category": "holiday",
-      "holiday": "new_year",
-      "text": "[{name} ơi, ]chúc mừng năm mới!\nChúc một năm thật nhiều sức khỏe và niềm vui."
+      "holiday": "lunar_new_year",
+      "text": "Mừng Tết[, {name}]!\nNăm mới vạn sự như ý,\nsức khỏe dồi dào."
     },
     {
       "id": "vi_holiday_003",
       "category": "holiday",
-      "holiday": "new_year",
-      "text": "[{name} ơi, ]năm mới đến rồi!\nMong năm nay mọi điều đều suôn sẻ."
+      "holiday": "lunar_new_year",
+      "text": "Tết vui[, {name}]!\nXuân sang rồi, chúc cả nhà\nsum vầy, hạnh phúc."
     },
     {
       "id": "vi_holiday_004",
       "category": "holiday",
-      "holiday": "christmas",
-      "text": "[{name} ơi, ]chúc mừng Giáng sinh!\nMong mùa lễ thật ấm áp."
+      "holiday": "lunar_new_year",
+      "text": "Kính chúc[ {name}]\nnăm mới an khang thịnh vượng,\nvạn sự như ý."
     },
     {
       "id": "vi_holiday_005",
       "category": "holiday",
+      "holiday": "lunar_new_year",
+      "text": "Chúc[ {name}]\nnăm mới sức khỏe dồi dào,\nmọi điều như ý."
+    },
+    {
+      "id": "vi_holiday_006",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "text": "Tết vui[, {name}].\nTết sum vầy, chúc gia đình\nấm no, hạnh phúc."
+    },
+    {
+      "id": "vi_holiday_007",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "text": "Chào[ {name}]!\nCung chúc tân xuân,\nphúc lộc đầy nhà."
+    },
+    {
+      "id": "vi_holiday_008",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "text": "Chúc[ {name}]\nTết này thật vui, thật ấm\nbên người thân."
+    },
+    {
+      "id": "vi_holiday_009",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "timing": "from_day",
+      "text": "[{name} ơi, ]chào!\nNăm mới đến rồi,\nchúc một năm bình an, may mắn."
+    },
+    {
+      "id": "vi_holiday_010",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "text": "Kính chúc[ {name}]\nnăm mới an khang,\nsống lâu, sống khỏe, sống vui."
+    },
+    {
+      "id": "vi_holiday_011",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "timing": "from_day",
+      "text": "Mừng Tết[, {name}]!\nLì xì đầu năm,\ngửi chút may mắn cho cả năm."
+    },
+    {
+      "id": "vi_holiday_012",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "timing": "before_day",
+      "text": "Chúc[ {name}]\nđón Tết thật đầm ấm\nbên gia đình."
+    },
+    {
+      "id": "vi_holiday_013",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "text": "Tết vui[, {name}]!\nMai vàng đã nở,\nchúc phát tài, phát lộc."
+    },
+    {
+      "id": "vi_holiday_014",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "text": "[{name} ơi, ]an lành!\nChúc năm mới\ncười nhiều, khỏe nhiều."
+    },
+    {
+      "id": "vi_holiday_015",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "text": "Mến chúc[ {name}]\nxuân mới vui tươi, đầm ấm\nnhư đào hồng khoe sắc."
+    },
+    {
+      "id": "vi_holiday_016",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "text": "Chúc[ {name}]\nnăm mới bình an,\ntrăm sự hanh thông."
+    },
+    {
+      "id": "vi_holiday_017",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "timing": "before_day",
+      "text": "[{name} ơi, ]chào!\nChuẩn bị đón Tết rồi,\nchúc nhà cửa ấm áp, đủ đầy."
+    },
+    {
+      "id": "vi_holiday_018",
+      "category": "holiday",
+      "holiday": "lunar_new_year",
+      "timing": "from_day",
+      "text": "Tết vui[, {name}]!\nĐầu xuân năm mới,\nchúc tấn tài tấn lộc."
+    },
+    {
+      "id": "vi_holiday_019",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name} ơi, ]chào!\nChào năm mới,\nchúc một năm khỏe, bình an."
+    },
+    {
+      "id": "vi_holiday_020",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "Kính chúc[ {name}]\nđầu năm mới\nmọi điều tốt đẹp phía trước."
+    },
+    {
+      "id": "vi_holiday_021",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Chúc[ {name}]\nnăm mới nhiều hy vọng mới\nvà niềm vui mới."
+    },
+    {
+      "id": "vi_holiday_022",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name} ơi, ]chào!\nNgày cuối năm rồi,\ncảm ơn một năm đã luôn ở bên."
+    },
+    {
+      "id": "vi_holiday_023",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name} ơi, ]vui nhé!\nNăm mới, mong những ngày tới\nđều ấm áp, bình yên."
+    },
+    {
+      "id": "vi_holiday_024",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "Bình an[, {name}].\nNăm mới đã đến rồi,\ncất chuyện cũ, mở trang mới."
+    },
+    {
+      "id": "vi_holiday_025",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Mến chúc[ {name}]\nmột năm mới sức khỏe,\nan lành và nhiều nụ cười."
+    },
+    {
+      "id": "vi_holiday_026",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "Chào[ {name}]!\nTạm biệt năm cũ,\nchúc mọi mong ước đều thành."
+    },
+    {
+      "id": "vi_holiday_027",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "Kính chúc[ {name}]\nthêm một năm mới\nmãi khỏe vui, luôn bên nhau."
+    },
+    {
+      "id": "vi_holiday_028",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "Bình an[, {name}]!\nKhép lại năm cũ,\nđón năm mới nhiều niềm vui."
+    },
+    {
+      "id": "vi_holiday_029",
+      "category": "holiday",
       "holiday": "christmas",
-      "text": "[{name} ơi, ]Giáng sinh an lành!\nChúc cả nhà vui vẻ, hạnh phúc."
+      "text": "Noel vui[, {name}]!\nGiáng sinh vui vẻ,\nấm áp bên gia đình."
+    },
+    {
+      "id": "vi_holiday_030",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name} ơi, ]chào!\nMùa Noel đến rồi,\nchúc cả nhà quây quần, ấm áp."
+    },
+    {
+      "id": "vi_holiday_031",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Chúc[ {name}]\nmùa Giáng sinh\nan lành và hạnh phúc."
+    },
+    {
+      "id": "vi_holiday_032",
+      "category": "holiday",
+      "holiday": "christmas",
+      "timing": "before_day",
+      "text": "Kính chúc[ {name}]\nđêm Noel ấm áp,\ngia đình đầy ắp tiếng cười."
+    },
+    {
+      "id": "vi_holiday_033",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Noel vui[, {name}].\nCây thông lấp lánh,\nchúc mùa lễ thật vui."
+    },
+    {
+      "id": "vi_holiday_034",
+      "category": "holiday",
+      "holiday": "christmas",
+      "timing": "from_day",
+      "text": "Chào[ {name}]!\nHôm nay là Giáng sinh,\nchúc cả nhà nhiều niềm vui."
+    },
+    {
+      "id": "vi_holiday_035",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "Mến chúc[ {name}]\nGiáng sinh an lành,\nấm áp trong mùa lễ này."
+    },
+    {
+      "id": "vi_birthday_001",
+      "category": "birthday",
+      "text": "[{name} ơi, ]tuổi mới!\nChúc mừng sinh nhật,\nluôn khỏe mạnh và thật vui."
+    },
+    {
+      "id": "vi_birthday_002",
+      "category": "birthday",
+      "text": "Chúc[ {name}]\nsinh nhật vui vẻ,\ntuổi mới bình an và hạnh phúc."
+    },
+    {
+      "id": "vi_birthday_003",
+      "category": "birthday",
+      "text": "Kính chúc[ {name}]\ntuổi mới thật nhiều sức khỏe\nvà an vui."
+    },
+    {
+      "id": "vi_birthday_004",
+      "category": "birthday",
+      "text": "Mến chúc[ {name}]\ntuổi mới mọi điều tốt đẹp\nluôn ở bên."
+    },
+    {
+      "id": "vi_birthday_005",
+      "category": "birthday",
+      "text": "[{name} ơi, ]chào!\nHôm nay là ngày đặc biệt,\nchúc sinh nhật thật ấm áp."
+    },
+    {
+      "id": "vi_birthday_006",
+      "category": "birthday",
+      "text": "Chúc[ {name}]\nsinh nhật đầy ắp tiếng cười\nbên những người thân yêu."
+    },
+    {
+      "id": "vi_birthday_007",
+      "category": "birthday",
+      "text": "Chào[ {name}]!\nMừng một tuổi mới,\nchúc sống vui, sống khỏe."
+    },
+    {
+      "id": "vi_birthday_008",
+      "category": "birthday",
+      "text": "Kính chúc[ {name}]\nsinh nhật an lành.\nCảm ơn vì đã luôn ở đây."
+    },
+    {
+      "id": "vi_birthday_009",
+      "category": "birthday",
+      "text": "Chúc[ {name}]\ntuổi mới bình an như ý,\nvạn sự hanh thông."
+    },
+    {
+      "id": "vi_birthday_010",
+      "category": "birthday",
+      "text": "[{name} ơi, ]vui nhé!\nMừng sinh nhật,\nchúc sống lâu trăm tuổi."
+    },
+    {
+      "id": "vi_birthday_011",
+      "category": "birthday",
+      "text": "Mến chúc[ {name}]\nthêm một tuổi, thêm niềm vui,\nthêm nhiều phước lành."
+    },
+    {
+      "id": "vi_birthday_012",
+      "category": "birthday",
+      "text": "Chúc[ {name}]\nmột sinh nhật thật trọn vẹn\nvà đáng nhớ."
+    },
+    {
+      "id": "vi_birthday_013",
+      "category": "birthday",
+      "text": "[{name} ơi, ]tuổi mới!\nSinh nhật thật vui nhé,\nmỗi ngày tới đều êm ả."
+    },
+    {
+      "id": "vi_birthday_014",
+      "category": "birthday",
+      "text": "Kính chúc[ {name}]\ntuổi mới luôn tươi trẻ,\nyêu đời và hạnh phúc."
+    },
+    {
+      "id": "vi_birthday_015",
+      "category": "birthday",
+      "text": "Chào[ {name}]!\nSinh nhật vui vẻ,\nmong ước nào cũng thành."
+    },
+    {
+      "id": "vi_birthday_016",
+      "category": "birthday",
+      "text": "Chúc[ {name}]\ntuổi mới nụ cười luôn nở,\nsức khỏe luôn bền."
+    },
+    {
+      "id": "vi_birthday_017",
+      "category": "birthday",
+      "text": "Mến chúc[ {name}]\nngày sinh an khang,\nhạnh phúc."
+    },
+    {
+      "id": "vi_birthday_018",
+      "category": "birthday",
+      "text": "[{name} ơi, ]vui chứ?\nSinh nhật ấm áp,\ntuổi mới đẹp như mơ."
+    },
+    {
+      "id": "vi_birthday_019",
+      "category": "birthday",
+      "text": "[{name} ơi, ]chào!\nSinh nhật rồi, cảm ơn vì luôn\nlà niềm vui của cả nhà."
+    },
+    {
+      "id": "vi_birthday_020",
+      "category": "birthday",
+      "text": "Kính chúc[ {name}]\nsinh nhật bình an, hạnh phúc\nvà mãi trẻ trung."
+    },
+    {
+      "id": "vi_thanks_001",
+      "category": "thanks",
+      "text": "Cảm ơn[ {name}]!\nChúc một ngày\nthật vui vẻ."
+    },
+    {
+      "id": "vi_thanks_002",
+      "category": "thanks",
+      "text": "[{name} ơi, ]cảm ơn!\nLuôn biết ơn\nvì có nhau."
+    },
+    {
+      "id": "vi_thanks_003",
+      "category": "thanks",
+      "text": "Cảm ơn[ {name}]\nvì tất cả. Những điều nhỏ bé\ncũng thật quý giá."
+    },
+    {
+      "id": "vi_thanks_004",
+      "category": "thanks",
+      "text": "Cảm ơn[, {name}].\nLời cảm ơn chân thành,\nmong điều tốt đến thật nhiều."
+    },
+    {
+      "id": "vi_thanks_005",
+      "category": "thanks",
+      "text": "[{name} ơi, ]cảm ơn.\nThật biết ơn vì luôn\nquan tâm, lo lắng."
+    },
+    {
+      "id": "vi_thanks_006",
+      "category": "thanks",
+      "text": "Cảm ơn[ {name}]\nvì sự quan tâm.\nLòng thấy ấm áp vô cùng."
+    },
+    {
+      "id": "vi_thanks_007",
+      "category": "thanks",
+      "text": "Biết ơn[ {name}] lắm.\nChúc mọi điều\nbình an, tốt đẹp."
+    },
+    {
+      "id": "vi_thanks_008",
+      "category": "thanks",
+      "text": "Cảm ơn[ {name}].\nNhờ có sự giúp đỡ,\nmọi việc đều ổn rồi."
+    },
+    {
+      "id": "vi_thanks_009",
+      "category": "thanks",
+      "text": "Cảm ơn[ {name}]\nvì luôn ở bên.\nCó nhau thật đáng quý."
+    },
+    {
+      "id": "vi_thanks_010",
+      "category": "thanks",
+      "text": "Cảm ơn[, {name}]!\nMột ngày thật vui\nnhờ có sự chia sẻ."
+    },
+    {
+      "id": "vi_thanks_011",
+      "category": "thanks",
+      "text": "Xin cảm ơn[ {name}].\nTấm lòng ấy\nsẽ luôn được ghi nhớ."
+    },
+    {
+      "id": "vi_thanks_012",
+      "category": "thanks",
+      "text": "Cảm ơn[ {name}]\nvì lời hỏi han.\nNghe thôi đã thấy ấm lòng."
+    },
+    {
+      "id": "vi_thanks_013",
+      "category": "thanks",
+      "text": "[{name} ơi, ]cảm ơn!\nMón quà đẹp và ý nghĩa lắm,\nquý vô cùng."
+    },
+    {
+      "id": "vi_thanks_014",
+      "category": "thanks",
+      "text": "Cảm ơn[, {name}].\nBữa cơm ngon quá,\năn thấy ấm cả lòng."
+    },
+    {
+      "id": "vi_thanks_015",
+      "category": "thanks",
+      "text": "Cảm ơn[ {name}]\nvì đã luôn kiên nhẫn\nvà thương yêu."
+    },
+    {
+      "id": "vi_thanks_016",
+      "category": "thanks",
+      "text": "Cảm ơn[ {name}] ạ.\nNghe giọng qua điện thoại\nlà thấy vui cả ngày."
+    },
+    {
+      "id": "vi_thanks_017",
+      "category": "thanks",
+      "text": "Cảm ơn[ {name}]\nvì tấm lòng.\nChúc cả nhà luôn an vui."
+    },
+    {
+      "id": "vi_thanks_018",
+      "category": "thanks",
+      "text": "Cảm ơn[, {name}]!\nMột lời hỏi thăm thôi\ncũng đủ vui cả ngày."
+    },
+    {
+      "id": "vi_thanks_019",
+      "category": "thanks",
+      "text": "Kính chúc[ {name}]\nmột ngày bình an.\nCảm ơn đã ghé thăm."
+    },
+    {
+      "id": "vi_thanks_020",
+      "category": "thanks",
+      "text": "[{name} ơi, ]cảm ơn!\nThật lòng biết ơn\nvà chúc luôn bình an."
+    },
+    {
+      "id": "vi_thanks_021",
+      "category": "thanks",
+      "text": "Cảm ơn[ {name}]\nđã giúp đỡ. Không biết nói gì\nngoài hai chữ biết ơn."
+    },
+    {
+      "id": "vi_thanks_022",
+      "category": "thanks",
+      "text": "[{name} ơi, ]yên tâm!\nMọi việc ổn cả rồi,\ncảm ơn đã chờ nhé."
+    },
+    {
+      "id": "vi_thanks_023",
+      "category": "thanks",
+      "text": "Cảm ơn[, {name}].\nNhờ lời khuyên ấy,\nmọi chuyện nhẹ nhàng hơn."
+    },
+    {
+      "id": "vi_thanks_024",
+      "category": "thanks",
+      "text": "Biết ơn[ {name}]!\nCảm ơn vì tất cả,\ncó người thân thật là quý."
+    },
+    {
+      "id": "vi_thanks_025",
+      "category": "thanks",
+      "text": "Cảm ơn[ {name}]\nbao năm qua chăm lo,\nmọi thứ đều thật ấm áp."
+    },
+    {
+      "id": "vi_cheer_001",
+      "category": "cheer",
+      "text": "Cố lên[, {name}]!\nMọi chuyện rồi\nsẽ ổn cả thôi."
+    },
+    {
+      "id": "vi_cheer_002",
+      "category": "cheer",
+      "text": "[{name} ơi, ]đừng lo.\nMột bước, một bước,\nrồi sẽ đến nơi."
+    },
+    {
+      "id": "vi_cheer_003",
+      "category": "cheer",
+      "text": "Chúc[ {name}]\nluôn vững tin\nvà mạnh mẽ bước tiếp."
+    },
+    {
+      "id": "vi_cheer_004",
+      "category": "cheer",
+      "text": "[{name} ơi, ]cố lên!\nSau cơn mưa\ntrời lại sáng."
+    },
+    {
+      "id": "vi_cheer_005",
+      "category": "cheer",
+      "text": "Cố lên[, {name}].\nNgày mai\nsẽ tốt đẹp hơn."
+    },
+    {
+      "id": "vi_cheer_006",
+      "category": "cheer",
+      "text": "Chúc[ {name}]\nhôm nay mọi việc thuận lợi\nvà thật bình tĩnh."
+    },
+    {
+      "id": "vi_cheer_007",
+      "category": "cheer",
+      "text": "[{name} ơi, ]đừng lo!\nKhông sao đâu, nghỉ một chút\nrồi lại tiếp tục."
+    },
+    {
+      "id": "vi_cheer_008",
+      "category": "cheer",
+      "text": "[{name} ơi, ]giỏi lắm!\nMọi cố gắng\nđều thật đáng quý."
+    },
+    {
+      "id": "vi_cheer_009",
+      "category": "cheer",
+      "text": "Kính chúc[ {name}]\nluôn vững vàng.\nKhó khăn nào rồi cũng sẽ qua."
+    },
+    {
+      "id": "vi_cheer_010",
+      "category": "cheer",
+      "text": "Chúc[ {name}]\nmay mắn cho mọi việc hôm nay\nvà luôn vững lòng."
+    },
+    {
+      "id": "vi_cheer_011",
+      "category": "cheer",
+      "text": "Bình an[, {name}].\nCứ từ từ thôi,\nchậm mà chắc, không cần vội."
+    },
+    {
+      "id": "vi_cheer_012",
+      "category": "cheer",
+      "text": "Cố lên[, {name}]!\nTin tưởng lắm,\nnhất định sẽ làm được."
+    },
+    {
+      "id": "vi_cheer_013",
+      "category": "cheer",
+      "text": "Mến chúc[ {name}]\nluôn khỏe để bước tiếp.\nMệt thì cứ nghỉ một chút."
+    },
+    {
+      "id": "vi_cheer_014",
+      "category": "cheer",
+      "text": "[{name} ơi, ]vui lên!\nNụ cười\nlà sức mạnh lớn nhất."
+    },
+    {
+      "id": "vi_cheer_015",
+      "category": "cheer",
+      "text": "Chào[ {name}]!\nMọi việc sẽ ổn,\nluôn có những người ở bên."
+    },
+    {
+      "id": "vi_cheer_016",
+      "category": "cheer",
+      "text": "Kính chúc[ {name}]\nluôn kiên nhẫn.\nHoa đẹp cần thời gian để nở."
+    },
+    {
+      "id": "vi_cheer_017",
+      "category": "cheer",
+      "text": "Cố lên nhé[, {name}].\nĐừng nản lòng,\nmỗi ngày một chút tiến bộ."
+    },
+    {
+      "id": "vi_cheer_018",
+      "category": "cheer",
+      "text": "[{name} ơi, ]giỏi quá!\nCứ tiếp tục\nnhư vậy nhé."
+    },
+    {
+      "id": "vi_cheer_019",
+      "category": "cheer",
+      "text": "Chúc[ {name}]\nvượt qua mọi chuyện.\nCả nhà luôn ở phía sau ủng hộ."
+    },
+    {
+      "id": "vi_cheer_020",
+      "category": "cheer",
+      "text": "Mến chúc[ {name}]\nluôn vững vàng, bình tĩnh\ntrước mọi chuyện."
+    },
+    {
+      "id": "vi_cheer_021",
+      "category": "cheer",
+      "text": "Bình an[, {name}]!\nHít thở thật sâu,\nrồi sẽ nhẹ nhàng thôi."
+    },
+    {
+      "id": "vi_cheer_022",
+      "category": "cheer",
+      "text": "[{name} ơi, ]cố lên.\nVất vả rồi, mọi công sức\nđều sẽ được đền đáp."
+    },
+    {
+      "id": "vi_cheer_023",
+      "category": "cheer",
+      "text": "Cố lên[ {name}]!\nMỗi ngày một bước,\nchậm thôi nhưng chắc chắn."
+    },
+    {
+      "id": "vi_cheer_024",
+      "category": "cheer",
+      "text": "[{name} ơi, ]đừng lo!\nLuôn có người ở đây,\ncần gì cứ nói một tiếng nhé."
+    },
+    {
+      "id": "vi_cheer_025",
+      "category": "cheer",
+      "text": "Chúc[ {name}]\nbình tâm. Ngày khó sẽ qua,\nngày vui đang ở phía trước."
+    },
+    {
+      "id": "vi_health_001",
+      "category": "health",
+      "text": "[{name} ơi, ]an lành!\nGiữ sức khỏe nhé,\năn ngon, ngủ đủ là quý nhất."
+    },
+    {
+      "id": "vi_health_002",
+      "category": "health",
+      "text": "Chào[ {name}]!\nNhớ uống đủ nước\ncho một ngày khỏe khoắn."
+    },
+    {
+      "id": "vi_health_003",
+      "category": "health",
+      "text": "Chúc[ {name}]\nđi bộ một chút thật vui,\ngió mát, chân nhẹ nhàng."
+    },
+    {
+      "id": "vi_health_004",
+      "category": "health",
+      "text": "Ngủ ngon[, {name}].\nNgủ sớm nhé, giấc ngủ ngon\nlà món quà cho cơ thể."
+    },
+    {
+      "id": "vi_health_005",
+      "category": "health",
+      "text": "Kính chúc[ {name}]\nluôn khỏe mạnh\nvà dẻo dai mỗi ngày."
+    },
+    {
+      "id": "vi_health_006",
+      "category": "health",
+      "text": "[{name} ơi, ]chào!\nĂn uống điều độ, nhiều rau,\nnhiều trái cây nhé."
+    },
+    {
+      "id": "vi_health_007",
+      "category": "health",
+      "text": "Bình an[, {name}].\nNghỉ tay chút nhé, đứng dậy\nvươn vai, đi lại vài bước."
+    },
+    {
+      "id": "vi_health_008",
+      "category": "health",
+      "text": "Chúc[ {name}]\ngiữ gìn sức khỏe thật tốt.\nSức khỏe là vàng."
+    },
+    {
+      "id": "vi_health_009",
+      "category": "health",
+      "text": "Mến chúc[ {name}]\nmột ngày khỏe khoắn.\nRa nắng sớm một chút nhé."
+    },
+    {
+      "id": "vi_health_010",
+      "category": "health",
+      "text": "[{name} ơi, ]nhớ nhé!\nĂn cơm đúng giờ,\nđừng bỏ bữa vì bận."
+    },
+    {
+      "id": "vi_health_011",
+      "category": "health",
+      "text": "Chúc[ {name}]\nngày nào cũng ăn ngon,\nngủ yên."
+    },
+    {
+      "id": "vi_health_012",
+      "category": "health",
+      "text": "Kính chúc[ {name}]\nsống thong thả, bớt lo nghĩ\ncho lòng nhẹ nhàng."
+    },
+    {
+      "id": "vi_health_013",
+      "category": "health",
+      "text": "[{name} ơi, ]vui nhé!\nVận động nhẹ nhàng,\nđi bộ, tập thở mỗi ngày."
+    },
+    {
+      "id": "vi_health_014",
+      "category": "health",
+      "text": "Sáng vui[, {name}].\nUống ly nước ấm,\nbắt đầu ngày mới nhẹ nhàng."
+    },
+    {
+      "id": "vi_health_015",
+      "category": "health",
+      "text": "Ngủ ngon[, {name}]!\nĐừng thức khuya nhé,\nngủ đủ giấc cho khỏe."
+    },
+    {
+      "id": "vi_health_016",
+      "category": "health",
+      "text": "Chào[ {name}]!\nĂn thêm rau nhé,\nbữa nào cũng có chút màu xanh."
+    },
+    {
+      "id": "vi_health_017",
+      "category": "health",
+      "text": "Mến chúc[ {name}]\nmỗi ngày khỏe khoắn.\nKhỏe là vui nhất."
+    },
+    {
+      "id": "vi_health_018",
+      "category": "health",
+      "text": "Chúc[ {name}]\nkhỏe mạnh, lòng thoải mái,\nngày nào cũng vui."
+    },
+    {
+      "id": "vi_health_019",
+      "category": "health",
+      "text": "[{name} ơi, ]cố lên!\nTập thể dục chút nhé,\nvài động tác nhỏ thôi."
+    },
+    {
+      "id": "vi_health_020",
+      "category": "health",
+      "text": "Bình an[, {name}].\nGiữ ấm nhé,\nngười ấm, lòng vui."
+    },
+    {
+      "id": "vi_blessing_001",
+      "category": "blessing",
+      "text": "Chúc[ {name}]\nbình an\nmỗi ngày, mỗi giờ."
+    },
+    {
+      "id": "vi_blessing_002",
+      "category": "blessing",
+      "text": "Bình an[, {name}].\nMong mọi điều tốt đẹp\nluôn đến với gia đình."
+    },
+    {
+      "id": "vi_blessing_003",
+      "category": "blessing",
+      "text": "Kính chúc[ {name}]\nphúc lành đầy nhà,\ncả nhà luôn yên vui."
+    },
+    {
+      "id": "vi_blessing_004",
+      "category": "blessing",
+      "text": "Chúc[ {name}]\nluôn được bình an,\nhạnh phúc và đủ đầy."
+    },
+    {
+      "id": "vi_blessing_005",
+      "category": "blessing",
+      "text": "Mến chúc[ {name}]\nmọi điều tốt lành, như ý\ntrong từng ngày."
+    },
+    {
+      "id": "vi_blessing_006",
+      "category": "blessing",
+      "text": "[{name} ơi, ]an lành!\nMong cuộc sống\nluôn êm ả, nhẹ nhàng."
+    },
+    {
+      "id": "vi_blessing_007",
+      "category": "blessing",
+      "text": "Kính chúc[ {name}]\nnhiều phúc lành\nvà luôn hạnh phúc."
+    },
+    {
+      "id": "vi_blessing_008",
+      "category": "blessing",
+      "text": "Chúc[ {name}]\nmỗi ngày đều tràn đầy\nbình yên và yêu thương."
+    },
+    {
+      "id": "vi_blessing_009",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "[{name} ơi, ]bình an!\nNguyện Chúa luôn ở bên\nvà ban ơn lành mỗi ngày."
+    },
+    {
+      "id": "vi_blessing_010",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "Kính chúc[ {name}]\nbình an của Chúa\ntràn ngập ngày hôm nay."
+    },
+    {
+      "id": "vi_blessing_011",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "Chúc[ {name}]\nluôn được Chúa gìn giữ\ntrong mỗi bước đi."
+    },
+    {
+      "id": "vi_blessing_012",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "Kính chúc[ {name}]\nthân tâm an lạc.\nA Di Đà Phật."
+    },
+    {
+      "id": "vi_blessing_013",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "Chúc[ {name}]\nđược Phật gia hộ,\nmọi sự cát tường."
+    },
+    {
+      "id": "vi_blessing_014",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "Mến chúc[ {name}]\ntâm an là phúc.\nNguyện Phật pháp soi đường."
+    },
+    {
+      "id": "vi_blessing_015",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "Kính chúc[ {name}]\nđược thần linh ban phúc,\ngia đình bình an, thịnh vượng."
+    },
+    {
+      "id": "vi_blessing_016",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "Namaste[, {name}].\nNguyện ánh sáng thiêng liêng\nsoi sáng mỗi ngày."
+    },
+    {
+      "id": "vi_blessing_017",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "Chúc[ {name}]\nOm Shanti, nguyện các vị thần\nche chở và ban bình an."
+    },
+    {
+      "id": "vi_blessing_018",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "Kính chào[ {name}].\nAssalamu alaikum,\nnguyện Allah ban bình an."
+    },
+    {
+      "id": "vi_blessing_019",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "Kính chúc[ {name}]\nđược Allah gìn giữ,\nmột ngày đầy ơn phước."
+    },
+    {
+      "id": "vi_blessing_020",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "Mến chúc[ {name}]\nmột ngày mới an lành.\nAlhamdulillah, tạ ơn Allah."
     }
   ]
 }

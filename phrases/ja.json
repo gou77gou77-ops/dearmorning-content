@@ -5,32 +5,452 @@
     {
       "id": "ja_morning_001",
       "category": "morning",
-      "text": "[{name}、]おはようございます。\n今日も笑顔の一日になりますように。"
+      "text": "[{name}、]おはようございます\n今日も笑顔の一日に\nなりますように。"
     },
     {
       "id": "ja_morning_002",
       "category": "morning",
-      "text": "[{name}、]おはようございます。\nよく眠れましたか。"
+      "text": "[{name}、]おはようございます\nよく眠れましたか？\n今日もよい一日を。"
     },
     {
       "id": "ja_morning_003",
       "category": "morning",
-      "text": "[{name}、]おはようございます。\n朝の光が気持ちいいですね。"
+      "text": "[{name}、]おはようございます\n朝の光が\n気持ちいいですね。"
     },
     {
       "id": "ja_morning_004",
       "category": "morning",
-      "text": "[{name}、]おはようございます。\n今日もゆったりいきましょう。"
+      "text": "[{name}、]おはようございます\n今日もゆったり\nいきましょう。"
+    },
+    {
+      "id": "ja_morning_005",
+      "category": "morning",
+      "text": "[{name}、]新しい朝ですね\n今日がすてきな一日に\nなりますように。"
+    },
+    {
+      "id": "ja_morning_006",
+      "category": "morning",
+      "text": "[{name}、]よい朝ですね\n窓を開けて\n深呼吸してみませんか？"
+    },
+    {
+      "id": "ja_morning_007",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n温かいお茶でも飲んで\nのんびり始めましょう。"
+    },
+    {
+      "id": "ja_morning_008",
+      "category": "morning",
+      "text": "[{name}、]今日もいい朝です\nあなたのことを\n思い出しています。"
+    },
+    {
+      "id": "ja_morning_009",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日もお元気で\nお過ごしくださいね。"
+    },
+    {
+      "id": "ja_morning_010",
+      "category": "morning",
+      "text": "[{name}、]朝のごあいさつです\n今日も一日\n笑顔でいられますように。"
+    },
+    {
+      "id": "ja_morning_011",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n鳥の声が聞こえる\nさわやかな朝です。"
+    },
+    {
+      "id": "ja_morning_012",
+      "category": "morning",
+      "text": "[{name}、]気持ちのいい朝です\n今日もよいことが\nありますように。"
+    },
+    {
+      "id": "ja_morning_013",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n朝ごはんは\nもう食べましたか？"
+    },
+    {
+      "id": "ja_morning_014",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日もあなたらしく\n過ごせますように。"
+    },
+    {
+      "id": "ja_morning_015",
+      "category": "morning",
+      "text": "[{name}、]さわやかな朝です\n今日も一日\nよろしくお願いします。"
+    },
+    {
+      "id": "ja_morning_016",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n空がきれいな朝です。\nよい一日を。"
+    },
+    {
+      "id": "ja_morning_017",
+      "category": "morning",
+      "text": "[{name}、]朝が来ましたね\n今日も元気に\nまいりましょう。"
+    },
+    {
+      "id": "ja_morning_018",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n無理をせず\n自分のペースでどうぞ。"
+    },
+    {
+      "id": "ja_morning_019",
+      "category": "morning",
+      "text": "[{name}、]今日も朝が来ました\nあなたと同じ空の下で\n一日を始めます。"
+    },
+    {
+      "id": "ja_morning_020",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n小さな幸せが\nたくさん見つかりますように。"
+    },
+    {
+      "id": "ja_morning_021",
+      "category": "morning",
+      "text": "[{name}、]よく眠れましたか？\n今日もすこやかな\n一日になりますように。"
+    },
+    {
+      "id": "ja_morning_022",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n朝日のように明るい\n一日になりますように。"
+    },
+    {
+      "id": "ja_morning_023",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日も一緒に\nがんばりましょうね。"
+    },
+    {
+      "id": "ja_morning_024",
+      "category": "morning",
+      "text": "[{name}、]すがすがしい朝です\n今日もいい日に\nしましょうね。"
+    },
+    {
+      "id": "ja_morning_025",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日も心おだやかに\n過ごせますように。"
+    },
+    {
+      "id": "ja_morning_026",
+      "category": "morning",
+      "text": "[{name}、]朝のひととき\nコーヒーの香りで\nほっとしませんか？"
+    },
+    {
+      "id": "ja_morning_027",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日はどんな一日に\nなるでしょうね。"
+    },
+    {
+      "id": "ja_morning_028",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n遠くからですが\n元気をお届けします。"
+    },
+    {
+      "id": "ja_morning_029",
+      "category": "morning",
+      "text": "[{name}、]今日もよい朝ですね\n笑顔で一日を\n始めましょう。"
+    },
+    {
+      "id": "ja_morning_030",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日もあなたに\n笑顔が届きますように。"
+    },
+    {
+      "id": "ja_morning_031",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\nゆっくり起きて\n朝の時間を楽しんでくださいね。"
+    },
+    {
+      "id": "ja_morning_032",
+      "category": "morning",
+      "text": "[{name}、]新しい一日です\n今日も素敵な出会いが\nありますように。"
+    },
+    {
+      "id": "ja_morning_033",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日も一日\n穏やかでありますように。"
+    },
+    {
+      "id": "ja_morning_034",
+      "category": "morning",
+      "text": "[{name}、]朝の光とともに\n元気をお送りします。\nよい一日を。"
+    },
+    {
+      "id": "ja_morning_035",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日も体を大切に\n過ごしてくださいね。"
+    },
+    {
+      "id": "ja_morning_036",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日の空は\nどんな色ですか？"
+    },
+    {
+      "id": "ja_morning_037",
+      "category": "morning",
+      "text": "[{name}、]晴れやかな朝です\n今日も明るい気持ちで\n過ごしましょう。"
+    },
+    {
+      "id": "ja_morning_038",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日一日が\n実りある日になりますように。"
+    },
+    {
+      "id": "ja_morning_039",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\nあなたの笑顔を\n思い浮かべています。"
+    },
+    {
+      "id": "ja_morning_040",
+      "category": "morning",
+      "text": "[{name}、]いい朝ですね\n今日はきっと\nいい日になりますよ。"
+    },
+    {
+      "id": "ja_morning_041",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日もほっとする時間が\nありますように。"
+    },
+    {
+      "id": "ja_morning_042",
+      "category": "morning",
+      "text": "[{name}、]朝ですよ\n今日も元気に\nいってらっしゃい。"
+    },
+    {
+      "id": "ja_morning_043",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n朝の散歩は\nいかがですか？"
+    },
+    {
+      "id": "ja_morning_044",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日も家族みんなが\n元気でありますように。"
+    },
+    {
+      "id": "ja_morning_045",
+      "category": "morning",
+      "text": "[{name}、]気持ちよく\n目覚められましたか？\nよい一日をお過ごしください。"
+    },
+    {
+      "id": "ja_morning_046",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日もやさしい時間が\n流れますように。"
+    },
+    {
+      "id": "ja_morning_047",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n一日の始まりに\nごあいさつを送ります。"
+    },
+    {
+      "id": "ja_morning_048",
+      "category": "morning",
+      "text": "[{name}、]朝の空気が\nおいしいですね。\n今日もよい一日を。"
+    },
+    {
+      "id": "ja_morning_049",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日もにこにこ\n過ごしましょうね。"
+    },
+    {
+      "id": "ja_morning_050",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日がいい日になるよう\n願っています。"
+    },
+    {
+      "id": "ja_morning_051",
+      "category": "morning",
+      "text": "[{name}、]新しい朝に\nありがとう。\n今日もよろしくお願いします。"
+    },
+    {
+      "id": "ja_morning_052",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\nお日さまが\n笑っているような朝です。"
+    },
+    {
+      "id": "ja_morning_053",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日はどこかへ\nお出かけですか？"
+    },
+    {
+      "id": "ja_morning_054",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n慌てずゆっくり\n一日を始めましょう。"
+    },
+    {
+      "id": "ja_morning_055",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日もあなたの毎日が\n幸せでありますように。"
+    },
+    {
+      "id": "ja_morning_056",
+      "category": "morning",
+      "text": "[{name}、]朝のあいさつを\n今日も元気に\n届けます。"
+    },
+    {
+      "id": "ja_morning_057",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日も良い知らせが\n届きますように。"
+    },
+    {
+      "id": "ja_morning_058",
+      "category": "morning",
+      "text": "[{name}、]目覚めの朝に\n心をこめて\nおはようございます。"
+    },
+    {
+      "id": "ja_morning_059",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日も一日\nあなたらしく輝いてくださいね。"
+    },
+    {
+      "id": "ja_morning_060",
+      "category": "morning",
+      "text": "[{name}、]おはようございます\n今日は会えなくても\n心はそばにいます。"
     },
     {
       "id": "ja_evening_001",
       "category": "evening",
-      "text": "[{name}、]今日もお疲れさまでした。\nゆっくり休んでくださいね。"
+      "text": "[{name}、]お疲れさまでした\n今日も一日\nゆっくり休んでくださいね。"
     },
     {
       "id": "ja_evening_002",
       "category": "evening",
-      "text": "[{name}、]おやすみなさい。\nまた明日お話ししましょう。"
+      "text": "[{name}、]おやすみなさい\nまた明日\nお話ししましょう。"
+    },
+    {
+      "id": "ja_evening_003",
+      "category": "evening",
+      "text": "[{name}、]こんばんは\n今日はどんな一日\nでしたか？"
+    },
+    {
+      "id": "ja_evening_004",
+      "category": "evening",
+      "text": "[{name}、]お疲れさまでした\n温かいお風呂で\n疲れを取ってくださいね。"
+    },
+    {
+      "id": "ja_evening_005",
+      "category": "evening",
+      "text": "[{name}、]こんばんは\n今夜はぐっすり\n眠れますように。"
+    },
+    {
+      "id": "ja_evening_006",
+      "category": "evening",
+      "text": "[{name}、]おやすみなさい\nよい夢を\n見てくださいね。"
+    },
+    {
+      "id": "ja_evening_007",
+      "category": "evening",
+      "text": "[{name}、]こんばんは\n今日も一日\nよくがんばりましたね。"
+    },
+    {
+      "id": "ja_evening_008",
+      "category": "evening",
+      "text": "[{name}、]静かな夜ですね\n今日もありがとう\nございました。"
+    },
+    {
+      "id": "ja_evening_009",
+      "category": "evening",
+      "text": "[{name}、]こんばんは\n月がきれいな夜です。\nゆっくりお休みください。"
+    },
+    {
+      "id": "ja_evening_010",
+      "category": "evening",
+      "text": "[{name}、]おやすみなさい\n明日もよい日に\nなりますように。"
+    },
+    {
+      "id": "ja_evening_011",
+      "category": "evening",
+      "text": "[{name}、]お疲れさまでした\n今夜は早めに\n休みましょうね。"
+    },
+    {
+      "id": "ja_evening_012",
+      "category": "evening",
+      "text": "[{name}、]こんばんは\n夕ごはんは\n何を食べましたか？"
+    },
+    {
+      "id": "ja_evening_013",
+      "category": "evening",
+      "text": "[{name}、]一日の終わりに\nありがとうを\n伝えたくて。"
+    },
+    {
+      "id": "ja_evening_014",
+      "category": "evening",
+      "text": "[{name}、]こんばんは\n星を見上げて\nほっとひと息つきませんか？"
+    },
+    {
+      "id": "ja_evening_015",
+      "category": "evening",
+      "text": "[{name}、]おやすみなさい\n今夜もやすらかに\n眠れますように。"
+    },
+    {
+      "id": "ja_evening_016",
+      "category": "evening",
+      "text": "[{name}、]今日もお疲れさま\nゆったりとした\n夜をお過ごしください。"
+    },
+    {
+      "id": "ja_evening_017",
+      "category": "evening",
+      "text": "[{name}、]こんばんは\n明日も元気で\n会いましょうね。"
+    },
+    {
+      "id": "ja_evening_018",
+      "category": "evening",
+      "text": "[{name}、]おだやかな夜を\n心から\nお祈りしています。"
+    },
+    {
+      "id": "ja_evening_019",
+      "category": "evening",
+      "text": "[{name}、]こんばんは\n今日のいいことを\n思い出してみませんか？"
+    },
+    {
+      "id": "ja_evening_020",
+      "category": "evening",
+      "text": "[{name}、]おやすみなさい\n心配ごとは置いて\nゆっくり眠ってくださいね。"
+    },
+    {
+      "id": "ja_evening_021",
+      "category": "evening",
+      "text": "[{name}、]夜になりましたね\n温かくして\nお休みください。"
+    },
+    {
+      "id": "ja_evening_022",
+      "category": "evening",
+      "text": "[{name}、]こんばんは\n今日も一日\n無事に過ごせてよかったです。"
+    },
+    {
+      "id": "ja_evening_023",
+      "category": "evening",
+      "text": "[{name}、]おやすみなさい\n明日の朝\nまた元気にあいさつしましょう。"
+    },
+    {
+      "id": "ja_evening_024",
+      "category": "evening",
+      "text": "[{name}、]こんばんは\n好きな音楽でも聴いて\nくつろいでくださいね。"
+    },
+    {
+      "id": "ja_evening_025",
+      "category": "evening",
+      "text": "[{name}、]ゆっくり休んで\n明日に備えて\nくださいね。"
+    },
+    {
+      "id": "ja_evening_026",
+      "category": "evening",
+      "text": "[{name}、]こんばんは\n遠くからおやすみを\n届けます。"
+    },
+    {
+      "id": "ja_evening_027",
+      "category": "evening",
+      "text": "[{name}、]お疲れさまでした\nがんばったあなたに\n拍手を送ります。"
+    },
+    {
+      "id": "ja_evening_028",
+      "category": "evening",
+      "text": "[{name}、]おやすみなさい\n今日も一日\nありがとうございました。"
+    },
+    {
+      "id": "ja_evening_029",
+      "category": "evening",
+      "text": "[{name}、]こんばんは\n家族そろって\n楽しい夜をお過ごしください。"
+    },
+    {
+      "id": "ja_evening_030",
+      "category": "evening",
+      "text": "[{name}、]静かな夜に\nあなたの幸せを\n願っています。"
     },
     {
       "id": "ja_weekday_001",
@@ -38,32 +458,281 @@
       "weekdays": [
         1
       ],
-      "text": "[{name}、]おはようございます。\n新しい一週間、無理せずいきましょう。"
+      "text": "[{name}、]月曜日の朝です\n今週も元気に\nまいりましょう。"
     },
     {
       "id": "ja_weekday_002",
       "category": "weekday",
       "weekdays": [
-        5
+        1
       ],
-      "text": "[{name}、]金曜日ですね。\n一週間お疲れさまでした。"
+      "text": "[{name}、]おはようございます\n新しい一週間の始まり。\nよい週になりますように。"
     },
     {
       "id": "ja_weekday_003",
       "category": "weekday",
       "weekdays": [
-        6,
-        7
+        1
       ],
-      "text": "[{name}、]楽しい週末を。\nのんびり過ごしてくださいね。"
+      "text": "[{name}、]月曜日ですね\n今週も無理せず\n少しずつ進みましょう。"
     },
     {
       "id": "ja_weekday_004",
       "category": "weekday",
       "weekdays": [
+        1
+      ],
+      "text": "[{name}、]おはようございます\n週の始まりも\n笑顔でいきましょう。"
+    },
+    {
+      "id": "ja_weekday_005",
+      "category": "weekday",
+      "weekdays": [
+        1
+      ],
+      "text": "[{name}、]今週もよろしく\nお願いします。\nすてきな一週間を。"
+    },
+    {
+      "id": "ja_weekday_006",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}、]火曜日の朝です\n今日も一歩ずつ\n進みましょうね。"
+    },
+    {
+      "id": "ja_weekday_007",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}、]おはようございます\n火曜日も\n元気にお過ごしください。"
+    },
+    {
+      "id": "ja_weekday_008",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}、]火曜日ですね\n調子はいかがですか？\n今日もよい一日を。"
+    },
+    {
+      "id": "ja_weekday_009",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}、]おはようございます\n火曜日の今日も\nよいことがありますように。"
+    },
+    {
+      "id": "ja_weekday_010",
+      "category": "weekday",
+      "weekdays": [
+        2
+      ],
+      "text": "[{name}、]火曜日です\n今日も明るく\nがんばりましょう！"
+    },
+    {
+      "id": "ja_weekday_011",
+      "category": "weekday",
+      "weekdays": [
         3
       ],
-      "text": "[{name}、]水曜日ですね。\n週の半分まで来ました。あと少しです。"
+      "text": "[{name}、]水曜日の朝です\n週の真ん中です。\nひと息つきながらいきましょう。"
+    },
+    {
+      "id": "ja_weekday_012",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}、]おはようございます\n今日は水曜日。\n折り返しですね。"
+    },
+    {
+      "id": "ja_weekday_013",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}、]水曜日ですね\n疲れが出るころです。\n体を休めてくださいね。"
+    },
+    {
+      "id": "ja_weekday_014",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}、]おはようございます\n水曜日も\n穏やかに過ごせますように。"
+    },
+    {
+      "id": "ja_weekday_015",
+      "category": "weekday",
+      "weekdays": [
+        3
+      ],
+      "text": "[{name}、]週の半ばの水曜日\n今日も一日\n楽しく過ごしましょう。"
+    },
+    {
+      "id": "ja_weekday_016",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}、]木曜日の朝です\n週末まで\nあと少しですね。"
+    },
+    {
+      "id": "ja_weekday_017",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}、]おはようございます\n木曜日の今日も\n元気にいきましょう。"
+    },
+    {
+      "id": "ja_weekday_018",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}、]木曜日ですね\n疲れたら\n少し休んでくださいね。"
+    },
+    {
+      "id": "ja_weekday_019",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}、]おはようございます\n木曜日も\nあなたらしく過ごせますように。"
+    },
+    {
+      "id": "ja_weekday_020",
+      "category": "weekday",
+      "weekdays": [
+        4
+      ],
+      "text": "[{name}、]今日は木曜日\nもうひとがんばり\n応援しています。"
+    },
+    {
+      "id": "ja_weekday_021",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}、]金曜日の朝です\n今週もよく\nがんばりましたね。"
+    },
+    {
+      "id": "ja_weekday_022",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}、]おはようございます\n今日は金曜日。\n週末が楽しみですね。"
+    },
+    {
+      "id": "ja_weekday_023",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}、]金曜日ですね\n今週もお疲れさまでした。"
+    },
+    {
+      "id": "ja_weekday_024",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}、]おはようございます\n金曜日の今日も\n笑顔で過ごしましょう。"
+    },
+    {
+      "id": "ja_weekday_025",
+      "category": "weekday",
+      "weekdays": [
+        5
+      ],
+      "text": "[{name}、]花の金曜日です\n週末の予定は\nありますか？"
+    },
+    {
+      "id": "ja_weekday_026",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name}、]土曜日の朝です\n今日はのんびり\n過ごしてくださいね。"
+    },
+    {
+      "id": "ja_weekday_027",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name}、]おはようございます\n土曜日ですね。\nゆっくり休めますように。"
+    },
+    {
+      "id": "ja_weekday_028",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name}、]土曜日ですね\n好きなことをして\n楽しい一日を。"
+    },
+    {
+      "id": "ja_weekday_029",
+      "category": "weekday",
+      "weekdays": [
+        6
+      ],
+      "text": "[{name}、]おはようございます\nすてきな土曜日を\nお過ごしください。"
+    },
+    {
+      "id": "ja_weekday_030",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name}、]日曜日の朝です\n今日はゆっくり\n朝寝坊もいいですね。"
+    },
+    {
+      "id": "ja_weekday_031",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name}、]おはようございます\n日曜日も\n心やすらかに過ごせますように。"
+    },
+    {
+      "id": "ja_weekday_032",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name}、]日曜日ですね\n家族と楽しい時間を\nお過ごしください。"
+    },
+    {
+      "id": "ja_weekday_033",
+      "category": "weekday",
+      "weekdays": [
+        7
+      ],
+      "text": "[{name}、]おはようございます\n穏やかな日曜日に\nなりますように。"
+    },
+    {
+      "id": "ja_weekday_034",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "[{name}、]週末ですね\nゆっくり体を休めて\nくださいね。"
+    },
+    {
+      "id": "ja_weekday_035",
+      "category": "weekday",
+      "weekdays": [
+        6,
+        7
+      ],
+      "text": "[{name}、]楽しい週末を\n今週もお疲れさまでした。\nまた来週も元気で。"
     },
     {
       "id": "ja_season_001",
@@ -71,80 +740,1108 @@
       "seasons": [
         "spring"
       ],
-      "text": "[{name}、]桜の季節になりましたね。\n穏やかな春の一日を。"
+      "text": "[{name}、]春ですね\n桜の便りが\n届くころになりました。"
     },
     {
       "id": "ja_season_002",
       "category": "season",
       "seasons": [
-        "summer"
+        "spring"
       ],
-      "text": "[{name}、]暑い日が続きますね。\n涼しくしてお過ごしください。"
+      "text": "[{name}、]おはようございます\n春の風が\n気持ちいいですね。"
     },
     {
       "id": "ja_season_003",
       "category": "season",
       "seasons": [
-        "autumn"
+        "spring"
       ],
-      "text": "[{name}、]秋晴れの気持ちいい朝です。\n実りの秋を楽しみましょう。"
+      "text": "[{name}、]ぽかぽか陽気ですね\n春のお散歩は\nいかがですか？"
     },
     {
       "id": "ja_season_004",
       "category": "season",
       "seasons": [
+        "spring"
+      ],
+      "text": "[{name}、]春が来ました\n花の香りとともに\n元気をお届けします。"
+    },
+    {
+      "id": "ja_season_005",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}、]おはようございます\n桜がきれいな\n季節になりましたね。"
+    },
+    {
+      "id": "ja_season_006",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}、]春の朝です\n新しいことを\n始めたくなりますね。"
+    },
+    {
+      "id": "ja_season_007",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}、]やさしい春の日に\n心も軽やかに\n過ごせますように。"
+    },
+    {
+      "id": "ja_season_008",
+      "category": "season",
+      "seasons": [
+        "spring"
+      ],
+      "text": "[{name}、]おはようございます\n春の日差しのように\nあたたかい一日を。"
+    },
+    {
+      "id": "ja_season_009",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}、]夏ですね\n暑い日が続きます。\n水分をとってくださいね。"
+    },
+    {
+      "id": "ja_season_010",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}、]おはようございます\n青い空が\nまぶしい季節ですね。"
+    },
+    {
+      "id": "ja_season_011",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}、]暑い日が続きますね\n無理をせず\n涼しくお過ごしください。"
+    },
+    {
+      "id": "ja_season_012",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}、]夏の朝です\n朝のうちに\n涼しい風を感じましょう。"
+    },
+    {
+      "id": "ja_season_013",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}、]おはようございます\n夏の太陽のように\n元気な一日を。"
+    },
+    {
+      "id": "ja_season_014",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}、]夏本番ですね\n冷たい麦茶で\nひと休みしませんか？"
+    },
+    {
+      "id": "ja_season_015",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}、]夏空の下から\n元気をお送りします。\n夏バテにご注意を。"
+    },
+    {
+      "id": "ja_season_016",
+      "category": "season",
+      "seasons": [
+        "summer"
+      ],
+      "text": "[{name}、]おはようございます\n蝉の声が聞こえる\n夏の朝です。"
+    },
+    {
+      "id": "ja_season_017",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}、]秋ですね\n紅葉がきれいな\n季節になりました。"
+    },
+    {
+      "id": "ja_season_018",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}、]おはようございます\n秋の風が\n心地よいですね。"
+    },
+    {
+      "id": "ja_season_019",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}、]実りの秋です\nおいしいものを\nたくさん食べてくださいね。"
+    },
+    {
+      "id": "ja_season_020",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}、]秋の朝です\n空が高くて\n気持ちがいいですね。"
+    },
+    {
+      "id": "ja_season_021",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}、]秋の夜長です\n好きな本を読んで\nゆっくりお過ごしください。"
+    },
+    {
+      "id": "ja_season_022",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}、]おはようございます\n朝晩が涼しく\nなってきましたね。"
+    },
+    {
+      "id": "ja_season_023",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}、]色づく木々に\n心がなごみますね。\nすてきな秋の日を。"
+    },
+    {
+      "id": "ja_season_024",
+      "category": "season",
+      "seasons": [
+        "autumn"
+      ],
+      "text": "[{name}、]おはようございます\n秋晴れの空のように\nすっきりした一日を。"
+    },
+    {
+      "id": "ja_season_025",
+      "category": "season",
+      "seasons": [
         "winter"
       ],
-      "text": "[{name}、]寒い朝ですね。\n暖かくしてお過ごしください。"
+      "text": "[{name}、]冬ですね\n寒い日が続きます。\n温かくしてくださいね。"
+    },
+    {
+      "id": "ja_season_026",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}、]おはようございます\n寒い朝ですね。\n風邪をひかないように。"
+    },
+    {
+      "id": "ja_season_027",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}、]雪の朝です\n足もとに気をつけて\nお出かけください。"
+    },
+    {
+      "id": "ja_season_028",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}、]おはようございます\n温かいお茶で\n体を温めてくださいね。"
+    },
+    {
+      "id": "ja_season_029",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}、]冬の朝です\n布団から出るのが\nつらいですね。"
+    },
+    {
+      "id": "ja_season_030",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}、]寒さに負けず\n今日も元気に\n過ごしましょう。"
+    },
+    {
+      "id": "ja_season_031",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}、]おはようございます\n冬の澄んだ空気が\n気持ちいいですね。"
+    },
+    {
+      "id": "ja_season_032",
+      "category": "season",
+      "seasons": [
+        "winter"
+      ],
+      "text": "[{name}、]冬の日だまりで\nほっとひと息\nつきませんか？"
+    },
+    {
+      "id": "ja_season_033",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}、]おはようございます\n今日も日差しが\n強いですね。"
+    },
+    {
+      "id": "ja_season_034",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}、]雨季になりましたね\nスコールのあとは\n涼しくて気持ちいいですね。"
+    },
+    {
+      "id": "ja_season_035",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}、]乾季の青空です\n今日も水分を\nこまめにとってくださいね。"
+    },
+    {
+      "id": "ja_season_036",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}、]おはようございます\n強い日差しに\n気をつけてお出かけください。"
+    },
+    {
+      "id": "ja_season_037",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}、]スコールが\n来そうな空です。\n傘をお忘れなく。"
+    },
+    {
+      "id": "ja_season_038",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}、]暑い国の朝です\n朝の涼しいうちに\n用事をすませましょう。"
+    },
+    {
+      "id": "ja_season_039",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}、]雨の季節ですね\n足もとに気をつけて\nお過ごしください。"
+    },
+    {
+      "id": "ja_season_040",
+      "category": "season",
+      "seasons": [
+        "tropical"
+      ],
+      "text": "[{name}、]おはようございます\n南国の花が\nきれいに咲いていますね。"
     },
     {
       "id": "ja_holiday_001",
       "category": "holiday",
       "holiday": "new_year",
-      "text": "[{name}、]あけましておめでとうございます。\n今年もよろしくお願いします。"
-    },
-    {
-      "id": "ja_birthday_001",
-      "category": "birthday",
-      "text": "[{name}、]お誕生日おめでとうございます。\n素敵な一年になりますように。"
-    },
-    {
-      "id": "ja_thanks_001",
-      "category": "thanks",
-      "text": "[{name}、]いつもありがとうございます。\n本当に感謝しています。"
-    },
-    {
-      "id": "ja_cheer_001",
-      "category": "cheer",
-      "text": "[{name}、]無理しないでくださいね。\nいつも応援しています。"
-    },
-    {
-      "id": "ja_health_001",
-      "category": "health",
-      "text": "[{name}、]お水をこまめに飲んで\n少し散歩してみませんか。"
-    },
-    {
-      "id": "ja_blessing_001",
-      "category": "blessing",
-      "text": "[{name}、]今日一日が\nおだやかで良い日になりますように。"
+      "timing": "from_day",
+      "text": "[{name}、]あけまして\nおめでとうございます。\n今年もよろしくお願いします。"
     },
     {
       "id": "ja_holiday_002",
       "category": "holiday",
       "holiday": "new_year",
-      "text": "[{name}、]新年おめでとうございます。\n健康で笑顔あふれる一年になりますように。"
+      "timing": "from_day",
+      "text": "[{name}、]謹賀新年\n旧年中はお世話になりました。\n本年もよろしくお願いします。"
     },
     {
       "id": "ja_holiday_003",
       "category": "holiday",
-      "holiday": "christmas",
-      "text": "[{name}、]メリークリスマス！\n温かく楽しいひとときを。"
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "[{name}、]新年おめでとう\nございます。\n今年も笑顔あふれる一年に。"
     },
     {
       "id": "ja_holiday_004",
       "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "[{name}、]あけまして\nおめでとうございます。\n幸多き一年になりますように。"
+    },
+    {
+      "id": "ja_holiday_005",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "[{name}、]新春のお慶びを\n申し上げます。\n本年もどうぞよろしく。"
+    },
+    {
+      "id": "ja_holiday_006",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "[{name}、]謹賀新年\n健やかで穏やかな\n一年になりますように。"
+    },
+    {
+      "id": "ja_holiday_007",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "[{name}、]あけまして\nおめでとうございます。\n今年もたくさん会いましょうね。"
+    },
+    {
+      "id": "ja_holiday_008",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "[{name}、]新年あけまして\nおめでとうございます。\n良いお正月をお過ごしください。"
+    },
+    {
+      "id": "ja_holiday_009",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "[{name}、]初春のお喜びを\n申し上げます。\n今年もよろしくお願いします。"
+    },
+    {
+      "id": "ja_holiday_010",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "[{name}、]新年を迎えました\n今年も家族みんなが\n元気でありますように。"
+    },
+    {
+      "id": "ja_holiday_011",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}、]今年もお世話に\nなりました。\n良いお年をお迎えください。"
+    },
+    {
+      "id": "ja_holiday_012",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}、]良いお年を\n一年間ありがとう\nございました。"
+    },
+    {
+      "id": "ja_holiday_013",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}、]大晦日ですね\n今年も一年ありがとう\nございました。"
+    },
+    {
+      "id": "ja_holiday_014",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}、]今年も一年\n本当にお世話になりました。\n良いお年を。"
+    },
+    {
+      "id": "ja_holiday_015",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}、]新しい年が\n幸せいっぱいの一年に\nなりますように。"
+    },
+    {
+      "id": "ja_holiday_016",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}、]新しい年も\nどうぞよろしく\nお願いします。"
+    },
+    {
+      "id": "ja_holiday_017",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}、]新しい一年が\n健やかで笑顔あふれる\n年になりますように。"
+    },
+    {
+      "id": "ja_holiday_018",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}、]新しい年に\nあなたの幸せを\n心から願っています。"
+    },
+    {
+      "id": "ja_holiday_019",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "before_day",
+      "text": "[{name}、]来年もどうぞ\nよろしくお願いします。\n良いお年を。"
+    },
+    {
+      "id": "ja_holiday_020",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}、]新しい年が\n実り多き一年に\nなりますように。"
+    },
+    {
+      "id": "ja_holiday_021",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}、]新しい年も\n家族みんなで\n仲よく過ごしましょう。"
+    },
+    {
+      "id": "ja_holiday_022",
+      "category": "holiday",
+      "holiday": "new_year",
+      "timing": "from_day",
+      "text": "[{name}、]新しい年の\n初日の出のように\n明るい一年を。"
+    },
+    {
+      "id": "ja_holiday_023",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}、]お正月は\nゆっくり休んで\nくださいね。"
+    },
+    {
+      "id": "ja_holiday_024",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}、]新しい年に\nたくさんの幸せが\n訪れますように。"
+    },
+    {
+      "id": "ja_holiday_025",
+      "category": "holiday",
+      "holiday": "new_year",
+      "text": "[{name}、]新しい年も\n健康で楽しい毎日を\n過ごせますように。"
+    },
+    {
+      "id": "ja_holiday_026",
+      "category": "holiday",
       "holiday": "christmas",
-      "text": "[{name}、]素敵なクリスマスを。\n大切な人と笑顔あふれる一日に。"
+      "text": "[{name}、]メリークリスマス\n心あたたまる\nすてきな夜を。"
+    },
+    {
+      "id": "ja_holiday_027",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}、]メリークリスマス\n家族みんなで\n楽しいひとときを。"
+    },
+    {
+      "id": "ja_holiday_028",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}、]クリスマスですね\n今年のケーキは\n何にしますか？"
+    },
+    {
+      "id": "ja_holiday_029",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}、]メリークリスマス\nあなたにたくさんの\n幸せが届きますように。"
+    },
+    {
+      "id": "ja_holiday_030",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}、]クリスマスの季節に\nあたたかい気持ちを\nお届けします。"
+    },
+    {
+      "id": "ja_holiday_031",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}、]メリークリスマス\nきらきら光る灯りのように\n明るい毎日を。"
+    },
+    {
+      "id": "ja_holiday_032",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}、]楽しいクリスマスを\n家族とすてきな\n時間をお過ごしください。"
+    },
+    {
+      "id": "ja_holiday_033",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}、]メリークリスマス\n今年もありがとう。\n来年もよろしくお願いします。"
+    },
+    {
+      "id": "ja_holiday_034",
+      "category": "holiday",
+      "holiday": "christmas",
+      "text": "[{name}、]メリークリスマス\n心に灯りがともる\nやさしい夜になりますように。"
+    },
+    {
+      "id": "ja_holiday_035",
+      "category": "holiday",
+      "holiday": "christmas",
+      "timing": "from_day",
+      "text": "[{name}、]今日はクリスマス\n大切なあなたへ\n感謝を送ります。"
+    },
+    {
+      "id": "ja_birthday_001",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日\nおめでとうございます。\nすてきな一年になりますように。"
+    },
+    {
+      "id": "ja_birthday_002",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日\nおめでとうございます！\n笑顔あふれる一年を。"
+    },
+    {
+      "id": "ja_birthday_003",
+      "category": "birthday",
+      "text": "[{name}、]素敵なお誕生日を\nあなたがいてくれて\n本当にうれしいです。"
+    },
+    {
+      "id": "ja_birthday_004",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日\nおめでとうございます。\nこれからもお元気で。"
+    },
+    {
+      "id": "ja_birthday_005",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日ですね\n心からお祝いを\n申し上げます。"
+    },
+    {
+      "id": "ja_birthday_006",
+      "category": "birthday",
+      "text": "[{name}、]ハッピーバースデー\n今日はあなたが\n主役の日です。"
+    },
+    {
+      "id": "ja_birthday_007",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日\nおめでとうございます。\n健やかな一年を。"
+    },
+    {
+      "id": "ja_birthday_008",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日に\n心をこめて\nおめでとうを送ります。"
+    },
+    {
+      "id": "ja_birthday_009",
+      "category": "birthday",
+      "text": "[{name}、]今日は特別な日\nお誕生日\nおめでとうございます。"
+    },
+    {
+      "id": "ja_birthday_010",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日\nおめでとうございます。\n夢がたくさん叶う一年に。"
+    },
+    {
+      "id": "ja_birthday_011",
+      "category": "birthday",
+      "text": "[{name}、]すてきな一年の\n始まりですね。\nお誕生日おめでとうございます。"
+    },
+    {
+      "id": "ja_birthday_012",
+      "category": "birthday",
+      "text": "[{name}、]ハッピーバースデー\n楽しい誕生日を\nお過ごしください。"
+    },
+    {
+      "id": "ja_birthday_013",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日おめでとう\nございます。\n幸せな一年になりますように。"
+    },
+    {
+      "id": "ja_birthday_014",
+      "category": "birthday",
+      "text": "[{name}、]生まれた日に\nありがとうを\n伝えたいです。"
+    },
+    {
+      "id": "ja_birthday_015",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日\nおめでとうございます。\n笑顔の多い一年に。"
+    },
+    {
+      "id": "ja_birthday_016",
+      "category": "birthday",
+      "text": "[{name}、]年を重ねるごとに\nますます輝くあなたへ。\nお誕生日おめでとうございます。"
+    },
+    {
+      "id": "ja_birthday_017",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日\nおめでとうございます。\nまた一緒にお祝いしましょうね。"
+    },
+    {
+      "id": "ja_birthday_018",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日ですね\nケーキとごちそうで\n楽しい一日を。"
+    },
+    {
+      "id": "ja_birthday_019",
+      "category": "birthday",
+      "text": "[{name}、]ハッピーバースデー\nこれからの一年も\n健康で楽しく過ごせますように。"
+    },
+    {
+      "id": "ja_birthday_020",
+      "category": "birthday",
+      "text": "[{name}、]お誕生日\nおめでとうございます。\n毎日が幸せでありますように。"
+    },
+    {
+      "id": "ja_thanks_001",
+      "category": "thanks",
+      "text": "[{name}、]いつもありがとう\nございます。\n感謝の気持ちを送ります。"
+    },
+    {
+      "id": "ja_thanks_002",
+      "category": "thanks",
+      "text": "[{name}、]ありがとう\nございます。\nおかげで毎日が楽しいです。"
+    },
+    {
+      "id": "ja_thanks_003",
+      "category": "thanks",
+      "text": "[{name}、]いつも\n気にかけてくれて\nありがとうございます。"
+    },
+    {
+      "id": "ja_thanks_004",
+      "category": "thanks",
+      "text": "[{name}、]感謝をこめて\nいつも本当に\nありがとうございます。"
+    },
+    {
+      "id": "ja_thanks_005",
+      "category": "thanks",
+      "text": "[{name}、]心から\nありがとうございます。\nあなたがいてくれて幸せです。"
+    },
+    {
+      "id": "ja_thanks_006",
+      "category": "thanks",
+      "text": "[{name}、]ありがとうの\n気持ちを\n届けたくて。"
+    },
+    {
+      "id": "ja_thanks_007",
+      "category": "thanks",
+      "text": "[{name}、]いつも\n支えてくれて\nありがとうございます。"
+    },
+    {
+      "id": "ja_thanks_008",
+      "category": "thanks",
+      "text": "[{name}、]おかげさまで\n毎日元気に\n過ごしています。"
+    },
+    {
+      "id": "ja_thanks_009",
+      "category": "thanks",
+      "text": "[{name}、]先日は\nありがとうございました。\nとてもうれしかったです。"
+    },
+    {
+      "id": "ja_thanks_010",
+      "category": "thanks",
+      "text": "[{name}、]いつも\nやさしい言葉を\nありがとうございます。"
+    },
+    {
+      "id": "ja_thanks_011",
+      "category": "thanks",
+      "text": "[{name}、]感謝しています\nあなたに出会えて\n本当によかったです。"
+    },
+    {
+      "id": "ja_thanks_012",
+      "category": "thanks",
+      "text": "[{name}、]いつも\n見守ってくれて\nありがとうございます。"
+    },
+    {
+      "id": "ja_thanks_013",
+      "category": "thanks",
+      "text": "[{name}、]ありがとう\nございました。\nおかげで助かりました。"
+    },
+    {
+      "id": "ja_thanks_014",
+      "category": "thanks",
+      "text": "[{name}、]いつも\nおいしいごはんを\nありがとうございます。"
+    },
+    {
+      "id": "ja_thanks_015",
+      "category": "thanks",
+      "text": "[{name}、]心をこめて\nありがとうを\n伝えます。"
+    },
+    {
+      "id": "ja_thanks_016",
+      "category": "thanks",
+      "text": "[{name}、]毎日の\n小さな気づかいに\n感謝しています。"
+    },
+    {
+      "id": "ja_thanks_017",
+      "category": "thanks",
+      "text": "[{name}、]いつも\n話を聞いてくれて\nありがとうございます。"
+    },
+    {
+      "id": "ja_thanks_018",
+      "category": "thanks",
+      "text": "[{name}、]あなたがいると\n心があたたかくなります。\nいつもありがとうございます。"
+    },
+    {
+      "id": "ja_thanks_019",
+      "category": "thanks",
+      "text": "[{name}、]感謝の気持ちを\n言葉にして\n送ります。"
+    },
+    {
+      "id": "ja_thanks_020",
+      "category": "thanks",
+      "text": "[{name}、]いつも\n連絡をくれて\nありがとうございます。"
+    },
+    {
+      "id": "ja_thanks_021",
+      "category": "thanks",
+      "text": "[{name}、]おかげさまで\n楽しい時間を\n過ごせました。"
+    },
+    {
+      "id": "ja_thanks_022",
+      "category": "thanks",
+      "text": "[{name}、]ありがとうの\nひとことを\n今日も伝えたいです。"
+    },
+    {
+      "id": "ja_thanks_023",
+      "category": "thanks",
+      "text": "[{name}、]いつも\n家族を大切にしてくれて\nありがとうございます。"
+    },
+    {
+      "id": "ja_thanks_024",
+      "category": "thanks",
+      "text": "[{name}、]ささやかですが\n感謝の気持ちを\nこめて送ります。"
+    },
+    {
+      "id": "ja_thanks_025",
+      "category": "thanks",
+      "text": "[{name}、]あなたの笑顔に\nいつも元気を\nもらっています。"
+    },
+    {
+      "id": "ja_cheer_001",
+      "category": "cheer",
+      "text": "[{name}、]応援しています\nあなたなら\nきっと大丈夫です。"
+    },
+    {
+      "id": "ja_cheer_002",
+      "category": "cheer",
+      "text": "[{name}、]無理をせず\n自分のペースで\nいきましょうね。"
+    },
+    {
+      "id": "ja_cheer_003",
+      "category": "cheer",
+      "text": "[{name}、]がんばっていますね\nいつもそばで\n応援しています。"
+    },
+    {
+      "id": "ja_cheer_004",
+      "category": "cheer",
+      "text": "[{name}、]大丈夫ですよ\n一歩ずつ\n進んでいきましょう。"
+    },
+    {
+      "id": "ja_cheer_005",
+      "category": "cheer",
+      "text": "[{name}、]ファイトです\n今日もあなたを\n応援しています。"
+    },
+    {
+      "id": "ja_cheer_006",
+      "category": "cheer",
+      "text": "[{name}、]疲れたときは\n少し休んでも\nいいんですよ。"
+    },
+    {
+      "id": "ja_cheer_007",
+      "category": "cheer",
+      "text": "[{name}、]あなたの努力は\nきっと\n実を結びます。"
+    },
+    {
+      "id": "ja_cheer_008",
+      "category": "cheer",
+      "text": "[{name}、]いつでも\nあなたの味方です。\n困ったら連絡してくださいね。"
+    },
+    {
+      "id": "ja_cheer_009",
+      "category": "cheer",
+      "text": "[{name}、]焦らなくても\n大丈夫です。\nゆっくりいきましょう。"
+    },
+    {
+      "id": "ja_cheer_010",
+      "category": "cheer",
+      "text": "[{name}、]今日も\nよくがんばっていますね。\n応援しています。"
+    },
+    {
+      "id": "ja_cheer_011",
+      "category": "cheer",
+      "text": "[{name}、]応援しています\n明日はきっと\nいい日になります。"
+    },
+    {
+      "id": "ja_cheer_012",
+      "category": "cheer",
+      "text": "[{name}、]つらいときは\n遠慮なく\n頼ってくださいね。"
+    },
+    {
+      "id": "ja_cheer_013",
+      "category": "cheer",
+      "text": "[{name}、]あなたなら\nできます。\n心から応援しています。"
+    },
+    {
+      "id": "ja_cheer_014",
+      "category": "cheer",
+      "text": "[{name}、]一緒に\nがんばりましょう。\nいつも味方です。"
+    },
+    {
+      "id": "ja_cheer_015",
+      "category": "cheer",
+      "text": "[{name}、]少しずつで\nいいんです。\n前に進んでいきましょう。"
+    },
+    {
+      "id": "ja_cheer_016",
+      "category": "cheer",
+      "text": "[{name}、]応援の気持ちを\n送ります。\n今日も元気でいきましょう。"
+    },
+    {
+      "id": "ja_cheer_017",
+      "category": "cheer",
+      "text": "[{name}、]雨の日も\nいつか晴れます。\n元気を出してくださいね。"
+    },
+    {
+      "id": "ja_cheer_018",
+      "category": "cheer",
+      "text": "[{name}、]大丈夫です\nあなたには\n支えてくれる人がいます。"
+    },
+    {
+      "id": "ja_cheer_019",
+      "category": "cheer",
+      "text": "[{name}、]がんばる\nあなたの姿に\n元気をもらっています。"
+    },
+    {
+      "id": "ja_cheer_020",
+      "category": "cheer",
+      "text": "[{name}、]笑顔を\n忘れずに。\n応援しています。"
+    },
+    {
+      "id": "ja_cheer_021",
+      "category": "cheer",
+      "text": "[{name}、]ご心配なく\nきっとうまく\nいきますように。"
+    },
+    {
+      "id": "ja_cheer_022",
+      "category": "cheer",
+      "text": "[{name}、]今日のあなたも\nすてきです。\n自信をもってくださいね。"
+    },
+    {
+      "id": "ja_cheer_023",
+      "category": "cheer",
+      "text": "[{name}、]ひと休みして\nまた元気に\nがんばりましょう。"
+    },
+    {
+      "id": "ja_cheer_024",
+      "category": "cheer",
+      "text": "[{name}、]遠くからでも\nいつも\n応援しています。"
+    },
+    {
+      "id": "ja_cheer_025",
+      "category": "cheer",
+      "text": "[{name}、]あなたの\nがんばりを\nちゃんと見ていますよ。"
+    },
+    {
+      "id": "ja_health_001",
+      "category": "health",
+      "text": "[{name}、]お元気ですか？\n体を大切に\nしてくださいね。"
+    },
+    {
+      "id": "ja_health_002",
+      "category": "health",
+      "text": "[{name}、]今日はこまめに\n水分をとって\nくださいね。"
+    },
+    {
+      "id": "ja_health_003",
+      "category": "health",
+      "text": "[{name}、]よく眠れましたか？\n睡眠をたっぷりとって\n元気に過ごしましょう。"
+    },
+    {
+      "id": "ja_health_004",
+      "category": "health",
+      "text": "[{name}、]無理をせず\nときどき\n休んでくださいね。"
+    },
+    {
+      "id": "ja_health_005",
+      "category": "health",
+      "text": "[{name}、]今日は\n少し歩いて\nみませんか？"
+    },
+    {
+      "id": "ja_health_006",
+      "category": "health",
+      "text": "[{name}、]体の調子は\nいかがですか？\n温かくして過ごしてくださいね。"
+    },
+    {
+      "id": "ja_health_007",
+      "category": "health",
+      "text": "[{name}、]ごはんを\nしっかり食べて\n元気に過ごしましょう。"
+    },
+    {
+      "id": "ja_health_008",
+      "category": "health",
+      "text": "[{name}、]お元気で\nいてくださいね。\nそれが一番の願いです。"
+    },
+    {
+      "id": "ja_health_009",
+      "category": "health",
+      "text": "[{name}、]朝の散歩で\n体を動かすと\n気持ちいいですよ。"
+    },
+    {
+      "id": "ja_health_010",
+      "category": "health",
+      "text": "[{name}、]夜は早めに\n休んでくださいね。\n体が一番大切です。"
+    },
+    {
+      "id": "ja_health_011",
+      "category": "health",
+      "text": "[{name}、]ゆっくり深呼吸を\nしてみましょう。\n心も体も軽くなりますように。"
+    },
+    {
+      "id": "ja_health_012",
+      "category": "health",
+      "text": "[{name}、]季節の変わり目です\n体調に気をつけて\nお過ごしください。"
+    },
+    {
+      "id": "ja_health_013",
+      "category": "health",
+      "text": "[{name}、]野菜も\nたくさん食べて\nくださいね。"
+    },
+    {
+      "id": "ja_health_014",
+      "category": "health",
+      "text": "[{name}、]体を冷やさないよう\n気をつけて\nくださいね。"
+    },
+    {
+      "id": "ja_health_015",
+      "category": "health",
+      "text": "[{name}、]ストレッチで\n体をのばして\n一日を始めましょう。"
+    },
+    {
+      "id": "ja_health_016",
+      "category": "health",
+      "text": "[{name}、]ちゃんと\n休めていますか？\n疲れをためないでくださいね。"
+    },
+    {
+      "id": "ja_health_017",
+      "category": "health",
+      "text": "[{name}、]健康第一です\n今日もお体を\n大切にしてください。"
+    },
+    {
+      "id": "ja_health_018",
+      "category": "health",
+      "text": "[{name}、]お水を一杯\n飲んでから\n一日を始めませんか？"
+    },
+    {
+      "id": "ja_health_019",
+      "category": "health",
+      "text": "[{name}、]いつまでも\n元気でいてください。\nまた会える日を楽しみに。"
+    },
+    {
+      "id": "ja_health_020",
+      "category": "health",
+      "text": "[{name}、]お体を\n大事にしてくださいね。\n心から願っています。"
+    },
+    {
+      "id": "ja_blessing_001",
+      "category": "blessing",
+      "text": "[{name}、]あなたに\nたくさんの幸せが\n訪れますように。"
+    },
+    {
+      "id": "ja_blessing_002",
+      "category": "blessing",
+      "text": "[{name}、]今日もあなたに\nよいことが\nたくさんありますように。"
+    },
+    {
+      "id": "ja_blessing_003",
+      "category": "blessing",
+      "text": "[{name}、]あなたと家族が\nいつも笑顔で\nいられますように。"
+    },
+    {
+      "id": "ja_blessing_004",
+      "category": "blessing",
+      "text": "[{name}、]心おだやかな\n毎日が\n続きますように。"
+    },
+    {
+      "id": "ja_blessing_005",
+      "category": "blessing",
+      "text": "[{name}、]あなたの毎日が\n光に満ちた日々で\nありますように。"
+    },
+    {
+      "id": "ja_blessing_006",
+      "category": "blessing",
+      "text": "[{name}、]幸せが\nいつもあなたの\nそばにありますように。"
+    },
+    {
+      "id": "ja_blessing_007",
+      "category": "blessing",
+      "text": "[{name}、]あなたの願いが\n叶いますように。\n心から祈っています。"
+    },
+    {
+      "id": "ja_blessing_008",
+      "category": "blessing",
+      "text": "[{name}、]大切なあなたに\n幸運が\n訪れますように。"
+    },
+    {
+      "id": "ja_blessing_009",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "[{name}、]神様の祝福が\nあなたの上に\nありますように。"
+    },
+    {
+      "id": "ja_blessing_010",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "[{name}、]主の平安が\nいつもあなたと\nともにありますように。"
+    },
+    {
+      "id": "ja_blessing_011",
+      "category": "blessing",
+      "religion": "christian",
+      "text": "[{name}、]今日も\n神様の恵みが\nあふれますように。"
+    },
+    {
+      "id": "ja_blessing_012",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "[{name}、]仏様のご加護が\nありますように。\n合掌"
+    },
+    {
+      "id": "ja_blessing_013",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "[{name}、]合掌\n今日も心おだやかに\n過ごせますように。"
+    },
+    {
+      "id": "ja_blessing_014",
+      "category": "blessing",
+      "religion": "buddhist",
+      "text": "[{name}、]み仏の\nやさしいご加護に\n守られますように。"
+    },
+    {
+      "id": "ja_blessing_015",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "[{name}、]神々の祝福が\nあなたとご家族に\nありますように。"
+    },
+    {
+      "id": "ja_blessing_016",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "[{name}、]ナマステ\n今日も神様のご加護が\nありますように。"
+    },
+    {
+      "id": "ja_blessing_017",
+      "category": "blessing",
+      "religion": "hindu",
+      "text": "[{name}、]ガネーシャ様の\nご加護で\nよい一日になりますように。"
+    },
+    {
+      "id": "ja_blessing_018",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "[{name}、]アッサラーム\nアライクム。\n神のご加護がありますように。"
+    },
+    {
+      "id": "ja_blessing_019",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "[{name}、]アッラーの\nお恵みが\nありますように。"
+    },
+    {
+      "id": "ja_blessing_020",
+      "category": "blessing",
+      "religion": "islam",
+      "text": "[{name}、]アッラーのご加護が\nあなたとご家族に\nありますように。"
     }
   ]
 }

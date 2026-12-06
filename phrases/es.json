@@ -1094,6 +1094,7 @@
       "id": "es_holiday_007",
       "category": "holiday",
       "holiday": "christmas",
+      "timing": "before_day",
       "text": "¡Feliz Nochebuena[, {name}]!\nQue la mesa esté llena\ny el corazón también."
     },
     {
@@ -1130,6 +1131,7 @@
       "id": "es_holiday_013",
       "category": "holiday",
       "holiday": "christmas",
+      "timing": "from_day",
       "text": "[{name}, ]buenos días\ny feliz Navidad.\nUn día para compartir."
     },
     {
@@ -1142,6 +1144,7 @@
       "id": "es_holiday_015",
       "category": "holiday",
       "holiday": "christmas",
+      "timing": "before_day",
       "text": "Feliz Nochebuena[, {name}].\nQue esta noche\nsea muy especial."
     },
     {
@@ -1178,6 +1181,7 @@
       "id": "es_holiday_021",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "¡Próspero año[, {name}]!\nQue este año nuevo\nesté lleno de alegrías."
     },
     {
@@ -1196,6 +1200,7 @@
       "id": "es_holiday_024",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "[{name}, ]empieza\nun año nuevo.\nQue lo vivas con salud."
     },
     {
@@ -1214,6 +1219,7 @@
       "id": "es_holiday_027",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "[{name}, ]que este año\ntraiga paz\na tu casa."
     },
     {
@@ -1250,6 +1256,7 @@
       "id": "es_holiday_033",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "¡Feliz Año Nuevo[, {name}]!\nQue este año\nnos encuentre juntos."
     },
     {

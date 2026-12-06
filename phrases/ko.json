@@ -1089,6 +1089,7 @@
       "id": "ko_holiday_002",
       "category": "holiday",
       "holiday": "chuseok",
+      "timing": "from_day",
       "text": "[{name}, ]풍성한 한가위예요.\n가족과 행복한 시간 보내요."
     },
     {
@@ -1113,6 +1114,7 @@
       "id": "ko_holiday_006",
       "category": "holiday",
       "holiday": "chuseok",
+      "timing": "from_day",
       "text": "[{name}, ]즐거운 추석이에요.\n맛있는 송편 많이 드세요."
     },
     {
@@ -1137,6 +1139,7 @@
       "id": "ko_holiday_010",
       "category": "holiday",
       "holiday": "chuseok",
+      "timing": "from_day",
       "text": "[{name}, ]가족이 모이는 날이에요.\n따뜻한 한가위 보내요."
     },
     {
@@ -1167,6 +1170,7 @@
       "id": "ko_holiday_015",
       "category": "holiday",
       "holiday": "seollal",
+      "timing": "from_day",
       "text": "[{name}, ]즐거운 설 명절이에요.\n가족과 따뜻하게 보내요."
     },
     {
@@ -1185,12 +1189,14 @@
       "id": "ko_holiday_018",
       "category": "holiday",
       "holiday": "seollal",
+      "timing": "from_day",
       "text": "[{name}, ]새해 첫 명절이에요.\n복 가득한 한 해 되세요."
     },
     {
       "id": "ko_holiday_019",
       "category": "holiday",
       "holiday": "seollal",
+      "timing": "from_day",
       "text": "[{name}, ]떡국 먹고 한 살 더!\n올해도 건강하게 지내요."
     },
     {
@@ -1203,6 +1209,7 @@
       "id": "ko_holiday_021",
       "category": "holiday",
       "holiday": "seollal",
+      "timing": "from_day",
       "text": "[{name}, ]설날 아침이에요.\n새해 복 듬뿍 받아요."
     },
     {
@@ -1770,24 +1777,28 @@
       "id": "ko_holiday_026",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "[{name}, ]새해가 밝았어요.\n올해도 행복 가득하세요."
     },
     {
       "id": "ko_holiday_027",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "[{name}, ]희망찬 새해예요.\n좋은 일만 가득하길 바라요."
     },
     {
       "id": "ko_holiday_028",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "[{name}, ]새해 첫날이에요.\n올 한 해도 잘 부탁해요."
     },
     {
       "id": "ko_holiday_029",
       "category": "holiday",
       "holiday": "new_year",
+      "timing": "from_day",
       "text": "[{name}, ]지난해 고마웠어요.\n새해에도 늘 함께해요."
     },
     {
@@ -1806,6 +1817,7 @@
       "id": "ko_holiday_032",
       "category": "holiday",
       "holiday": "christmas",
+      "timing": "from_day",
       "text": "[{name}, ]즐거운 크리스마스예요.\n오늘 하루 선물 같은 날 되세요."
     },
     {
@@ -1818,6 +1830,7 @@
       "id": "ko_holiday_034",
       "category": "holiday",
       "holiday": "christmas",
+      "timing": "from_day",
       "text": "[{name}, ]크리스마스 아침이에요.\n마음까지 포근한 하루 되세요."
     },
     {
